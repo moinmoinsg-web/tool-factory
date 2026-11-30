@@ -1,6 +1,9 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState, useSyncExternalStore } from "react";
+
+const SERVER_TODAY = "2026-11-05";
+const subscribeNoop = () => () => {};
 
 const MS_PER_DAY = 24 * 60 * 60 * 1000;
 
@@ -134,27 +137,27 @@ function DateField({
 }
 
 export function DateCalculatorWidget() {
-  // Fixed defaults for SSR/prerender; hydrate "today" after mount (Next.js forbids new Date() during prerender).
-  const [start, setStart] = useState("2026-01-01");
-  const [end, setEnd] = useState("2026-11-05");
+  // "today" comes from an external-store snapshot: a fixed date on the server
+  // (Next.js forbids new Date() during prerender) and the real date in the browser.
+  const today = useSyncExternalStore(subscribeNoop, todayIso, () => SERVER_TODAY);
 
-  const [base, setBase] = useState("2026-11-05");
+  const [start, setStart] = useState("2026-01-01");
+  // null = follow "today" until the user picks a date.
+  const [endInput, setEnd] = useState<string | null>(null);
+  const end = endInput ?? today;
+
+  const [baseInput, setBase] = useState<string | null>(null);
+  const base = baseInput ?? today;
   const [amount, setAmount] = useState("30");
   const [unit, setUnit] = useState<"days" | "weeks" | "months" | "years">("days");
   const [direction, setDirection] = useState<"add" | "sub">("add");
 
-  const [lookup, setLookup] = useState("2026-11-05");
+  const [lookupInput, setLookup] = useState<string | null>(null);
+  const lookup = lookupInput ?? today;
 
   const [birth, setBirth] = useState("2000-01-15");
-  const [asOf, setAsOf] = useState("2026-11-05");
-
-  useEffect(() => {
-    const today = todayIso();
-    setEnd(today);
-    setBase(today);
-    setLookup(today);
-    setAsOf(today);
-  }, []);
+  const [asOfInput, setAsOf] = useState<string | null>(null);
+  const asOf = asOfInput ?? today;
 
   const startDt = useMemo(() => parseDate(start), [start]);
   const endDt = useMemo(() => parseDate(end), [end]);

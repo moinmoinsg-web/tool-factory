@@ -1,3 +1,5 @@
+import { getCategoryForSlug } from "@/content/categories";
+
 export type FaqItem = {
   question: string;
   answer: string;
@@ -1054,7 +1056,24 @@ export function listExistingKeywords(): string[] {
 }
 
 export function getRelatedTools(tool: ToolDefinition): ToolDefinition[] {
-  return tool.relatedSlugs
-    .map((slug) => getToolBySlug(slug))
-    .filter((t): t is ToolDefinition => Boolean(t));
+  // 3–5 related tools: same-category picks first, then the hand-picked list.
+  const sameCategory =
+    getCategoryForSlug(tool.slug)?.slugs.filter((s) => s !== tool.slug) ?? [];
+  const preferred = tool.relatedSlugs.filter((s) => sameCategory.includes(s));
+  const ordered = [
+    ...preferred,
+    ...sameCategory,
+    ...tool.relatedSlugs,
+    ...tools.map((t) => t.slug),
+  ];
+  const seen = new Set<string>([tool.slug]);
+  const result: ToolDefinition[] = [];
+  for (const slug of ordered) {
+    if (seen.has(slug)) continue;
+    seen.add(slug);
+    const found = getToolBySlug(slug);
+    if (found) result.push(found);
+    if (result.length === 5) break;
+  }
+  return result;
 }

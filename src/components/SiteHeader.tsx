@@ -1,6 +1,12 @@
 import Link from "next/link";
 import { SITE_NAME } from "@/lib/site";
 
+const links = [
+  { href: "/", label: "All tools" },
+  { href: "/about", label: "About" },
+  { href: "/contact", label: "Contact" },
+];
+
 export function SiteHeader() {
   return (
     <header className="border-b border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-950">
@@ -11,16 +17,16 @@ export function SiteHeader() {
         >
           {SITE_NAME}
         </Link>
-        <nav className="flex items-center gap-4 text-sm text-zinc-600 dark:text-zinc-400">
-          <Link href="/" className="hover:text-zinc-900 dark:hover:text-zinc-50">
-            All tools
-          </Link>
-          <Link
-            href="/about"
-            className="hover:text-zinc-900 dark:hover:text-zinc-50"
-          >
-            About
-          </Link>
+        <nav aria-label="Main" className="flex items-center gap-4 text-sm text-zinc-600 dark:text-zinc-400">
+          {links.map((l) => (
+            <Link
+              key={l.href}
+              href={l.href}
+              className="hover:text-zinc-900 dark:hover:text-zinc-50"
+            >
+              {l.label}
+            </Link>
+          ))}
         </nav>
       </div>
     </header>

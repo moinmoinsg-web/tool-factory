@@ -3,7 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AdUnit } from "@/components/AdSense";
 import { FaqSection } from "@/components/FaqSection";
+import { ToolGuide } from "@/components/ToolGuide";
 import { ToolShell } from "@/components/ToolShell";
+import { getToolGuide } from "@/content/guides";
 import {
   getAllTools,
   getRelatedTools,
@@ -46,6 +48,7 @@ export default async function ToolPage({
   if (!tool) notFound();
 
   const related = getRelatedTools(tool);
+  const guide = getToolGuide(tool.slug);
 
   return (
     <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-10 sm:px-6 sm:py-14">
@@ -71,6 +74,8 @@ export default async function ToolPage({
       <section className="mt-8" aria-label="Tool">
         <ToolShell tool={tool} />
       </section>
+
+      {guide && <ToolGuide title={tool.title} guide={guide} />}
 
       <FaqSection items={tool.faq} />
 

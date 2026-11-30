@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { AdUnit } from "@/components/AdSense";
+import { groupToolsByCategory } from "@/content/categories";
 import { getAllTools } from "@/content/tools";
 import { SITE_NAME } from "@/lib/site";
 
@@ -40,31 +41,49 @@ export default function Home() {
         >
           All tools
         </h2>
+        <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+          {tools.length} free tools, grouped by what they help you do.
+        </p>
         {tools.length === 0 ? (
           <p className="mt-4 text-zinc-600 dark:text-zinc-400">
             No tools yet. Check back soon.
           </p>
         ) : (
-          <ul className="mt-6 grid gap-4 sm:grid-cols-2">
-            {tools.map((tool) => (
-              <li key={tool.slug}>
-                <Link
-                  href={`/tools/${tool.slug}`}
-                  className="block h-full rounded-xl border border-zinc-200 bg-white p-5 shadow-sm transition hover:border-zinc-300 hover:shadow-md dark:border-zinc-800 dark:bg-zinc-950 dark:hover:border-zinc-700"
+          <div className="mt-8 space-y-10">
+            {groupToolsByCategory(tools).map(({ category, tools: group }) => (
+              <section key={category.id} aria-labelledby={`cat-${category.id}`}>
+                <h3
+                  id={`cat-${category.id}`}
+                  className="text-lg font-semibold tracking-tight text-zinc-900 dark:text-zinc-50"
                 >
-                  <h3 className="text-lg font-semibold text-zinc-900 dark:text-zinc-50">
-                    {tool.title}
-                  </h3>
-                  <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-                    {tool.description}
-                  </p>
-                  <span className="mt-4 inline-block text-sm font-medium text-zinc-900 dark:text-zinc-200">
-                    Open tool →
-                  </span>
-                </Link>
-              </li>
+                  {category.name}
+                </h3>
+                <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
+                  {category.description}
+                </p>
+                <ul className="mt-4 grid gap-4 sm:grid-cols-2">
+                  {group.map((tool) => (
+                    <li key={tool.slug}>
+                      <Link
+                        href={`/tools/${tool.slug}`}
+                        className="block h-full rounded-xl border border-zinc-200 bg-white p-5 shadow-sm transition hover:border-zinc-300 hover:shadow-md dark:border-zinc-800 dark:bg-zinc-950 dark:hover:border-zinc-700"
+                      >
+                        <h4 className="text-base font-semibold text-zinc-900 dark:text-zinc-50">
+                          {tool.title}
+                        </h4>
+                        <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+                          {tool.description}
+                        </p>
+                        <span className="mt-4 inline-block text-sm font-medium text-zinc-900 dark:text-zinc-200">
+                          Open tool →
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
             ))}
-          </ul>
+          </div>
         )}
       </section>
 

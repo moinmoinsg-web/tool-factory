@@ -1,0 +1,408 @@
+import type { ToolGuide } from "./types";
+
+export const calculatorGuides: Record<string, ToolGuide> = {
+  "fd-calculator": {
+    howTo: [
+      "Enter the amount you plan to deposit (the principal).",
+      "Type the annual interest rate your bank quotes, as a percentage such as 7 for 7%.",
+      "Set the term of the deposit in years and months, for example 1 year and 6 months for an 18-month deposit.",
+      "Choose the compounding frequency printed in your deposit terms: monthly, quarterly, half-yearly or yearly.",
+      "Read the maturity amount, the total interest earned and the effective annual yield. Change any input to compare offers side by side.",
+    ],
+    examples: [
+      {
+        title: "A 5-year deposit compounded quarterly",
+        body: [
+          "Suppose you deposit 10,000 at 7% a year for 5 years, and the bank compounds interest quarterly. Quarterly means n = 4 periods a year, so each period earns 7% ÷ 4 = 1.75%, and there are 4 × 5 = 20 periods in total.",
+          "Maturity = 10,000 × (1.0175)^20 = 14,147.78. The interest earned is 14,147.78 − 10,000 = 4,147.78. The effective annual yield is (1.0175)^4 − 1 = 7.19%, slightly more than the quoted 7% because interest earns interest within the year.",
+          "For comparison, the same deposit compounded yearly grows to 10,000 × 1.07^5 = 14,025.52, and compounded monthly it reaches 14,176.25. The gap between yearly and monthly here is about 150, which is worth knowing when two banks quote the same headline rate.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How fixed deposit interest is calculated",
+      formula: "A = P × (1 + r ÷ n)^(n × t)",
+      paragraphs: [
+        "P is the amount you deposit, r is the annual rate written as a decimal (7% becomes 0.07), n is how many times a year interest is added to the balance, and t is the term in years. A is the amount you receive at maturity.",
+        "Each compounding period, the bank adds r ÷ n of the current balance. Because the next period's interest is calculated on the larger balance, growth speeds up slightly over time. Total interest is simply A − P.",
+        "The effective annual yield, (1 + r ÷ n)^n − 1, converts any compounding schedule into a single yearly figure, so you can compare a quarterly deposit with a monthly one fairly.",
+      ],
+    },
+    useCases: [
+      "Comparing fixed deposit offers from different banks before you lock in money.",
+      "Checking the maturity figure on a bank's deposit confirmation.",
+      "Planning a savings goal, such as a home deposit or school fees due on a known date.",
+      "Seeing how much a longer term or a slightly higher rate is really worth.",
+    ],
+    tips: [
+      "Use the compounding frequency in your contract, not the one you assume. Many banks compound quarterly, but some pay simple interest on short deposits.",
+      "Results are before tax. Interest is usually taxable income, and some banks withhold tax at source, so your take-home amount can be lower.",
+      "Breaking a deposit early often triggers a penalty or a lower rate, so the maturity amount assumes you hold it to the end.",
+      "If a bank pays interest out to you every quarter instead of adding it to the deposit, there is no compounding. Use yearly compounding with a 1-year term to estimate each year's payout instead.",
+    ],
+  },
+
+  "percentage-calculator": {
+    howTo: [
+      "Pick the box that matches your question, for example \"What is X% of Y?\" or \"Percentage change from A to B\".",
+      "Type the two numbers into that box. You can use decimals and negative numbers.",
+      "Read the answer and the formula shown underneath, which spells out exactly what was calculated.",
+      "Use a different box for a related question, such as finding the original price before a discount.",
+    ],
+    examples: [
+      {
+        title: "Four everyday percentage questions",
+        body: [
+          "What is 20% of 150? Divide 20 by 100 to get 0.20, then multiply by 150. The answer is 30.",
+          "What percent is 30 of 120? Divide the part by the whole and multiply by 100: 30 ÷ 120 × 100 = 25%.",
+          "A price rises from 80 to 100. The change is 100 − 80 = 20, and 20 ÷ 80 × 100 = 25%, so it is a 25% increase. Going back down from 100 to 80 is a 20% decrease, because the base is now 100.",
+          "A jacket costs 64 after a 20% discount. The sale price is 80% of the original, so the original was 64 ÷ 0.80 = 80.",
+        ],
+      },
+    ],
+    method: {
+      heading: "The percentage formulas in plain words",
+      formula: "part = percent ÷ 100 × whole    percent = part ÷ whole × 100    change % = (new − old) ÷ old × 100",
+      paragraphs: [
+        "A percentage is a number out of 100. Every percentage question links three things: a part, a whole and a percent. Knowing any two lets you find the third.",
+        "Percentage change always uses the starting value as its base. Percentage difference is different: it compares two values with no clear starting point, so it divides the gap by the average of the two. For 10 and 15 that is 5 ÷ 12.5 × 100 = 40%.",
+        "To add a percentage, multiply by 1 plus the decimal (add 15% by multiplying by 1.15). To remove one, multiply by 1 minus the decimal.",
+      ],
+    },
+    useCases: [
+      "Working out discounts, sales tax or service charges while shopping.",
+      "Turning test scores and survey counts into percentages.",
+      "Tracking growth in prices, salaries, website traffic or sales from one period to the next.",
+      "Reversing a percentage to find a pre-tax or pre-discount amount.",
+    ],
+    tips: [
+      "A rise and a fall of the same percentage do not cancel out. 100 up 50% is 150, and 150 down 50% is 75.",
+      "Do not add percentages that apply one after another. A 20% discount followed by an extra 10% off is 28% off in total, not 30%, because the second discount applies to the reduced price.",
+      "Percentage points are not the same as percent. An interest rate moving from 4% to 5% is a 1 percentage point rise but a 25% increase.",
+      "When removing tax from a total, divide by 1.08 (for 8% tax) rather than subtracting 8%. Subtracting 8% of the total gives the wrong pre-tax amount.",
+    ],
+  },
+
+  "margin-calculator": {
+    howTo: [
+      "To check an existing product, enter its cost and selling price in the first box. You get gross margin, markup and gross profit.",
+      "To set a price, enter your cost and the margin you want in the second box. The calculator returns the selling price that achieves it.",
+      "To find the most you can pay a supplier, use the box that works backwards from a selling price and target margin to a maximum cost.",
+      "Use the converter at the end to translate a margin percentage into the equivalent markup, or the other way round.",
+    ],
+    examples: [
+      {
+        title: "Checking a product and pricing a new one",
+        body: [
+          "A product costs 60 to make and sells for 100. Gross profit is 100 − 60 = 40. Gross margin is profit divided by selling price: 40 ÷ 100 = 40%. Markup is profit divided by cost: 40 ÷ 60 = 66.67%. The same sale can be described as a 40% margin or a 66.67% markup.",
+          "Now you want a 35% margin on a new item that costs 52. The cost must be 65% of the price (100% − 35%), so the price is 52 ÷ 0.65 = 80. Check: profit is 80 − 52 = 28, and 28 ÷ 80 = 35%.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How margin, markup and profit relate",
+      formula: "margin % = (price − cost) ÷ price × 100    price for a target margin = cost ÷ (1 − margin)",
+      paragraphs: [
+        "Gross profit is the money left from a sale after paying for the item itself: price minus cost. Margin expresses that profit as a share of the selling price, while markup expresses it as a share of the cost.",
+        "Because price is always larger than cost when you make a profit, margin is always the smaller of the two figures. You can convert between them: markup = margin ÷ (1 − margin), and margin = markup ÷ (1 + markup).",
+        "A margin can never reach 100%, since that would mean the item cost nothing. Markup has no upper limit.",
+      ],
+    },
+    useCases: [
+      "Setting retail prices that hit a target gross margin.",
+      "Checking whether a supplier price increase still leaves enough profit.",
+      "Comparing products or sales channels on a like-for-like margin basis.",
+      "Translating a margin goal from a business plan into a markup the sales team can apply.",
+    ],
+    tips: [
+      "The most common pricing mistake is adding your target margin to cost as if it were markup. Adding 40% to a cost of 60 gives 84, which is only a 28.6% margin.",
+      "Gross margin ignores overheads such as rent, wages and marketing. A healthy gross margin still has to cover those costs before you make a net profit.",
+      "Include every direct cost in \"cost\": shipping in, packaging and payment fees can shrink margin noticeably.",
+      "When you discount, margin falls faster than you might expect. A 10% price cut on a 40% margin product removes a quarter of your profit.",
+    ],
+  },
+
+  "gpa-calculator": {
+    howTo: [
+      "Add one row per course. Give it a name if you like, choose the letter grade and enter the credit hours.",
+      "Mark Honors or AP/IB courses if your school weights them, so the weighted GPA includes the bonus.",
+      "Read your semester GPA, both unweighted (standard 4.0 scale) and weighted.",
+      "To get a cumulative GPA, enter your previous GPA and the total credits it covers.",
+      "To plan ahead, enter a target GPA and the credits you still have left to see the average you need.",
+    ],
+    examples: [
+      {
+        title: "A four-course semester",
+        body: [
+          "Take English (A, 3 credits), Calculus (B+, 4 credits), Biology (A−, 4 credits) and History (B, 3 credits). On the 4.0 scale, those grades are worth 4.0, 3.3, 3.7 and 3.0 points.",
+          "Multiply each by its credits: 4.0 × 3 = 12, 3.3 × 4 = 13.2, 3.7 × 4 = 14.8 and 3.0 × 3 = 9. The total is 49 quality points over 14 credits, so the GPA is 49 ÷ 14 = 3.50.",
+          "If Calculus was an AP class, it earns a 1.0 bonus (4.3 × 4 = 17.2), so the weighted GPA becomes 53 ÷ 14 = 3.79.",
+          "If you already had a 3.20 GPA over 30 credits, the cumulative GPA is (3.20 × 30 + 49) ÷ (30 + 14) = 145 ÷ 44 = 3.30.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How GPA is calculated",
+      formula: "GPA = Σ(grade points × credits) ÷ Σ(credits)",
+      paragraphs: [
+        "Each letter grade maps to grade points: A and A+ = 4.0, A− = 3.7, B+ = 3.3, B = 3.0, B− = 2.7, C+ = 2.3, C = 2.0, C− = 1.7, D+ = 1.3, D = 1.0, D− = 0.7 and F = 0.",
+        "Grade points are multiplied by credit hours, so a 4-credit class affects your GPA more than a 1-credit class. Add up those quality points and divide by the total credits.",
+        "For the weighted GPA, this calculator adds 0.5 for Honors and 1.0 for AP/IB courses. An F never receives a bonus. A cumulative GPA combines the quality points from past terms with the new ones in exactly the same way.",
+      ],
+    },
+    useCases: [
+      "Checking your semester GPA as soon as grades are posted.",
+      "Estimating whether you meet a scholarship, honors list or program requirement.",
+      "Planning the grades you need next term to reach a target cumulative GPA.",
+      "Comparing weighted and unweighted GPA for college applications.",
+    ],
+    tips: [
+      "Schools differ. Some count A+ as 4.3, some do not use minus grades, and weighting rules vary. Check your school's handbook if your official GPA differs.",
+      "Pass/fail and withdrawn courses usually do not count toward GPA, so leave them out.",
+      "Do not average GPAs from different terms directly unless they cover the same number of credits. Use the cumulative box, which weights by credits.",
+      "A retaken course may replace the old grade at some schools and be averaged at others.",
+    ],
+  },
+
+  "date-calculator": {
+    howTo: [
+      "To count days, enter a start date and an end date in the first box. You get calendar days, exact weeks and business days.",
+      "To move a date, choose a starting date, an amount and a unit (days, weeks, months or years), then pick Add or Subtract.",
+      "To find a weekday, enter any date in the day-of-the-week box.",
+      "To work out an age or a duration, enter the birth or start date and an \"as of\" date.",
+    ],
+    examples: [
+      {
+        title: "Counting days and finding a deadline",
+        body: [
+          "From 1 January 2026 to 5 November 2026 there are 308 calendar days. Of those, 220 are business days (Monday to Friday). The business-day count includes the end date but not the start date, the same way you would count \"days from now\".",
+          "Adding 30 days to 30 November 2026 lands on Wednesday 30 December 2026. Christmas Day 2026 falls on a Friday.",
+          "Someone born on 15 January 2000 is 26 years, 10 months and 15 days old on 30 November 2026.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How the date math works",
+      paragraphs: [
+        "Days between two dates are counted on the calendar, so leap days (such as 29 February 2028) are included automatically. Weeks are simply days divided by 7.",
+        "Business days skip Saturdays and Sundays. Public holidays differ by country and are not removed, so subtract any that apply to you.",
+        "Adding months keeps the same day number where possible. If that day does not exist in the target month, the result moves to the last day of that month, so 31 January plus one month gives 28 February (or 29 February in a leap year).",
+        "Age is counted in whole years first, then whole months, then the remaining days.",
+      ],
+    },
+    useCases: [
+      "Counting down to an event, exam or trip.",
+      "Working out a contract notice period, a payment due date or a 90-day deadline.",
+      "Checking how many working days a project or leave request covers.",
+      "Finding exact age for forms, eligibility rules or birthday planning.",
+    ],
+    tips: [
+      "Decide whether you need to include both the start and end day. Hotel nights and loan days often count one way, event durations the other. Add 1 to the calendar-day result if you need both ends included.",
+      "\"One month\" is not a fixed number of days. If a contract says 30 days, add 30 days, not one month.",
+      "Legal and financial deadlines can move when they fall on a weekend or holiday. Check the rules that apply to you.",
+      "Dates use your device's local calendar, so a date entered late at night is still treated as that calendar day.",
+    ],
+  },
+
+  "1rm-calculator": {
+    howTo: [
+      "Enter the weight you lifted and choose lb or kg.",
+      "Enter how many clean reps you completed with that weight (1 to 30).",
+      "Compare the estimates from the six formulas and the average of all of them.",
+      "Use the percentage chart to pick working weights, for example 80% of your estimated max for sets of five.",
+    ],
+    examples: [
+      {
+        title: "100 kg for 5 reps",
+        body: [
+          "You bench pressed 100 kg for 5 reps. Epley estimates 100 × (1 + 5 ÷ 30) = 116.7 kg. Brzycki gives 100 × 36 ÷ (37 − 5) = 112.5 kg. O'Conner gives 100 × (1 + 5 ÷ 40) = 112.5 kg. Lombardi gives 100 × 5^0.1 = 117.5 kg.",
+          "Mayhew comes out at about 119.0 kg and Wathan at about 116.6 kg. The average of all six is about 115.8 kg, which is a sensible single figure to plan with.",
+          "If you train at 80% of that estimate, your working weight is about 92.6 kg, rounded to the nearest plate you have.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How one-rep max formulas work",
+      formula: "Epley: 1RM = w × (1 + reps ÷ 30)    Brzycki: 1RM = w × 36 ÷ (37 − reps)",
+      paragraphs: [
+        "Every formula takes the weight lifted (w) and the reps completed and predicts the heaviest single rep you could manage. They were fitted to data from different groups of lifters, which is why they disagree slightly.",
+        "Epley and O'Conner assume each extra rep adds a fixed share of strength. Brzycki curves more steeply at higher reps. Lombardi uses a power curve, and Mayhew and Wathan use exponential curves.",
+        "Estimates are most accurate between about 2 and 10 reps. At very high reps, endurance plays a bigger role and the formulas spread apart.",
+      ],
+    },
+    useCases: [
+      "Setting training weights for programs written as percentages of your max.",
+      "Tracking strength progress without testing a true one-rep max.",
+      "Comparing sets done at different weights and rep counts.",
+      "Choosing a realistic opener for a powerlifting meet.",
+    ],
+    tips: [
+      "Use a set taken close to failure with good form. A set where you had several reps left will underestimate your max.",
+      "Treat the result as an estimate, not a target to attempt cold. Warm up properly and use a spotter or safety bars before trying a heavy single.",
+      "Your estimated max differs by lift. Calculate it separately for squat, bench press and deadlift.",
+      "Re-estimate every few weeks rather than chasing a new number every session.",
+    ],
+  },
+
+  "markup-calculator": {
+    howTo: [
+      "To find the markup on a product, enter its cost and selling price in the first box. You also see the profit and the gross margin.",
+      "To set a price, enter the cost and the markup percentage you want. The calculator gives the selling price and profit.",
+      "To work backwards, enter a selling price and the markup that was applied to find the original cost.",
+    ],
+    examples: [
+      {
+        title: "Finding markup and setting a price",
+        body: [
+          "You buy an item for 40 and sell it for 60. The profit is 20. Markup is profit divided by cost: 20 ÷ 40 = 50%. Gross margin is profit divided by price: 20 ÷ 60 = 33.33%.",
+          "You want a 120% markup on an item that costs 25. Multiply the cost by 1 + 1.20 = 2.2, which gives a selling price of 55 and a profit of 30.",
+          "Working backwards, a 55 price with a 120% markup means the cost was 55 ÷ 2.2 = 25.",
+        ],
+      },
+    ],
+    method: {
+      heading: "The markup formula",
+      formula: "markup % = (price − cost) ÷ cost × 100    price = cost × (1 + markup)",
+      paragraphs: [
+        "Markup measures how much you add on top of what you paid, as a percentage of that cost. A 100% markup doubles the cost, which some retailers call keystone pricing.",
+        "Margin uses the selling price as its base instead of cost, so it is always the smaller number. To convert, margin = markup ÷ (1 + markup). A 50% markup equals a 33.33% margin.",
+      ],
+    },
+    useCases: [
+      "Pricing products in a shop or online store from supplier costs.",
+      "Quoting jobs where materials are marked up by a set percentage.",
+      "Checking a wholesaler's suggested retail price.",
+      "Comparing your pricing with industry markup norms.",
+    ],
+    tips: [
+      "Don't confuse markup with margin when someone gives you a target. \"30% margin\" needs a 42.86% markup, not 30%.",
+      "Include shipping, duties and packaging in cost so the markup covers your real outlay.",
+      "A high markup does not guarantee profit if sales volume is low or overheads are large.",
+      "Round the final price to a sensible number, then re-check the markup that results.",
+    ],
+  },
+
+  "standard-deviation-calculator": {
+    howTo: [
+      "Paste or type your numbers, separated by commas, spaces, semicolons or new lines.",
+      "Choose Sample if your data is part of a larger group, or Population if it includes every value.",
+      "Read the standard deviation, variance, mean, count, sum, minimum, maximum and range.",
+      "Open the steps to see each part of the calculation and check it by hand.",
+    ],
+    examples: [
+      {
+        title: "Eight values",
+        code: "2, 4, 4, 4, 5, 5, 7, 9",
+        body: [
+          "The sum is 40 and there are 8 values, so the mean is 5.",
+          "Subtract the mean from each value and square the result: 9, 1, 1, 1, 0, 0, 4 and 16. These squared deviations add up to 32.",
+          "Population variance is 32 ÷ 8 = 4, so the population standard deviation is √4 = 2.",
+          "Sample variance divides by n − 1 instead: 32 ÷ 7 = 4.571, so the sample standard deviation is about 2.138.",
+        ],
+      },
+    ],
+    method: {
+      heading: "What standard deviation measures",
+      formula: "σ = √( Σ(x − mean)² ÷ N )    s = √( Σ(x − mean)² ÷ (n − 1) )",
+      paragraphs: [
+        "Standard deviation describes how spread out numbers are around their average. A small value means the numbers sit close to the mean, a large one means they are widely scattered.",
+        "Variance is the average squared distance from the mean. Squaring stops positive and negative deviations from cancelling out. Taking the square root returns the result to the original units.",
+        "The sample formula divides by n − 1 (Bessel's correction) because a sample tends to underestimate the spread of the whole group.",
+      ],
+    },
+    useCases: [
+      "Statistics homework and checking answers step by step.",
+      "Measuring consistency in test scores, manufacturing measurements or delivery times.",
+      "Gauging volatility in prices or returns.",
+      "Spotting outliers that sit far from the mean.",
+    ],
+    tips: [
+      "Most real-world data is a sample, so the sample option is usually correct.",
+      "Standard deviation is sensitive to outliers. One extreme value can inflate it a lot, so check your data for typing errors.",
+      "Do not compare standard deviations of data in different units or with very different means. Use the coefficient of variation (standard deviation ÷ mean) instead.",
+      "For roughly bell-shaped data, about 68% of values fall within one standard deviation of the mean, and about 95% within two.",
+    ],
+  },
+
+  "tip-calculator": {
+    howTo: [
+      "Enter the bill amount.",
+      "Tap a preset tip (10%, 15%, 18%, 20% or 25%) or drag the slider to any percentage from 0% to 50%.",
+      "Enter the number of people splitting the bill.",
+      "Turn on round up if you want the total rounded to the next whole dollar, which makes paying cash easier.",
+      "Read the tip, the total, and each person's share of both.",
+    ],
+    examples: [
+      {
+        title: "An $85 dinner for four",
+        body: [
+          "An 18% tip on $85 is 85 × 0.18 = $15.30, so the total is $100.30.",
+          "Split four ways, each person pays $100.30 ÷ 4 = $25.075, which rounds to about $25.08.",
+          "With round up turned on, the total becomes $101.00, the tip rises to $16.00 (an effective 18.8%) and each person pays $25.25.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How the tip is worked out",
+      formula: "tip = bill × tip % ÷ 100    per person = (bill + tip) ÷ people",
+      paragraphs: [
+        "The tip is a percentage of the bill. Adding it to the bill gives the total, and dividing by the number of people gives each share.",
+        "For a quick mental check, move the decimal point one place left to get 10% ($8.50 on $85), then add half again for 15% ($12.75) or double it for 20% ($17.00).",
+      ],
+    },
+    useCases: [
+      "Splitting a restaurant bill fairly among friends.",
+      "Tipping for delivery, taxis, salons and other services.",
+      "Working out what to leave when paying cash.",
+      "Checking a suggested tip printed on a receipt.",
+    ],
+    tips: [
+      "Many people tip on the pre-tax subtotal. Tipping on the total after tax is slightly more generous.",
+      "Check the bill for an included service charge before adding a tip, especially for large groups.",
+      "Tipping customs differ by country. In the US, 15% to 20% is typical for table service, while in many other countries tips are smaller or already included.",
+      "Splitting evenly is simplest, but if orders differ a lot, work out each person's subtotal and tip on that instead.",
+    ],
+  },
+
+  "ratio-calculator": {
+    howTo: [
+      "Choose Simplify to reduce a ratio, or Solve A:B = C:D to find a missing value.",
+      "For simplifying, enter the parts of the ratio. Add a third part if you have a three-part ratio.",
+      "For solving, fill in three of the four boxes in A : B = C : D and leave the unknown one empty.",
+      "Read the simplified ratio (with A ÷ B as a decimal and the first part as a percentage of the total) or the missing value.",
+    ],
+    examples: [
+      {
+        title: "Simplifying and scaling",
+        body: [
+          "Simplify 12:18. The greatest common divisor of 12 and 18 is 6, so 12:18 becomes 2:3.",
+          "A screen resolution of 1920 × 1080 has a GCD of 120, so its aspect ratio is 16:9.",
+          "A recipe uses 3 cups of flour to 4 cups of milk. To find the milk for 15 cups of flour, solve 3:4 = 15:D. Cross-multiplying gives D = 4 × 15 ÷ 3 = 20 cups.",
+          "Three-part ratios work the same way: 6:9:15 divides by 3 to give 2:3:5.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How ratios are simplified and solved",
+      formula: "simplify: divide every part by the GCD    solve: D = B × C ÷ A",
+      paragraphs: [
+        "A ratio compares quantities. Dividing every part by the same number keeps the comparison unchanged, so dividing by the greatest common divisor gives the simplest whole-number form.",
+        "Two equal ratios form a proportion. Because A ÷ B = C ÷ D, the cross products are equal (A × D = B × C), which lets you solve for any missing value.",
+        "Decimals are scaled up to whole numbers first, so 1.5:2 is treated as 15:20 and simplifies to 3:4.",
+      ],
+    },
+    useCases: [
+      "Scaling recipes up or down.",
+      "Finding screen or photo aspect ratios.",
+      "Mixing paint, concrete, fertilizer or cleaning solutions.",
+      "Reading map scales and model scales.",
+      "Splitting money or shares between people in a fixed proportion.",
+    ],
+    tips: [
+      "Keep the order consistent. 2:3 flour to sugar is not the same as 2:3 sugar to flour.",
+      "Use the same units for every part before comparing. Convert 1 liter to 1,000 mL rather than writing 1:250.",
+      "A ratio is not a fraction of the total. In 2:3, the first part is 2/5 (40%) of the whole, not 2/3.",
+      "When splitting money in a ratio, add the parts first. Sharing 100 in the ratio 2:3 gives 40 and 60.",
+    ],
+  },
+};

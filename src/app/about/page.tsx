@@ -35,6 +35,51 @@ export default function AboutPage() {
           growth hacks. Advertising (when approved) helps cover hosting and
           development so the tools can stay free to use.
         </p>
+        <h2 className="pt-2 text-xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">
+          What you will find here
+        </h2>
+        <ul className="list-disc space-y-2 pl-5">
+          <li>
+            <strong className="text-zinc-800 dark:text-zinc-200">Calculators</strong>{" "}
+            for money, math, school and fitness, such as percentages,
+            margins, fixed deposits, GPA, tips and one-rep max.
+          </li>
+          <li>
+            <strong className="text-zinc-800 dark:text-zinc-200">Unit converters</strong>{" "}
+            for length, weight, distance, temperature and area, built on the
+            exact international conversion factors.
+          </li>
+          <li>
+            <strong className="text-zinc-800 dark:text-zinc-200">Developer and data tools</strong>{" "}
+            for formatting JSON, XML and SQL, converting between formats,
+            comparing text and calculating subnets.
+          </li>
+        </ul>
+
+        <h2 className="pt-2 text-xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">
+          How we build and check each tool
+        </h2>
+        <p>
+          Every tool page explains how to use the tool, walks through at
+          least one worked example with real numbers, and describes the
+          formula or method behind the result in plain language. The examples
+          are calculated and checked before a page goes live, and each page
+          answers common questions in a short FAQ.
+        </p>
+        <p>
+          We aim for accuracy, but results are estimates for general
+          information. For anything important, such as money, health, grades
+          or legal deadlines, please double-check the figures. Our{" "}
+          <Link
+            href="/terms"
+            className="font-medium text-zinc-800 underline-offset-4 hover:underline dark:text-zinc-200"
+          >
+            terms of use
+          </Link>{" "}
+          explain this in more detail. If you spot a mistake, tell us and we
+          will fix it.
+        </p>
+
         <p>
           Questions, feedback, or corrections are welcome. Reach us at{" "}
           <a

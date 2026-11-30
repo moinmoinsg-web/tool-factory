@@ -1,0 +1,111 @@
+/** "About this tool" paragraphs, shown first in each tool guide. */
+export const overviews: Record<string, string[]> = {
+  "word-counter": [
+    "Word limits are everywhere: school essays, college application prompts, journal abstracts, job applications, product descriptions and search snippets all expect a certain length. Counting by hand is slow and error-prone, and word processors are not always open when you need a quick figure.",
+    "This counter gives you the main length measures at once, so you can trim or expand with confidence. Because it runs entirely in your browser, it is also safe for drafts you would rather not upload anywhere.",
+  ],
+  "fd-calculator": [
+    "A fixed deposit (also called a term deposit or certificate of deposit) locks your money with a bank for a set period at a guaranteed rate. Banks advertise the annual rate, but the amount you actually receive depends on how often interest is compounded and how long you keep the money in.",
+    "This calculator shows the full picture: the maturity amount, the interest you earn and the effective yield. That makes it easy to compare offers that look similar on paper.",
+  ],
+  "json-formatter": [
+    "JSON (JavaScript Object Notation) is the most common format for sending data between apps and servers. It is designed to be read by machines, so APIs usually send it as one long line with no spacing at all.",
+    "A formatter turns that wall of text into an indented, readable structure, and checks that it is valid along the way. It's one of the most-used tools in day-to-day web development, testing and data work.",
+  ],
+  "xml-to-json-converter": [
+    "Many older systems, government data feeds, RSS and SOAP services still speak XML, while most modern web apps and JavaScript code expect JSON. Converting between the two by hand is tedious and easy to get wrong, especially with attributes and repeated elements.",
+    "This converter applies clear, predictable rules so the JSON structure is easy to work with in code, and lets you adjust those rules for your data.",
+  ],
+  "json-to-csv-converter": [
+    "JSON is great for software but awkward for people who live in spreadsheets. CSV (comma-separated values) is the simplest table format there is, and almost every spreadsheet, database and analytics tool can import it.",
+    "This converter bridges the two. It turns a list of records into rows and columns, handles nested data, and produces a file that opens cleanly in Excel or Google Sheets.",
+  ],
+  "xml-formatter": [
+    "XML is still used widely in sitemaps, RSS feeds, Office documents, Android projects, SOAP APIs and countless configuration files. When it arrives minified or badly indented, even a short document is hard to follow.",
+    "This formatter restores a clean, consistent layout so you can see the structure at a glance, and it validates the document so you catch syntax errors before an app or parser does.",
+  ],
+  "percentage-calculator": [
+    "Percentages show up in shopping, school, finance and work, yet the questions come in several forms: a percentage of a number, what percent one number is of another, how much something changed, or what the original value was before a discount.",
+    "This calculator handles each of those questions in its own box and shows the formula it used, so you can see the working and trust the answer.",
+  ],
+  "margin-calculator": [
+    "Margin is one of the most important numbers in any business that sells products. It tells you how much of each sale is left after paying for the item itself, and it is the figure most investors, lenders and retail buyers ask about.",
+    "This calculator works out margin, markup and profit from your cost and price, and helps you price new products to hit a target. It also converts between margin and markup, since mixing them up is a common and expensive pricing error.",
+  ],
+  "gpa-calculator": [
+    "Your grade point average (GPA) summarizes your academic performance as a single number, usually on a 4.0 scale. Colleges, scholarships and employers often use it as a first filter, so it helps to know exactly where you stand.",
+    "This calculator weights each grade by its credit hours, supports Honors and AP/IB weighting, combines terms into a cumulative GPA and tells you what you need to reach a goal.",
+  ],
+  "date-calculator": [
+    "Counting days on a calendar is surprisingly easy to get wrong. Months have different lengths, leap years add a day, and it's easy to forget whether to count the first day.",
+    "This calculator handles the common date questions in one place: the gap between two dates, a date a set time from now, the weekday of any date, and an exact age. Each result shows how it was worked out.",
+  ],
+  "cm-to-inches": [
+    "Centimeters are used in most of the world, while inches remain standard in the United States and for some products everywhere, such as TV screens, bike wheels and pipe fittings. Converting between them comes up constantly when shopping online or following plans from another country.",
+    "This converter uses the exact international definition of the inch and shows results in both decimal inches and feet plus inches.",
+  ],
+  "kg-to-lbs": [
+    "Kilograms are the standard unit of mass in the metric system, while pounds are still used for body weight, groceries and shipping in the United States and, alongside stone, in the UK.",
+    "This converter uses the exact legal definition of the pound, so the results match official conversions to as many decimals as you need.",
+  ],
+  "km-to-miles": [
+    "Most countries measure road and race distances in kilometers, while the United States and the United Kingdom use miles on road signs. Runners, cyclists and travellers switch between the two all the time.",
+    "This converter uses the exact definition of the international mile, so results are precise for training logs, trip planning and race distances.",
+  ],
+  "celsius-to-fahrenheit": [
+    "Celsius is the temperature scale used for weather, cooking and medicine in most of the world. Fahrenheit is still the everyday scale in the United States and a few other places.",
+    "This converter turns Celsius into Fahrenheit and Kelvin instantly, and works the other way too, so you can read a forecast, follow a recipe or check a thermometer anywhere.",
+  ],
+  "fahrenheit-to-celsius": [
+    "If you're reading an American recipe, a US weather report or a thermostat set in Fahrenheit, you will often need the Celsius equivalent. The conversion involves both an offset and a scale factor, which makes it awkward to do in your head.",
+    "This converter does it exactly and shows the working, plus the Kelvin value for science and engineering use.",
+  ],
+  "acres-to-square-feet": [
+    "Acres are the traditional unit for land in the United States, the UK and several other countries, while houses and smaller plots are usually measured in square feet. Property listings, zoning rules and garden plans often mix the two.",
+    "This converter switches between acres and square feet and also gives square meters, hectares and square yards, so you can compare land in whatever unit you are given.",
+  ],
+  "pounds-to-ounces": [
+    "Pounds and ounces are the everyday units of weight in the United States, used for groceries, recipes, postage and baby weights. Converting between them is simple multiplication, but splitting decimal pounds into pounds and ounces trips many people up.",
+    "This converter handles both directions and also shows grams for metric recipes and scales.",
+  ],
+  "1rm-calculator": [
+    "Your one-rep max (1RM) is the heaviest weight you can lift once with good form. Many strength programs prescribe training weights as a percentage of it, but testing a true max is tiring and carries more injury risk.",
+    "This calculator estimates your 1RM from a lighter set of several reps, using six well-known formulas so you can see how much they agree, and gives you a percentage chart for planning workouts.",
+  ],
+  "sql-formatter": [
+    "SQL queries are often written quickly, copied from logs or generated by tools, which leaves them as one long, unreadable line. Clear formatting makes queries easier to understand, review and debug.",
+    "This formatter applies a consistent style: one major clause per line, indented join conditions and consistent keyword case. It runs in your browser, so your queries stay on your device.",
+  ],
+  "markup-calculator": [
+    "Markup is the amount added to the cost of a product to arrive at its selling price. Retailers, wholesalers, contractors and freelancers use it to price goods and quote jobs quickly.",
+    "This calculator finds the markup on an existing product, sets a price from a target markup or works backwards to the cost, and shows the matching gross margin so you never confuse the two.",
+  ],
+  "standard-deviation-calculator": [
+    "The average of a set of numbers tells you where the center is, but not how spread out the values are. Two classes can have the same average score while one has much more variation. Standard deviation measures that spread.",
+    "This calculator gives the standard deviation along with variance and other summary statistics, and shows each step so you can learn the method or check homework.",
+  ],
+  "tip-calculator": [
+    "Working out a tip in your head is easy for round numbers but harder when the bill is $73.48, the tip is 18% and four people are splitting it.",
+    "This calculator does the arithmetic instantly, splits the total evenly and can round up to a whole dollar to make cash payments simpler.",
+  ],
+  "ratio-calculator": [
+    "Ratios compare quantities: 2 parts water to 1 part concentrate, a 16:9 screen, or a 1:50 scale model. Simplifying a ratio makes it easier to understand, and solving a proportion lets you scale it to any size.",
+    "This calculator does both. It reduces ratios to lowest terms, including decimals and three-part ratios, and solves for a missing value in A : B = C : D.",
+  ],
+  "diff-checker": [
+    "When two versions of a document or file look almost the same, finding what actually changed by eye is slow and unreliable. A diff checker highlights the exact lines that were added or removed.",
+    "This tool works for any plain text: code, configuration files, contracts, lists or essays. Everything runs in your browser, so private text stays on your device.",
+  ],
+  "html-viewer": [
+    "Sometimes you just want to see what a piece of HTML looks like without creating a file, starting a server or opening developer tools. That is common when editing email templates, CMS snippets or code from a tutorial.",
+    "This viewer renders your HTML and CSS live, side by side with the code, inside a secure sandbox.",
+  ],
+  "ip-subnet-calculator": [
+    "Subnetting divides an IP network into smaller blocks. It underpins every network from a home router to a cloud data center, but the binary math behind it is easy to get wrong under pressure.",
+    "This calculator takes an IPv4 address and a prefix or mask and instantly shows the network boundaries, usable host range and masks you need for configuration and troubleshooting.",
+  ],
+  "binary-translator": [
+    "Everything a computer stores, including text, ends up as binary: long strings of 0s and 1s. Seeing how letters become bytes is a classic first step in learning computer science, and binary messages are a popular puzzle and gift idea.",
+    "This translator converts text to binary and back using UTF-8, the encoding used by almost every website, so it works for any language and for emoji.",
+  ],
+};

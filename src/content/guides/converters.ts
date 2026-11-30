@@ -1,0 +1,314 @@
+import type { ToolGuide } from "./types";
+
+export const converterGuides: Record<string, ToolGuide> = {
+  "cm-to-inches": {
+    howTo: [
+      "Type a length in centimeters to see it in inches and in feet plus inches.",
+      "Use the inches box to convert the other way, into centimeters, millimeters and meters.",
+      "If you know a height in feet and inches, enter both in the feet + inches box to get centimeters.",
+      "Check the quick reference table for common lengths such as 30 cm or 100 cm.",
+    ],
+    examples: [
+      {
+        title: "Converting a height both ways",
+        body: [
+          "A person is 170 cm tall. Dividing by 2.54 gives 170 ÷ 2.54 = 66.93 inches. Five feet is 60 inches, so that leaves 6.93 inches: about 5 ft 6.9 in.",
+          "Going the other way, 5 ft 9 in is (5 × 12) + 9 = 69 inches, and 69 × 2.54 = 175.26 cm.",
+          "A 15 cm ruler is 15 ÷ 2.54 = 5.91 inches long, just under 6 inches.",
+        ],
+      },
+    ],
+    method: {
+      heading: "The centimeter to inch formula",
+      formula: "inches = cm ÷ 2.54    cm = inches × 2.54",
+      paragraphs: [
+        "One inch is defined as exactly 2.54 centimeters, an international agreement in place since 1959. Because the factor is exact, the conversion has no rounding error beyond the decimals you choose to show.",
+        "To get feet and inches, divide the total inches by 12. The whole number is feet and the remainder is inches.",
+      ],
+    },
+    useCases: [
+      "Converting heights for medical forms, ID documents or dating profiles.",
+      "Checking clothing, shoe and bag sizes when shopping internationally.",
+      "Reading furniture, TV and screen dimensions.",
+      "Sewing, crafting and DIY projects where plans use a different unit.",
+    ],
+    tips: [
+      "Don't write 5.9 feet when you mean 5 ft 9 in. 5.9 feet is 5 ft 10.8 in.",
+      "For a fast estimate, multiply centimeters by 0.4. 50 cm is about 20 inches (the exact figure is 19.69).",
+      "Screen sizes are measured diagonally, so a 65-inch TV is about 165 cm corner to corner, not wide.",
+      "Round only at the end. Rounding each step can add up to noticeable errors on long measurements.",
+    ],
+  },
+
+  "kg-to-lbs": {
+    howTo: [
+      "Type a weight in kilograms to see it in pounds and in pounds plus ounces.",
+      "Use the pounds box to convert to kilograms, grams and stone.",
+      "Read the formula under each result to see exactly how it was calculated.",
+    ],
+    examples: [
+      {
+        title: "Body weight and luggage",
+        body: [
+          "70 kg ÷ 0.45359237 = 154.32 lb. The 0.32 lb remainder times 16 is 5.18 oz, so 70 kg is 154 lb 5.2 oz.",
+          "180 lb × 0.45359237 = 81.65 kg.",
+          "An airline's 23 kg checked-bag limit is 23 ÷ 0.45359237 = 50.71 lb, which is why it is usually quoted as 50 lb.",
+        ],
+      },
+      {
+        title: "Converting a recipe and a gym plate",
+        body: [
+          "A recipe asks for 1.5 kg of flour. 1.5 ÷ 0.45359237 = 3.31 lb, or 3 lb 4.9 oz.",
+          "A 20 kg barbell plate is 20 ÷ 0.45359237 = 44.09 lb. A 45 lb plate, common in US gyms, is 45 × 0.45359237 = 20.41 kg, so the two are close but not identical.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How kilograms and pounds convert",
+      formula: "lb = kg ÷ 0.45359237    kg = lb × 0.45359237",
+      paragraphs: [
+        "The international avoirdupois pound is defined as exactly 0.45359237 kilograms. That makes 1 kg equal to about 2.20462 lb.",
+        "A pound has 16 ounces and a stone has 14 pounds, so once you have pounds you can express a weight in either form.",
+      ],
+    },
+    useCases: [
+      "Tracking body weight on scales or apps set to a different unit.",
+      "Checking baggage limits for flights.",
+      "Following gym programs and reading plate weights.",
+      "Converting shipping weights and product specifications.",
+    ],
+    tips: [
+      "For a mental estimate, double the kilograms and add 10%. 50 kg becomes 100 + 10 = 110 lb, close to the exact 110.23 lb.",
+      "Decimal pounds are not pounds and ounces. 154.32 lb is 154 lb 5 oz, not 154 lb 32 oz.",
+      "UK body weights are often quoted in stone. 11 stone is 154 lb, which is about 69.85 kg.",
+      "In science and medicine, use kilograms throughout to avoid dosing or calculation mistakes.",
+    ],
+  },
+
+  "km-to-miles": {
+    howTo: [
+      "Enter a distance in kilometers to see it in miles and feet.",
+      "Use the miles box to convert miles to kilometers and meters.",
+      "Use the formula shown with each result to double-check or to repeat the calculation by hand.",
+    ],
+    examples: [
+      {
+        title: "Race distances and road trips",
+        body: [
+          "A 10K race is 10 ÷ 1.609344 = 6.214 miles. A 5K is 3.107 miles.",
+          "A marathon is 42.195 km, which is 42.195 ÷ 1.609344 = 26.219 miles. That is the familiar \"26.2 miles\".",
+          "Going the other way, a 26.2-mile course is 26.2 × 1.609344 = 42.165 km.",
+          "A speed limit of 100 km/h is about 62.1 mph, since the same factor applies to distance per hour.",
+        ],
+      },
+      {
+        title: "A cycling route",
+        body: [
+          "A 75 km bike ride is 75 ÷ 1.609344 = 46.60 miles.",
+          "A 3-mile walk is 3 × 1.609344 = 4.83 km, or 4,828 meters.",
+        ],
+      },
+    ],
+    method: {
+      heading: "The kilometer to mile formula",
+      formula: "miles = km ÷ 1.609344    km = miles × 1.609344",
+      paragraphs: [
+        "The international mile is exactly 1,609.344 meters, so one kilometer is about 0.621371 miles. Dividing by 1.609344 and multiplying by 0.621371 give the same answer.",
+        "One kilometer is also about 3,280.84 feet, which is useful for elevation and trail distances.",
+      ],
+    },
+    useCases: [
+      "Converting running, cycling and hiking distances.",
+      "Reading road signs and car speedometers abroad.",
+      "Planning trips with maps that use a different unit.",
+      "Comparing fuel economy or travel distances in articles from other countries.",
+    ],
+    tips: [
+      "Quick estimate: multiply kilometers by 0.6. 100 km is roughly 60 miles (exactly 62.14).",
+      "Another trick uses Fibonacci numbers: 5 miles is about 8 km and 8 miles is about 13 km.",
+      "Don't confuse statute miles with nautical miles. A nautical mile is 1.852 km and is used at sea and in aviation.",
+      "Keep pace units consistent. A pace of 5:00 per km equals about 8:03 per mile.",
+    ],
+  },
+
+  "celsius-to-fahrenheit": {
+    howTo: [
+      "Type a temperature in degrees Celsius to see it in Fahrenheit and Kelvin.",
+      "Use the second box to convert Fahrenheit back to Celsius.",
+      "Negative values work too, which is useful for freezer and winter temperatures.",
+      "Check the quick reference table for common temperatures.",
+    ],
+    examples: [
+      {
+        title: "Weather, body and oven temperatures",
+        body: [
+          "A 25 °C day: 25 × 9 ÷ 5 = 45, then 45 + 32 = 77 °F.",
+          "Normal body temperature of 37 °C: 37 × 1.8 + 32 = 98.6 °F.",
+          "An oven set to 180 °C: 180 × 1.8 + 32 = 356 °F, which is why recipes often round it to 350 °F.",
+          "−40 is the one temperature that is the same on both scales: −40 × 1.8 + 32 = −40.",
+        ],
+      },
+      {
+        title: "Kelvin for science class",
+        body: [
+          "Room temperature of 20 °C is 20 + 273.15 = 293.15 K, and 20 × 1.8 + 32 = 68 °F.",
+        ],
+      },
+    ],
+    method: {
+      heading: "The Celsius to Fahrenheit formula",
+      formula: "°F = °C × 9/5 + 32    K = °C + 273.15",
+      paragraphs: [
+        "Water freezes at 0 °C (32 °F) and boils at 100 °C (212 °F) at sea level. The Celsius range of 100 degrees covers 180 Fahrenheit degrees, so each Celsius degree equals 1.8 Fahrenheit degrees.",
+        "Multiply by 1.8 to scale the size of the degree, then add 32 to shift the starting point. Kelvin uses Celsius-sized degrees but starts at absolute zero, so you add 273.15.",
+      ],
+    },
+    useCases: [
+      "Understanding weather forecasts while travelling.",
+      "Converting oven temperatures in recipes.",
+      "Reading a thermometer in a different unit when someone is unwell.",
+      "Science homework that needs Kelvin.",
+    ],
+    tips: [
+      "Do the multiplication before adding 32. Adding first gives a wrong answer.",
+      "Quick estimate: double the Celsius figure and add 30. 20 °C becomes 70 °F (the exact value is 68 °F).",
+      "A temperature change converts without the 32. A rise of 10 °C is a rise of 18 °F.",
+      "Kelvin is written without the degree sign: 300 K, not 300 °K.",
+    ],
+  },
+
+  "fahrenheit-to-celsius": {
+    howTo: [
+      "Type a temperature in degrees Fahrenheit.",
+      "Read the result in degrees Celsius and in Kelvin, with the formula shown.",
+      "Use the quick reference table for common temperatures such as freezing, room temperature and baking.",
+    ],
+    examples: [
+      {
+        title: "Room, body and oven temperatures",
+        body: [
+          "A room at 72 °F: 72 − 32 = 40, and 40 × 5 ÷ 9 = 22.2 °C.",
+          "A body temperature of 98.6 °F: 98.6 − 32 = 66.6, and 66.6 × 5 ÷ 9 = 37 °C.",
+          "A recipe that says 350 °F: 350 − 32 = 318, and 318 × 5 ÷ 9 = 176.7 °C, usually rounded to 175 or 180 °C.",
+          "32 °F is exactly 0 °C, the freezing point of water.",
+        ],
+      },
+      {
+        title: "Freezer and fever thresholds",
+        body: [
+          "A freezer at 0 °F: (0 − 32) × 5 ÷ 9 = −17.8 °C.",
+          "A fever threshold of 100.4 °F: (100.4 − 32) × 5 ÷ 9 = 38 °C.",
+        ],
+      },
+    ],
+    method: {
+      heading: "The Fahrenheit to Celsius formula",
+      formula: "°C = (°F − 32) × 5/9",
+      paragraphs: [
+        "First remove the 32-degree offset, because the Fahrenheit scale puts the freezing point of water at 32 rather than 0. Then multiply by 5/9 (about 0.5556), because a Fahrenheit degree is smaller than a Celsius degree.",
+        "To get Kelvin, add 273.15 to the Celsius result.",
+      ],
+    },
+    useCases: [
+      "Converting American recipes and oven settings.",
+      "Reading US weather reports and thermostat settings.",
+      "Checking fever thresholds on a Fahrenheit thermometer.",
+      "Converting temperatures in lab notes or product specifications.",
+    ],
+    tips: [
+      "Subtract 32 before multiplying. Multiplying first is the most common mistake.",
+      "Quick estimate: subtract 30 and halve. 80 °F becomes 25 °C (the exact value is 26.7 °C).",
+      "For a temperature difference, skip the 32: a change of 9 °F is a change of 5 °C.",
+      "Fan (convection) ovens are often set about 20 °C (around 25 °F) lower than recipe temperatures. Follow your oven's guidance.",
+    ],
+  },
+
+  "acres-to-square-feet": {
+    howTo: [
+      "Enter an area in acres to see it in square feet, square meters, hectares and square yards.",
+      "Use the square feet box to convert a lot or floor area back to acres.",
+      "Check the quick reference table for common lot sizes like a quarter or half acre.",
+    ],
+    examples: [
+      {
+        title: "Lot sizes",
+        body: [
+          "A quarter-acre lot is 0.25 × 43,560 = 10,890 square feet. That equals about 1,011.71 square meters, or 0.1012 hectares.",
+          "A 5,000 sq ft city lot is 5,000 ÷ 43,560 = 0.1148 acres, a little over a tenth of an acre.",
+          "One full acre is 43,560 sq ft. A square acre would be about 208.7 feet on each side.",
+        ],
+      },
+      {
+        title: "A farm plot",
+        body: [
+          "A 2.5-acre plot is 2.5 × 43,560 = 108,900 sq ft, which is about 1.0117 hectares (just over one hectare).",
+        ],
+      },
+    ],
+    method: {
+      heading: "How acres convert to square feet",
+      formula: "sq ft = acres × 43,560    acres = sq ft ÷ 43,560",
+      paragraphs: [
+        "An acre is defined as 43,560 square feet. Historically it was the area of a strip one furlong (660 ft) long and one chain (66 ft) wide: 660 × 66 = 43,560.",
+        "Square meters come from the exact factor 1 sq ft = 0.09290304 m², and a hectare is 10,000 m², so one acre is about 0.4047 hectares. A square yard is 9 square feet.",
+      ],
+    },
+    useCases: [
+      "Comparing property listings that quote lot sizes in different units.",
+      "Estimating lawn seed, fertilizer or sod coverage.",
+      "Planning garden beds, fencing and farm plots.",
+      "Converting land areas between US and metric documents.",
+    ],
+    tips: [
+      "Area is not length. An acre has no fixed shape, so you cannot turn acres into a frontage width without knowing the depth.",
+      "Square feet and feet squared are the same thing, but \"10 feet square\" means a 10 × 10 ft area (100 sq ft).",
+      "Listing figures are often rounded. Use a survey for anything legal or financial.",
+      "Product coverage (for example \"covers 5,000 sq ft\") is usually per application, so check how many passes you need.",
+    ],
+  },
+
+  "pounds-to-ounces": {
+    howTo: [
+      "Enter a weight in pounds to see it in ounces and grams.",
+      "Use the ounces box to convert to pounds, including a pounds-plus-ounces form.",
+      "Use the quick reference table for common weights.",
+    ],
+    examples: [
+      {
+        title: "Kitchen and parcel weights",
+        body: [
+          "2.75 lb × 16 = 44 oz. In grams, 2.75 × 453.59237 = 1,247.38 g.",
+          "A 50 oz package is 50 ÷ 16 = 3.125 lb. The 0.125 lb remainder is 0.125 × 16 = 2 oz, so it is 3 lb 2 oz.",
+          "A recipe calling for 1.5 lb of potatoes needs 24 oz.",
+        ],
+      },
+      {
+        title: "A newborn's weight",
+        body: [
+          "A baby weighing 7.4 lb: keep the 7 pounds, then 0.4 × 16 = 6.4 oz, so 7 lb 6.4 oz. In grams that is 7.4 × 453.59237 = 3,356.6 g.",
+          "Going the other way, 8 lb 3 oz is (8 × 16) + 3 = 131 oz, which is 131 ÷ 16 = 8.1875 lb.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How pounds and ounces convert",
+      formula: "oz = lb × 16    lb = oz ÷ 16",
+      paragraphs: [
+        "In the avoirdupois system used for everyday weights in the US and UK, one pound is exactly 16 ounces. One ounce is 28.349523125 grams and one pound is 453.59237 grams.",
+        "To split decimal pounds into pounds and ounces, keep the whole number as pounds and multiply the decimal part by 16.",
+      ],
+    },
+    useCases: [
+      "Following recipes and reading food labels.",
+      "Weighing parcels to estimate postage.",
+      "Recording a newborn baby's weight.",
+      "Portioning meat, cheese and produce.",
+    ],
+    tips: [
+      "Weight ounces and fluid ounces are different. A fluid ounce measures volume, so 8 fl oz of flour does not weigh 8 oz.",
+      "Troy ounces (used for gold and silver) weigh about 31.1 g, more than a regular 28.35 g ounce.",
+      "3.5 lb is 3 lb 8 oz, not 3 lb 5 oz. Always multiply the decimal part by 16.",
+      "Kitchen scales are often accurate only to a few grams, so do not over-round small amounts.",
+    ],
+  },
+};
