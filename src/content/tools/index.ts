@@ -339,7 +339,7 @@ export const tools: ToolDefinition[] = [
           "Yes. The calculator is free with no signup, and all calculations run in your browser. The numbers you enter are never sent to or stored on a server.",
       },
     ],
-    relatedSlugs: ["cm-to-inches", "margin-calculator", "gpa-calculator", "date-calculator", "fd-calculator", "word-counter"],
+    relatedSlugs: ["cm-to-inches", "margin-calculator", "gpa-calculator", "date-calculator", "fd-calculator", "word-counter", "ratio-calculator"],
   },
   {
     slug: "margin-calculator",
@@ -392,7 +392,7 @@ export const tools: ToolDefinition[] = [
           "Yes. The calculator is free with no signup, and every calculation runs in your browser. The prices and costs you enter are never sent to or stored on a server.",
       },
     ],
-    relatedSlugs: ["percentage-calculator", "fd-calculator", "json-to-csv-converter"],
+    relatedSlugs: ["percentage-calculator", "fd-calculator", "json-to-csv-converter", "ratio-calculator"],
   },
   {
     slug: "gpa-calculator",
@@ -995,7 +995,7 @@ export const tools: ToolDefinition[] = [
       { question: "What does rounding up do?", answer: "It rounds the total up to the next whole dollar and adjusts the tip to match, which makes paying in cash easier." },
       { question: "Is my data sent to a server?", answer: "No. Everything is calculated in your browser, so the amounts you enter never leave your device." },
     ],
-    relatedSlugs: ["percentage-calculator", "margin-calculator", "markup-calculator", "standard-deviation-calculator", "gpa-calculator"],
+    relatedSlugs: ["percentage-calculator", "margin-calculator", "markup-calculator", "standard-deviation-calculator", "gpa-calculator", "ratio-calculator"],
   },
   {
     slug: "binary-translator",
@@ -1016,6 +1016,27 @@ export const tools: ToolDefinition[] = [
       { question: "Is my data sent to a server?", answer: "No. Everything runs in your browser, so your text never leaves your device." },
     ],
     relatedSlugs: ["diff-checker", "html-viewer", "sql-formatter", "word-counter", "json-formatter"],
+  },
+  {
+    slug: "ratio-calculator",
+    keyword: "ratio calculator",
+    title: "Ratio Calculator",
+    description:
+      "Simplify ratios to their lowest terms or solve for a missing value in A : B = C : D. Handles decimals and three-part ratios.",
+    metaTitle: "Ratio Calculator \u2014 Simplify Ratios & Solve A:B = C:D",
+    metaDescription:
+      "Free ratio calculator. Simplify any ratio, solve for the missing value in A:B = C:D, and see the decimal and percentage. Instant, private, no sign-up.",
+    faq: [
+      { question: "How do I simplify a ratio?", answer: "Divide every part of the ratio by their greatest common divisor (GCD). For 12:18 the GCD is 6, so the simplified ratio is 2:3." },
+      { question: "How do I solve a ratio for a missing value?", answer: "Use cross-multiplication. For A:B = C:D, D = (B x C) / A. For 3:4 = 15:D, D = (4 x 15) / 3 = 20." },
+      { question: "Can the ratio calculator handle decimals?", answer: "Yes. Decimals are scaled to whole numbers first, so 1.5:2 becomes 3:4 after simplifying." },
+      { question: "Can I use a three-part ratio?", answer: "Yes. Fill in the optional C box and all three values are divided by their common GCD, for example 6:9:15 simplifies to 2:3:5." },
+      { question: "What is the difference between a ratio and a fraction?", answer: "A ratio compares parts to each other (2:3), while a fraction compares a part to the whole (2/5). The calculator also shows the first part as a percentage of the total for two-part ratios." },
+      { question: "How do I scale a recipe or map with a ratio?", answer: "Choose Solve A:B = C:D, enter the original ratio in A and B, then enter the new amount in C to get the scaled amount in D." },
+      { question: "Can a ratio contain zero?", answer: "A part can be 0 (for example 0:5), but at least one value must be above 0, and the divisor in a proportion cannot be 0." },
+      { question: "Is my data sent to a server?", answer: "No. Everything is calculated in your browser, so your numbers never leave your device." },
+    ],
+    relatedSlugs: ["percentage-calculator", "fd-calculator", "margin-calculator", "tip-calculator", "standard-deviation-calculator"],
   },
 ];
 
