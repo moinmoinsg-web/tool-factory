@@ -1,8 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { AdUnit } from "@/components/AdSense";
 import { groupToolsByCategory } from "@/content/categories";
 import { getAllTools } from "@/content/tools";
 import { SITE_NAME } from "@/lib/site";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   const tools = getAllTools();
