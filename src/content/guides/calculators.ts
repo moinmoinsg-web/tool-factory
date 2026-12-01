@@ -405,4 +405,44 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "When splitting money in a ratio, add the parts first. Sharing 100 in the ratio 2:3 gives 40 and 60.",
     ],
   },
+  "lcm-calculator": {
+    howTo: [
+      "Type two or more positive whole numbers into the box, separated by commas or spaces, for example 12, 18 or 4 6 10.",
+      "Read the least common multiple (LCM) in the first result card. It updates as you type.",
+      "Check the greatest common factor (GCF) in the second card. The two results are linked, so seeing both is a handy cross-check.",
+      "Use the prime factorization list underneath to see why the answer is what it is, or to copy the steps into homework.",
+    ],
+    examples: [
+      {
+        title: "LCM of two and three numbers",
+        body: [
+          "Find the LCM of 12 and 18. Prime factorizations: 12 = 2^2 × 3 and 18 = 2 × 3^2. Take the highest power of each prime: 2^2 and 3^2. Multiply them: 4 × 9 = 36. The GCF is 2 × 3 = 6, and the check works: 12 × 18 ÷ 6 = 216 ÷ 6 = 36.",
+          "Find the LCM of 4, 6 and 10. Factorizations: 4 = 2^2, 6 = 2 × 3, 10 = 2 × 5. Highest powers: 2^2, 3 and 5, so the LCM is 4 × 3 × 5 = 60. The GCF of the three numbers is 2.",
+          "Add 1/4 + 1/6. The common denominator is the LCM of 4 and 6, which is 12. Then 1/4 = 3/12 and 1/6 = 2/12, so the sum is 5/12.",
+          "Two buses leave a station together. One runs every 21 minutes and the other every 6 minutes. The LCM of 21 and 6 is 42, so they next leave together after 42 minutes.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How the least common multiple is found",
+      formula: "LCM(a, b) = a × b ÷ GCF(a, b)",
+      paragraphs: [
+        "A multiple of a number is what you get by multiplying it by 1, 2, 3 and so on. The common multiples of a set of numbers are the values that appear in all of their lists, and the least common multiple is the smallest of them.",
+        "The calculator uses the Euclidean algorithm to find the GCF of two numbers, then applies LCM = a × b ÷ GCF. For more than two numbers it folds the calculation: the LCM of the first two numbers, then the LCM of that result with the third, and so on.",
+        "The prime factorization method gives the same answer. Break each number into primes and, for every prime, keep the highest exponent that appears in any of the numbers. Multiply the results together.",
+      ],
+    },
+    useCases: [
+      "Finding a common denominator to add or subtract fractions.",
+      "Working out when repeating schedules, shifts, or maintenance cycles coincide.",
+      "Solving school and exam problems on multiples and divisibility.",
+      "Syncing gears, patterns or tiling lengths that repeat at different intervals.",
+    ],
+    tips: [
+      "The LCM is never smaller than the largest number you enter. If your answer is smaller, something is wrong.",
+      "If one number divides evenly into the other, the LCM is simply the larger number: LCM(5, 15) = 15.",
+      "For two numbers with no common factor, such as 7 and 11, the LCM is their product, 77.",
+      "Do not confuse LCM with GCF. Use the LCM for common denominators and the GCF for simplifying fractions.",
+    ],
+  },
 };

@@ -1040,6 +1040,27 @@ export const tools: ToolDefinition[] = [
     ],
     relatedSlugs: ["percentage-calculator", "fd-calculator", "margin-calculator", "tip-calculator", "standard-deviation-calculator"],
   },
+  {
+    slug: "lcm-calculator",
+    keyword: "lcm calculator",
+    title: "LCM Calculator",
+    description:
+      "Find the least common multiple of two or more numbers instantly, with the greatest common factor and prime factorization shown for each number.",
+    metaTitle: "LCM Calculator \u2014 Least Common Multiple of 2+ Numbers",
+    metaDescription:
+      "Free LCM calculator. Find the least common multiple of two or more numbers, plus the GCF and prime factorization. Instant, private, no sign-up.",
+    faq: [
+      { question: "What is the least common multiple (LCM)?", answer: "The LCM of a set of numbers is the smallest positive number that every one of them divides into evenly. The LCM of 4 and 6 is 12." },
+      { question: "How do I find the LCM of two numbers?", answer: "Divide the product of the numbers by their greatest common factor. For 12 and 18 the GCF is 6, so LCM = (12 x 18) / 6 = 36." },
+      { question: "How do I find the LCM using prime factorization?", answer: "Write each number as a product of primes, then multiply each prime raised to the highest power it has in any number. For 12 = 2^2 x 3 and 18 = 2 x 3^2 the LCM is 2^2 x 3^2 = 36." },
+      { question: "Can I find the LCM of more than two numbers?", answer: "Yes. Enter as many as 20 numbers. The calculator finds the LCM of the first two, then the LCM of that result with the next number, and so on. For 4, 6 and 10 the LCM is 60." },
+      { question: "What is the LCM used for?", answer: "The most common use is finding a common denominator to add or subtract fractions. It also helps with repeating schedules, such as when two events with different cycles next coincide." },
+      { question: "What is the difference between LCM and GCF?", answer: "The LCM is the smallest number all inputs divide into, so it is at least as large as the biggest input. The GCF is the largest number that divides into all inputs, so it is no larger than the smallest input." },
+      { question: "What is the LCM of two prime numbers?", answer: "Their product, because they share no common factors. The LCM of 7 and 11 is 77." },
+      { question: "Is my data sent to a server?", answer: "No. Everything is calculated in your browser, so your numbers never leave your device." },
+    ],
+    relatedSlugs: ["ratio-calculator", "percentage-calculator", "standard-deviation-calculator", "gpa-calculator", "margin-calculator"],
+  },
 ];
 
 export function getAllTools(): ToolDefinition[] {

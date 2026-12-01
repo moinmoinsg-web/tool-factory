@@ -20,6 +20,7 @@ import { SqlFormatterWidget } from "@/components/SqlFormatterWidget";
 import { IpSubnetCalculatorWidget } from "@/components/IpSubnetCalculatorWidget";
 import { StandardDeviationCalculatorWidget } from "@/components/StandardDeviationCalculatorWidget";
 import { BinaryTranslatorWidget } from "@/components/BinaryTranslatorWidget";
+import { LcmCalculatorWidget } from "@/components/LcmCalculatorWidget";
 import { RatioCalculatorWidget } from "@/components/RatioCalculatorWidget";
 import { TipCalculatorWidget } from "@/components/TipCalculatorWidget";
 import { HtmlViewerWidget } from "@/components/HtmlViewerWidget";
@@ -95,6 +96,9 @@ export function ToolShell({ tool }: ToolShellProps) {
   }
   if (tool.slug === "binary-translator") {
     return <BinaryTranslatorWidget />;
+  }
+  if (tool.slug === "lcm-calculator") {
+    return <LcmCalculatorWidget />;
   }
   if (tool.slug === "ratio-calculator") {
     return <RatioCalculatorWidget />;
