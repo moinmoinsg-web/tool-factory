@@ -445,4 +445,44 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "Do not confuse LCM with GCF. Use the LCM for common denominators and the GCF for simplifying fractions.",
     ],
   },
+  "gcf-calculator": {
+    howTo: [
+      "Type two or more positive whole numbers into the box, separated by commas or spaces, for example 48, 18 or 24 36 60.",
+      "Read the greatest common factor (GCF) in the first result card. It updates as you type.",
+      "For two numbers, follow the Euclidean algorithm steps to see how the answer was reached, and check the list of all common factors.",
+      "Use the simplified fraction line to reduce the first two numbers to lowest terms in one step.",
+    ],
+    examples: [
+      {
+        title: "GCF of two and three numbers",
+        body: [
+          "Find the GCF of 48 and 18. Euclidean steps: 48 = 2 × 18 + 12, then 18 = 1 × 12 + 6, then 12 = 2 × 6 + 0. The last non-zero remainder is 6, so the GCF is 6. The common factors of 48 and 18 are 1, 2, 3 and 6.",
+          "Find the GCF of 24, 36 and 60. Factorizations: 24 = 2^3 × 3, 36 = 2^2 × 3^2, 60 = 2^2 × 3 × 5. Take the lowest power of each shared prime: 2^2 and 3. Multiply: 4 × 3 = 12.",
+          "Simplify 42/56. The GCF of 42 and 56 is 14, so 42 ÷ 14 = 3 and 56 ÷ 14 = 4. The simplified fraction is 3/4.",
+          "A floor measures 120 cm by 84 cm and you want the largest square tiles with no cutting. The GCF of 120 and 84 is 12, so the tiles are 12 cm squares: 10 across and 7 down, 70 tiles in total.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How the greatest common factor is found",
+      formula: "GCF(a, b) = GCF(b, a mod b), stopping when the remainder is 0",
+      paragraphs: [
+        "A factor of a number divides into it with no remainder. The common factors of a set of numbers are the factors they all share, and the greatest common factor is the largest of those.",
+        "The calculator uses the Euclidean algorithm. Divide the larger number by the smaller one, replace the larger number with the smaller and the smaller with the remainder, and repeat until the remainder is 0. The last non-zero remainder is the GCF. For more than two numbers it folds the calculation: the GCF of the first two, then the GCF of that result with the third, and so on.",
+        "The prime factorization method gives the same answer. Break each number into primes and, for every prime that all the numbers share, keep the lowest exponent. Multiply the results together. The LCM is linked by LCM(a, b) = a × b ÷ GCF(a, b).",
+      ],
+    },
+    useCases: [
+      "Simplifying fractions to lowest terms, such as 42/56 to 3/4.",
+      "Reducing ratios, for example 48:18 to 8:3.",
+      "Splitting items into the largest equal groups or cutting material into the largest equal pieces.",
+      "Homework and exam problems on factors, divisibility and number theory.",
+    ],
+    tips: [
+      "The GCF is never larger than the smallest number you enter. If your answer is bigger, something is wrong.",
+      "If one number divides evenly into the other, the GCF is the smaller number: GCF(5, 15) = 5.",
+      "Two numbers with a GCF of 1, such as 17 and 31, are called coprime, and a fraction made from them cannot be simplified.",
+      "Do not confuse GCF with LCM. Use the GCF to simplify and the LCM to find common denominators.",
+    ],
+  },
 };

@@ -22,7 +22,7 @@ export const categories: ToolCategory[] = [
     id: "math",
     name: "Math, statistics & school",
     description: "Percentages, ratios, statistics and grade calculations.",
-    slugs: ["percentage-calculator", "ratio-calculator", "lcm-calculator", "standard-deviation-calculator", "gpa-calculator"],
+    slugs: ["percentage-calculator", "ratio-calculator", "lcm-calculator", "gcf-calculator", "standard-deviation-calculator", "gpa-calculator"],
   },
   {
     id: "converters",

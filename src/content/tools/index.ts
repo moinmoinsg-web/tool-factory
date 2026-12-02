@@ -1059,7 +1059,28 @@ export const tools: ToolDefinition[] = [
       { question: "What is the LCM of two prime numbers?", answer: "Their product, because they share no common factors. The LCM of 7 and 11 is 77." },
       { question: "Is my data sent to a server?", answer: "No. Everything is calculated in your browser, so your numbers never leave your device." },
     ],
-    relatedSlugs: ["ratio-calculator", "percentage-calculator", "standard-deviation-calculator", "gpa-calculator", "margin-calculator"],
+    relatedSlugs: ["gcf-calculator", "ratio-calculator", "percentage-calculator", "standard-deviation-calculator", "gpa-calculator"],
+  },
+  {
+    slug: "gcf-calculator",
+    keyword: "gcf calculator",
+    title: "GCF Calculator",
+    description:
+      "Find the greatest common factor of two or more numbers instantly, with Euclidean algorithm steps, all common factors, the LCM and a simplified fraction.",
+    metaTitle: "GCF Calculator \u2014 Greatest Common Factor of 2+ Numbers",
+    metaDescription:
+      "Free GCF calculator. Find the greatest common factor (GCD) of two or more numbers with steps, common factors and LCM. Instant, private, no sign-up.",
+    faq: [
+      { question: "What is the greatest common factor (GCF)?", answer: "The GCF of a set of numbers is the largest whole number that divides into all of them with no remainder. The GCF of 12 and 18 is 6." },
+      { question: "Is the GCF the same as the GCD or HCF?", answer: "Yes. Greatest common factor (GCF), greatest common divisor (GCD) and highest common factor (HCF) are three names for the same value." },
+      { question: "How do I find the GCF of two numbers?", answer: "Use the Euclidean algorithm: divide the larger number by the smaller, then repeat with the smaller number and the remainder until the remainder is 0. For 48 and 18: 48 = 2 x 18 + 12, 18 = 1 x 12 + 6, 12 = 2 x 6 + 0, so the GCF is 6." },
+      { question: "How do I find the GCF using prime factorization?", answer: "Write each number as a product of primes and multiply the primes they share, using the lowest power of each. For 24 = 2^3 x 3, 36 = 2^2 x 3^2 and 60 = 2^2 x 3 x 5 the GCF is 2^2 x 3 = 12." },
+      { question: "Can I find the GCF of more than two numbers?", answer: "Yes. Enter as many as 20 numbers. The calculator finds the GCF of the first two, then the GCF of that result with the next number, and so on. For 24, 36 and 60 the GCF is 12." },
+      { question: "How do I use the GCF to simplify a fraction?", answer: "Divide the numerator and denominator by their GCF. For 42/56 the GCF is 14, so the fraction simplifies to 3/4." },
+      { question: "What if the GCF is 1?", answer: "Then the numbers are coprime, meaning they share no factor other than 1. The GCF of 17 and 31 is 1, and a fraction such as 17/31 is already in lowest terms." },
+      { question: "Is my data sent to a server?", answer: "No. Everything is calculated in your browser, so your numbers never leave your device." },
+    ],
+    relatedSlugs: ["lcm-calculator", "ratio-calculator", "percentage-calculator", "standard-deviation-calculator", "gpa-calculator"],
   },
 ];
 

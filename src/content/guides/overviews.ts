@@ -92,6 +92,10 @@ export const overviews: Record<string, string[]> = {
     "Ratios compare quantities: 2 parts water to 1 part concentrate, a 16:9 screen, or a 1:50 scale model. Simplifying a ratio makes it easier to understand, and solving a proportion lets you scale it to any size.",
     "This calculator does both. It reduces ratios to lowest terms, including decimals and three-part ratios, and solves for a missing value in A : B = C : D.",
   ],
+  "gcf-calculator": [
+    "The greatest common factor, or GCF, is the largest whole number that divides evenly into two or more numbers. It is also called the greatest common divisor (GCD) or highest common factor (HCF). You need it to simplify fractions, reduce ratios and split things into equal groups.",
+    "This calculator accepts two or more whole numbers and returns the GCF and the LCM. For two numbers it also shows the Euclidean algorithm step by step, lists every common factor, and simplifies a fraction made from the first two numbers.",
+  ],
   "lcm-calculator": [
     "The least common multiple, or LCM, is the smallest number that two or more numbers all divide into evenly. It is the key to adding fractions with different denominators and to working out when repeating cycles line up again.",
     "This calculator accepts two or more whole numbers, returns the LCM and the greatest common factor, and shows the prime factorization of every number so you can follow the method or check homework.",
