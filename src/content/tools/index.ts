@@ -1082,6 +1082,28 @@ export const tools: ToolDefinition[] = [
     ],
     relatedSlugs: ["lcm-calculator", "ratio-calculator", "percentage-calculator", "standard-deviation-calculator", "gpa-calculator"],
   },
+  {
+    slug: "proportion-calculator",
+    keyword: "proportion calculator",
+    title: "Proportion Calculator",
+    description:
+      "Solve a proportion A / B = C / D for the missing value. Enter any three numbers and get the answer with cross-multiplication steps and a check.",
+    metaTitle: "Proportion Calculator \u2014 Solve A/B = C/D for x",
+    metaDescription:
+      "Free proportion calculator. Solve for the missing value in A/B = C/D with cross-multiplication steps and a check. Instant, private, no sign-up.",
+    faq: [
+      { question: "What is a proportion?", answer: "A proportion is an equation stating that two ratios or fractions are equal, for example 3/4 = 15/20." },
+      { question: "How do I solve a proportion?", answer: "Cross-multiply and divide. For A/B = C/x, x = (B x C) / A. For 3/4 = 15/x, x = (4 x 15) / 3 = 20." },
+      { question: "How do I use this proportion calculator?", answer: "Type any three of the four values A, B, C and D and leave one box empty. The calculator solves the empty one and shows the formula it used." },
+      { question: "What is cross-multiplication?", answer: "It means multiplying the numerator of each fraction by the denominator of the other. In A/B = C/D the cross-products A x D and B x C must be equal." },
+      { question: "Can I use decimals?", answer: "Yes. For 1.5/2 = x/10 the answer is rearranged as x = (1.5 x 10) / 2 = 7.5." },
+      { question: "How do I scale a recipe with a proportion?", answer: "If 250 g of flour serves 4 people, set 250/4 = x/10 to find the flour for 10 people: x = (250 x 10) / 4 = 625 g." },
+      { question: "What is the difference between a ratio and a proportion?", answer: "A ratio compares two quantities, such as 3:4. A proportion states that two ratios are equal. Use the Ratio Calculator to simplify a single ratio." },
+      { question: "Why does the calculator say a value cannot be 0?", answer: "The value you divide by cannot be zero, because division by zero is undefined. For example, A cannot be 0 when solving for D." },
+      { question: "Is my data sent to a server?", answer: "No. Everything is calculated in your browser, so your numbers never leave your device." },
+    ],
+    relatedSlugs: ["ratio-calculator", "percentage-calculator", "gcf-calculator", "lcm-calculator", "standard-deviation-calculator"],
+  },
 ];
 
 export function getAllTools(): ToolDefinition[] {

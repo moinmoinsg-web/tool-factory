@@ -92,6 +92,10 @@ export const overviews: Record<string, string[]> = {
     "Ratios compare quantities: 2 parts water to 1 part concentrate, a 16:9 screen, or a 1:50 scale model. Simplifying a ratio makes it easier to understand, and solving a proportion lets you scale it to any size.",
     "This calculator does both. It reduces ratios to lowest terms, including decimals and three-part ratios, and solves for a missing value in A : B = C : D.",
   ],
+  "proportion-calculator": [
+    "A proportion says two ratios are equal, such as 3/4 = 15/20. Proportions let you scale recipes, convert map distances, work out unit prices and find a missing side of similar shapes.",
+    "Fill in any three of the four values in A / B = C / D and leave one box empty. The calculator solves the missing value by cross-multiplication, shows the working and checks that the cross-products match.",
+  ],
   "gcf-calculator": [
     "The greatest common factor, or GCF, is the largest whole number that divides evenly into two or more numbers. It is also called the greatest common divisor (GCD) or highest common factor (HCF). You need it to simplify fractions, reduce ratios and split things into equal groups.",
     "This calculator accepts two or more whole numbers and returns the GCF and the LCM. For two numbers it also shows the Euclidean algorithm step by step, lists every common factor, and simplifies a fraction made from the first two numbers.",

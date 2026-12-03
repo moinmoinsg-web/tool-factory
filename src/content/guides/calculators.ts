@@ -485,4 +485,45 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "Do not confuse GCF with LCM. Use the GCF to simplify and the LCM to find common denominators.",
     ],
   },
+  "proportion-calculator": {
+    howTo: [
+      "Enter any three of the four values A, B, C and D in the equation A / B = C / D.",
+      "Leave the fourth box empty. The calculator treats it as the unknown and solves it as you type.",
+      "Read the missing value in the result card, then check the formula line to see the cross-multiplication used.",
+      "Use the cross-products check: A × D and B × C should be equal. Change any box to explore another scenario.",
+    ],
+    examples: [
+      {
+        title: "Solving for each position",
+        body: [
+          "Solve 3/4 = 15/x. Cross-multiply: x = (4 × 15) ÷ 3 = 60 ÷ 3 = 20. Check: 3 × 20 = 60 and 4 × 15 = 60.",
+          "Solve 2/5 = x/45. Here x = (2 × 45) ÷ 5 = 90 ÷ 5 = 18. Check: 2/5 = 0.4 and 18/45 = 0.4.",
+          "Solve x/8 = 9/12. Here x = (8 × 9) ÷ 12 = 72 ÷ 12 = 6. Check: 9/12 simplifies to 3/4 and 6/8 simplifies to 3/4.",
+          "A recipe uses 250 g of flour for 4 servings. For 10 servings set 250/4 = x/10: x = (250 × 10) ÷ 4 = 2500 ÷ 4 = 625 g.",
+          "A model is built at 1:50. A part measuring 3.2 cm on the model is 1/50 = 3.2/x, so x = (50 × 3.2) ÷ 1 = 160 cm in real life.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How a proportion is solved",
+      formula: "A / B = C / D  →  A × D = B × C",
+      paragraphs: [
+        "A proportion states that two fractions are equal. Multiplying both sides by B × D removes the denominators and leaves A × D = B × C, the cross-product rule.",
+        "To find the unknown, isolate it. A = (B × C) ÷ D, B = (A × D) ÷ C, C = (A × D) ÷ B and D = (B × C) ÷ A. The calculator picks the right formula for whichever box you leave empty.",
+        "The method works because equal ratios describe the same rate. If 3 parts go with 4 parts, then 15 parts must go with 20, since both sides are multiplied by 5. Division by zero is undefined, so the divisor in each formula cannot be 0.",
+      ],
+    },
+    useCases: [
+      "Scaling recipes up or down for a different number of servings.",
+      "Reading maps and scale models, or converting between drawing and real-world sizes.",
+      "Finding the missing side of similar triangles and other similar shapes.",
+      "Comparing unit prices and working out cost for a different quantity.",
+    ],
+    tips: [
+      "Keep the same units in matching positions. If A and C are both grams, B and D must both be servings.",
+      "Write the proportion with like quantities on the same side before you enter numbers, for example grams over servings on both sides.",
+      "Use the cross-products check to catch typing mistakes: A × D must equal B × C.",
+      "To simplify a single ratio instead of solving a proportion, use the Ratio Calculator.",
+    ],
+  },
 };
