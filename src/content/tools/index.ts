@@ -1104,6 +1104,28 @@ export const tools: ToolDefinition[] = [
     ],
     relatedSlugs: ["ratio-calculator", "percentage-calculator", "gcf-calculator", "lcm-calculator", "standard-deviation-calculator"],
   },
+  {
+    slug: "mean-median-mode-calculator",
+    keyword: "mean median mode calculator",
+    title: "Mean, Median, Mode Calculator",
+    description:
+      "Find the mean, median, mode and range of any list of numbers. Paste your data and get the sorted list, sum and count instantly.",
+    metaTitle: "Mean Median Mode Calculator \u2014 Free Online Tool",
+    metaDescription:
+      "Free mean, median, mode and range calculator. Paste a list of numbers and get every result with the sorted data. Instant, private, no sign-up.",
+    faq: [
+      { question: "What are the mean, median and mode?", answer: "They are three measures of the centre of a data set. The mean is the average, the median is the middle value when sorted, and the mode is the most frequent value." },
+      { question: "How do I calculate the mean?", answer: "Add all the numbers and divide by how many there are. For 4, 8, 6, 5, 3, 8, 9 the sum is 43 and the count is 7, so the mean is 43 / 7 = 6.14." },
+      { question: "How do I find the median?", answer: "Sort the numbers. With an odd count, the median is the middle value. With an even count, it is the average of the two middle values. For 2, 4, 4, 6, 10, 12 the median is (4 + 6) / 2 = 5." },
+      { question: "How do I find the mode?", answer: "Count how often each value appears. The mode is the value that appears most. In 4, 8, 6, 5, 3, 8, 9 the mode is 8 because it appears twice." },
+      { question: "Can a data set have more than one mode?", answer: "Yes. In 1, 2, 2, 3, 3, 4 both 2 and 3 appear twice, so the set is bimodal. If every value appears once, there is no mode." },
+      { question: "What is the range?", answer: "The range is the largest value minus the smallest value. For 3, 4, 5, 6, 8, 8, 9 the range is 9 - 3 = 6." },
+      { question: "When should I use the median instead of the mean?", answer: "Use the median when the data has extreme outliers, such as incomes or house prices, because the median is not pulled by a few very large or small values." },
+      { question: "How do I enter the numbers?", answer: "Type or paste them separated by commas, spaces or new lines. Decimals and negative numbers are supported." },
+      { question: "Is my data sent to a server?", answer: "No. Everything is calculated in your browser, so your numbers never leave your device." },
+    ],
+    relatedSlugs: ["standard-deviation-calculator", "percentage-calculator", "ratio-calculator", "gpa-calculator", "proportion-calculator"],
+  },
 ];
 
 export function getAllTools(): ToolDefinition[] {

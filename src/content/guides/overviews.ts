@@ -92,6 +92,10 @@ export const overviews: Record<string, string[]> = {
     "Ratios compare quantities: 2 parts water to 1 part concentrate, a 16:9 screen, or a 1:50 scale model. Simplifying a ratio makes it easier to understand, and solving a proportion lets you scale it to any size.",
     "This calculator does both. It reduces ratios to lowest terms, including decimals and three-part ratios, and solves for a missing value in A : B = C : D.",
   ],
+  "mean-median-mode-calculator": [
+    "The mean, median and mode are the three most common ways to describe the centre of a set of numbers. The mean is the average, the median is the middle value once the numbers are sorted, and the mode is the value that appears most often.",
+    "Paste or type your numbers and this calculator returns the mean, median, mode and range, along with the sorted list, count, sum, minimum and maximum so you can check every step.",
+  ],
   "proportion-calculator": [
     "A proportion says two ratios are equal, such as 3/4 = 15/20. Proportions let you scale recipes, convert map distances, work out unit prices and find a missing side of similar shapes.",
     "Fill in any three of the four values in A / B = C / D and leave one box empty. The calculator solves the missing value by cross-multiplication, shows the working and checks that the cross-products match.",

@@ -526,4 +526,44 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "To simplify a single ratio instead of solving a proportion, use the Ratio Calculator.",
     ],
   },
+  "mean-median-mode-calculator": {
+    howTo: [
+      "Type or paste your numbers into the box, separated by commas, spaces or new lines. Decimals and negative numbers work.",
+      "Read the mean, median, mode and range in the result cards. The numbers update as you type.",
+      "Check the sorted list underneath. The median is read from this list, so it is a quick way to confirm the result.",
+      "Look at the count, sum, minimum and maximum to make sure every value you meant to include was read.",
+    ],
+    examples: [
+      {
+        title: "Odd, even and tied data sets",
+        body: [
+          "Data 4, 8, 6, 5, 3, 8, 9. Sorted: 3, 4, 5, 6, 8, 8, 9. Sum = 43 and count = 7, so mean = 43 ÷ 7 = 6.14. The middle (4th) value is 6, so median = 6. The value 8 appears twice, so mode = 8. Range = 9 − 3 = 6.",
+          "Data 2, 4, 4, 6, 10, 12. The count is 6, an even number, so the median is the average of the 3rd and 4th values: (4 + 6) ÷ 2 = 5. Sum = 38, so mean = 38 ÷ 6 = 6.33. Mode = 4 and range = 12 − 2 = 10.",
+          "Data 1, 2, 2, 3, 3, 4. Both 2 and 3 appear twice, so the modes are 2 and 3. Sum = 15, so mean = 15 ÷ 6 = 2.5, and median = (2 + 3) ÷ 2 = 2.5.",
+          "Test scores 72, 85, 90, 85, 68. Sorted: 68, 72, 85, 85, 90. Sum = 400, so mean = 400 ÷ 5 = 80. Median = 85 and mode = 85. Range = 90 − 68 = 22.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How mean, median and mode are found",
+      formula: "mean = sum ÷ count  |  median = middle of sorted list  |  mode = most frequent value",
+      paragraphs: [
+        "The mean adds every value and divides by the number of values. It uses all of the data, which makes it sensitive to outliers: one very large number can pull the mean far from the typical value.",
+        "The median needs the data sorted. With n values and n odd, it is the value at position (n + 1) ÷ 2. With n even, it is the average of the values at positions n ÷ 2 and n ÷ 2 + 1. Because it only depends on the middle, it resists outliers.",
+        "The mode counts how often each value occurs and reports the highest count. A set can have one mode, several modes, or none when every value appears exactly once. The range, largest minus smallest, adds a simple measure of spread.",
+      ],
+    },
+    useCases: [
+      "Averaging test scores, then checking the median to see the typical student.",
+      "Summarising survey answers, prices or measurements in a report.",
+      "Finding the most common shoe size, order quantity or rating with the mode.",
+      "Checking homework for statistics and maths classes.",
+    ],
+    tips: [
+      "Report the median instead of the mean when a few values are far larger or smaller than the rest, such as incomes.",
+      "Make sure all numbers use the same unit before pasting them in.",
+      "A data set with no repeated values has no mode. That is a correct result, not an error.",
+      "For spread around the mean, use the Standard Deviation Calculator.",
+    ],
+  },
 };
