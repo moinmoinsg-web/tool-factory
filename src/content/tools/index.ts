@@ -1126,6 +1126,27 @@ export const tools: ToolDefinition[] = [
     ],
     relatedSlugs: ["standard-deviation-calculator", "percentage-calculator", "ratio-calculator", "gpa-calculator", "proportion-calculator"],
   },
+  {
+    slug: "markdown-to-html",
+    keyword: "markdown to html",
+    title: "Markdown to HTML Converter",
+    description:
+      "Convert Markdown to clean HTML instantly. Paste your Markdown, see the HTML and a live preview, and copy the result with one click.",
+    metaTitle: "Markdown to HTML Converter \u2014 Free Online Tool",
+    metaDescription:
+      "Free Markdown to HTML converter. Paste Markdown and get clean HTML with a live preview. Runs in your browser, private, no sign-up.",
+    faq: [
+      { question: "How do I convert Markdown to HTML?", answer: "Paste your Markdown into the left box. The HTML appears on the right immediately. Click Copy HTML to copy it." },
+      { question: "Which Markdown syntax is supported?", answer: "Headings (# to ######), bold, italic, inline code, fenced code blocks, links, images, bullet and numbered lists, blockquotes and horizontal rules." },
+      { question: "How is a heading converted?", answer: "A line starting with # becomes an h1, ## becomes an h2, and so on. For example, '# Hello World' becomes <h1>Hello World</h1>." },
+      { question: "How are bold and italic converted?", answer: "Text wrapped in double asterisks becomes <strong>, and text wrapped in single asterisks becomes <em>. So **bold** becomes <strong>bold</strong>." },
+      { question: "How do I make a link?", answer: "Write [text](url). For example [Example](https://example.com) becomes <a href=\"https://example.com\">Example</a>." },
+      { question: "What happens to raw HTML in my Markdown?", answer: "It is escaped, so tags such as <script> are shown as text instead of running. This keeps the output safe to preview and paste." },
+      { question: "Does it support tables or footnotes?", answer: "Not yet. This converter covers the common core of Markdown. For tables, write the HTML table by hand or use a full CommonMark tool." },
+      { question: "Is my text uploaded anywhere?", answer: "No. The conversion happens in your browser, so your Markdown never leaves your device." },
+    ],
+    relatedSlugs: ["html-viewer", "diff-checker", "xml-formatter", "json-formatter", "sql-formatter"],
+  },
 ];
 
 export function getAllTools(): ToolDefinition[] {

@@ -58,6 +58,7 @@ export const categories: ToolCategory[] = [
       "html-viewer",
       "ip-subnet-calculator",
       "binary-translator",
+      "markdown-to-html",
     ],
   },
 ];

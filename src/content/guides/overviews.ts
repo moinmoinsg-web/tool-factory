@@ -124,4 +124,8 @@ export const overviews: Record<string, string[]> = {
     "Everything a computer stores, including text, ends up as binary: long strings of 0s and 1s. Seeing how letters become bytes is a classic first step in learning computer science, and binary messages are a popular puzzle and gift idea.",
     "This translator converts text to binary and back using UTF-8, the encoding used by almost every website, so it works for any language and for emoji.",
   ],
+  "markdown-to-html": [
+    "Markdown is a lightweight way to write formatted text using plain characters: # for headings, asterisks for bold and italic, and dashes for lists. Browsers cannot display Markdown directly, so it has to be converted to HTML first.",
+    "Paste your Markdown here and this converter returns clean HTML with a live preview. It handles the common core of Markdown, escapes any raw HTML for safety, and runs entirely in your browser.",
+  ],
 };

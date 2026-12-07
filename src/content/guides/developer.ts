@@ -391,4 +391,51 @@ export const developerGuides: Record<string, ToolGuide> = {
       "If decoding produces an error, a byte may be missing or mistyped, so the bytes no longer form valid UTF-8.",
     ],
   },
+  "markdown-to-html": {
+    howTo: [
+      "Type or paste your Markdown into the left box. A sample is loaded so you can see how it works.",
+      "Read the HTML in the right box. It updates as you type, so there is no convert button to press.",
+      "Check the preview underneath to see how the HTML will look in a browser.",
+      "Click Copy HTML and paste the result into your CMS, email template or source file.",
+    ],
+    examples: [
+      {
+        title: "Headings, emphasis, lists and links",
+        body: [
+          "The Markdown line '# Hello World' becomes <h1>Hello World</h1>. Each extra # lowers the level by one, so '## Title' becomes <h2>Title</h2>.",
+          "The line 'This is **bold** and *italic* text.' becomes <p>This is <strong>bold</strong> and <em>italic</em> text.</p>. Double asterisks give strong text and single asterisks give emphasis.",
+          "A list written as three lines starting with '- ' (Apples, Bananas, Cherries) becomes one <ul> element containing three <li> items. Lines starting with '1. ' and '2. ' become an <ol> with two <li> items.",
+          "The text 'Visit [Example](https://example.com) and run \`npm start\`.' becomes <p>Visit <a href=\"https://example.com\">Example</a> and run <code>npm start</code>.</p>.",
+        ],
+      },
+      {
+        title: "Code blocks and raw HTML",
+        body: [
+          "A fenced block with js on the opening line and the code let a = 1 < 2; inside becomes <pre><code class=\"language-js\">let a = 1 &lt; 2;</code></pre>. The < is turned into &lt; so the browser shows it instead of reading it as a tag.",
+          "Raw HTML is escaped in the same way. The input <script>x</script> **a** becomes <p>&lt;script&gt;x&lt;/script&gt; <strong>a</strong></p>, so a pasted script can never run in the preview.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How Markdown is converted to HTML",
+      paragraphs: [
+        "The converter works in two passes. First it reads the text line by line and decides which block each line belongs to: a heading, a list item, a quote, a code fence, a horizontal rule or a paragraph. Blank lines separate blocks, and consecutive plain lines are joined into one paragraph.",
+        "Second, it processes the text inside each block. Code spans are set aside first so their contents are not changed. Then special characters (&, <, > and quotes) are escaped, and the patterns for images, links, bold and italic are replaced with their HTML tags.",
+        "Escaping before formatting is what keeps the output safe. Anything that looks like HTML in your input is shown as text, and links with unusual protocols are replaced with #.",
+      ],
+      formula: "# text → <h1>  |  **text** → <strong>  |  *text* → <em>  |  [text](url) → <a href>  |  - item → <li>",
+    },
+    useCases: [
+      "Turning a README or documentation draft into HTML for a web page.",
+      "Preparing blog posts written in Markdown for a CMS that only accepts HTML.",
+      "Building HTML email content from quickly written notes.",
+      "Checking exactly which tags a piece of Markdown produces before publishing.",
+    ],
+    tips: [
+      "Leave a blank line between a paragraph and the list or heading that follows it so each block is detected correctly.",
+      "Put a space after the # in a heading and after the - in a list item. Without it the line stays plain text.",
+      "Tables and footnotes are not supported. Write those parts as HTML directly.",
+      "Because raw HTML is escaped, paste HTML into the HTML Viewer if you want to see it rendered.",
+    ],
+  },
 };

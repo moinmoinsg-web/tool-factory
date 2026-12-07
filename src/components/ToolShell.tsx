@@ -23,6 +23,7 @@ import { BinaryTranslatorWidget } from "@/components/BinaryTranslatorWidget";
 import { GcfCalculatorWidget } from "@/components/GcfCalculatorWidget";
 import { ProportionCalculatorWidget } from "@/components/ProportionCalculatorWidget";
 import { MeanMedianModeCalculatorWidget } from "@/components/MeanMedianModeCalculatorWidget";
+import { MarkdownToHtmlWidget } from "@/components/MarkdownToHtmlWidget";
 import { LcmCalculatorWidget } from "@/components/LcmCalculatorWidget";
 import { RatioCalculatorWidget } from "@/components/RatioCalculatorWidget";
 import { TipCalculatorWidget } from "@/components/TipCalculatorWidget";
@@ -105,6 +106,9 @@ export function ToolShell({ tool }: ToolShellProps) {
   }
   if (tool.slug === "mean-median-mode-calculator") {
     return <MeanMedianModeCalculatorWidget />;
+  }
+  if (tool.slug === "markdown-to-html") {
+    return <MarkdownToHtmlWidget />;
   }
   if (tool.slug === "gcf-calculator") {
     return <GcfCalculatorWidget />;
