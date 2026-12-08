@@ -128,4 +128,8 @@ export const overviews: Record<string, string[]> = {
     "Markdown is a lightweight way to write formatted text using plain characters: # for headings, asterisks for bold and italic, and dashes for lists. Browsers cannot display Markdown directly, so it has to be converted to HTML first.",
     "Paste your Markdown here and this converter returns clean HTML with a live preview. It handles the common core of Markdown, escapes any raw HTML for safety, and runs entirely in your browser.",
   ],
+  "slope-calculator": [
+    "Slope is the number that tells you how steep a line is and which way it goes. It appears everywhere from algebra homework to wheelchair ramps, roof pitch, road grades and the trend line on a chart.",
+    "Enter any two points and this calculator finds the slope as a decimal and a simplified fraction, writes the line's equation in slope-intercept form, and converts the slope to an angle and a percentage grade. It also gives the distance and midpoint between the points, all in your browser.",
+  ],
 };

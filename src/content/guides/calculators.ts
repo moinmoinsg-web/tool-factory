@@ -566,4 +566,51 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "For spread around the mean, use the Standard Deviation Calculator.",
     ],
   },
+  "slope-calculator": {
+    howTo: [
+      "Type the coordinates of the first point into x₁ and y₁, and the second point into x₂ and y₂. Decimals and negative numbers work.",
+      "Read the slope in the first result card. When both differences are whole numbers or short decimals, the simplified fraction is shown underneath.",
+      "Check the equation card for the line in slope-intercept form, y = mx + b, and the angle card for the slope in degrees.",
+      "Use the lines below the cards to follow the working: the rise and run, the y-intercept, the grade as a percentage, the distance between the points and the midpoint.",
+    ],
+    examples: [
+      {
+        title: "A rising line and a falling line",
+        body: [
+          "Points (1, 2) and (4, 8). The rise is 8 − 2 = 6 and the run is 4 − 1 = 3, so m = 6 ÷ 3 = 2. The y-intercept is b = 2 − 2 × 1 = 0, so the equation is y = 2x. The angle is arctan(2) = 63.4349°, the grade is 200%, the distance is √(3² + 6²) = √45 ≈ 6.7082 and the midpoint is (2.5, 5).",
+          "Points (−2, 5) and (6, 1). The rise is 1 − 5 = −4 and the run is 6 − (−2) = 8, so m = −4 ÷ 8 = −1/2 = −0.5. The y-intercept is b = 5 − (−0.5 × −2) = 5 − 1 = 4, giving y = −0.5x + 4. The negative slope means the line falls from left to right; its angle is −26.5651°, the distance is √(8² + 4²) = √80 ≈ 8.9443 and the midpoint is (2, 3).",
+        ],
+        code: "(1, 2) → (4, 8):   m = 6 / 3  = 2     y = 2x\n(-2, 5) → (6, 1):  m = -4 / 8 = -0.5  y = -0.5x + 4",
+      },
+      {
+        title: "Vertical lines and real-world grades",
+        body: [
+          "Points (3, 7) and (3, −2). The run is 3 − 3 = 0, so the slope would be −9 ÷ 0, which is undefined. The line is vertical and its equation is x = 3. The distance between the points is simply 9.",
+          "A road climbs 15 m over a horizontal distance of 300 m. Treat it as the points (0, 0) and (300, 15): m = 15 ÷ 300 = 0.05. As a grade that is 0.05 × 100 = 5%, and as an angle it is arctan(0.05) ≈ 2.8624°. Grades are almost always quoted as percentages, so a 5% road is far gentler than a 5° one.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How slope is calculated",
+      formula: "m = (y₂ − y₁) / (x₂ − x₁)   ·   b = y₁ − m·x₁   ·   angle = arctan(m)",
+      paragraphs: [
+        "Slope compares how far a line moves up or down (the rise) with how far it moves across (the run). Subtract the y-values to get the rise and the x-values to get the run, then divide. The order of the points does not matter as long as you subtract in the same order for both: (2 − 8) ÷ (1 − 4) is also 2.",
+        "Once m is known, the y-intercept follows from y = mx + b. Substitute either point and solve for b, which gives b = y₁ − m × x₁. That is where the line crosses the y-axis.",
+        "To describe steepness in other ways, the calculator converts m to an angle with arctan and to a grade by multiplying by 100%. The distance uses the Pythagorean theorem, √(run² + rise²), and the midpoint averages the coordinates. If the run is 0 the line is vertical and the slope is undefined; if the rise is 0 the line is horizontal and the slope is 0.",
+      ],
+    },
+    useCases: [
+      "Checking algebra and coordinate-geometry homework, including slope-intercept form.",
+      "Working out road, path and ramp grades, for example comparing a ramp against an accessibility limit.",
+      "Finding the rate of change between two data points, such as price per unit or distance per hour.",
+      "Estimating roof pitch or the incline of a driveway from two measured heights.",
+    ],
+    tips: [
+      "Subtract in the same order on top and bottom. Mixing y₂ − y₁ with x₁ − x₂ flips the sign of the answer.",
+      "Watch double negatives: 6 − (−2) is 8, not 4. Most slope mistakes come from this step.",
+      "Do not confuse grade and angle. A 100% grade is a 45° angle, not a vertical wall.",
+      "Undefined is a valid answer for a vertical line. It is not the same as a slope of 0, which is a flat line.",
+      "To scale a rate up to a new quantity, the Proportion Calculator is a quicker fit than writing out a line.",
+    ],
+  },
 };

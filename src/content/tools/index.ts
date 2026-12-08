@@ -1102,7 +1102,7 @@ export const tools: ToolDefinition[] = [
       { question: "Why does the calculator say a value cannot be 0?", answer: "The value you divide by cannot be zero, because division by zero is undefined. For example, A cannot be 0 when solving for D." },
       { question: "Is my data sent to a server?", answer: "No. Everything is calculated in your browser, so your numbers never leave your device." },
     ],
-    relatedSlugs: ["ratio-calculator", "percentage-calculator", "gcf-calculator", "lcm-calculator", "standard-deviation-calculator"],
+    relatedSlugs: ["ratio-calculator", "percentage-calculator", "gcf-calculator", "lcm-calculator", "slope-calculator"],
   },
   {
     slug: "mean-median-mode-calculator",
@@ -1146,6 +1146,28 @@ export const tools: ToolDefinition[] = [
       { question: "Is my text uploaded anywhere?", answer: "No. The conversion happens in your browser, so your Markdown never leaves your device." },
     ],
     relatedSlugs: ["html-viewer", "diff-checker", "xml-formatter", "json-formatter", "sql-formatter"],
+  },
+  {
+    slug: "slope-calculator",
+    keyword: "slope calculator",
+    title: "Slope Calculator",
+    description:
+      "Find the slope of a line through two points. Get the slope as a decimal and fraction, the equation y = mx + b, the angle, grade, distance and midpoint.",
+    metaTitle: "Slope Calculator \u2014 Find Slope from Two Points",
+    metaDescription:
+      "Free slope calculator. Enter two points to get the slope (rise over run), y = mx + b equation, angle, grade, distance and midpoint. Instant, no sign-up.",
+    faq: [
+      { question: "What is slope?", answer: "Slope measures how steep a line is. It is the change in y divided by the change in x between two points on the line, often called rise over run." },
+      { question: "How do I find the slope from two points?", answer: "Use m = (y2 - y1) / (x2 - x1). For the points (1, 2) and (4, 8), m = (8 - 2) / (4 - 1) = 6 / 3 = 2." },
+      { question: "How do I use this slope calculator?", answer: "Type the coordinates x1, y1, x2 and y2 of two points. The slope, equation, angle, grade, distance and midpoint update as you type." },
+      { question: "What does a negative slope mean?", answer: "The line falls from left to right. For (-2, 5) and (6, 1), m = (1 - 5) / (6 - (-2)) = -4 / 8 = -0.5." },
+      { question: "What is the slope of a vertical line?", answer: "It is undefined, because the run (x2 - x1) is 0 and division by zero is undefined. The line's equation is x = a constant, such as x = 3." },
+      { question: "What is the slope of a horizontal line?", answer: "It is 0, because the rise (y2 - y1) is 0. The equation is y = a constant." },
+      { question: "How do I get the equation y = mx + b?", answer: "Find m first, then the y-intercept b = y1 - m x x1. For (-2, 5) with m = -0.5, b = 5 - (-0.5 x -2) = 5 - 1 = 4, so y = -0.5x + 4." },
+      { question: "How do I convert slope to an angle or grade?", answer: "The angle is arctan(m) in degrees and the grade is m x 100%. A slope of 0.05 is a 5% grade and an angle of about 2.86 degrees." },
+      { question: "Is my data sent to a server?", answer: "No. Everything is calculated in your browser, so your numbers never leave your device." },
+    ],
+    relatedSlugs: ["proportion-calculator", "ratio-calculator", "percentage-calculator", "gcf-calculator", "mean-median-mode-calculator"],
   },
 ];
 
