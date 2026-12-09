@@ -1169,6 +1169,28 @@ export const tools: ToolDefinition[] = [
     ],
     relatedSlugs: ["proportion-calculator", "ratio-calculator", "percentage-calculator", "gcf-calculator", "mean-median-mode-calculator"],
   },
+  {
+    slug: "pythagorean-theorem-calculator",
+    keyword: "pythagorean theorem calculator",
+    title: "Pythagorean Theorem Calculator",
+    description:
+      "Find the missing side of a right triangle with a² + b² = c². Solve for the hypotenuse or either leg and get the angles, area, perimeter and step-by-step working.",
+    metaTitle: "Pythagorean Theorem Calculator \u2014 Find Any Side of a Right Triangle",
+    metaDescription:
+      "Free Pythagorean theorem calculator. Enter two sides to find the hypotenuse or a missing leg with a\u00b2 + b\u00b2 = c\u00b2, plus angles, area, perimeter and steps.",
+    faq: [
+      { question: "What is the Pythagorean theorem?", answer: "In any right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides: a\u00b2 + b\u00b2 = c\u00b2. The hypotenuse c is the longest side, opposite the right angle." },
+      { question: "How do I find the hypotenuse?", answer: "Square both legs, add them and take the square root: c = \u221a(a\u00b2 + b\u00b2). For legs 3 and 4, c = \u221a(9 + 16) = \u221a25 = 5." },
+      { question: "How do I find a missing leg?", answer: "Subtract the square of the known leg from the square of the hypotenuse, then take the square root: b = \u221a(c\u00b2 \u2212 a\u00b2). For a = 5 and c = 13, b = \u221a(169 \u2212 25) = \u221a144 = 12." },
+      { question: "How do I use this Pythagorean theorem calculator?", answer: "Pick the side you want to find (hypotenuse c, side a or side b), then type the other two sides. The answer, angles, area, perimeter and working update as you type." },
+      { question: "Why does it say the hypotenuse must be longer?", answer: "The hypotenuse is always the longest side of a right triangle. If c is not larger than the known leg, c\u00b2 \u2212 a\u00b2 would be zero or negative, so no right triangle exists." },
+      { question: "Does the theorem work for any triangle?", answer: "No. a\u00b2 + b\u00b2 = c\u00b2 only holds for right triangles (one 90\u00b0 angle). For other triangles use the law of cosines, c\u00b2 = a\u00b2 + b\u00b2 \u2212 2ab cos C." },
+      { question: "What is a Pythagorean triple?", answer: "A set of three whole numbers that satisfy a\u00b2 + b\u00b2 = c\u00b2, such as 3-4-5, 5-12-13, 8-15-17 and 7-24-25. Multiples like 6-8-10 also work." },
+      { question: "How are the angles calculated?", answer: "Angle A = arctan(a \u00f7 b) and angle B = arctan(b \u00f7 a), shown in degrees. Together they always add up to 90\u00b0. For a 3-4-5 triangle they are about 36.8699\u00b0 and 53.1301\u00b0." },
+      { question: "Is my data sent to a server?", answer: "No. Everything is calculated in your browser, so your numbers never leave your device." },
+    ],
+    relatedSlugs: ["slope-calculator", "ratio-calculator", "proportion-calculator", "acres-to-square-feet", "cm-to-inches"],
+  },
 ];
 
 export function getAllTools(): ToolDefinition[] {

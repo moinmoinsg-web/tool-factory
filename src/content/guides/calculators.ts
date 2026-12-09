@@ -613,4 +613,59 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "To scale a rate up to a new quantity, the Proportion Calculator is a quicker fit than writing out a line.",
     ],
   },
+  "pythagorean-theorem-calculator": {
+    howTo: [
+      "Choose what you want to find: the hypotenuse c, side a or side b. The hypotenuse is the longest side, opposite the right angle; a and b are the two legs that form the right angle.",
+      "Type the two sides you know. Decimals work, and any unit is fine as long as both sides use the same one. The answer is in that same unit.",
+      "Read the missing side in the first result card. If it is not a whole number, it is rounded to four decimal places.",
+      "Check the other cards for the two acute angles in degrees, the area and the perimeter, and follow the step-by-step working underneath to see exactly how the answer was reached.",
+    ],
+    examples: [
+      {
+        title: "Finding the hypotenuse",
+        body: [
+          "Legs a = 3 and b = 4. Square them: 3² = 9 and 4² = 16. Add: 9 + 16 = 25. Take the square root: c = √25 = 5. This is the classic 3-4-5 triangle. Its area is 3 × 4 ÷ 2 = 6, its perimeter is 3 + 4 + 5 = 12, and its angles are A = arctan(3 ÷ 4) ≈ 36.8699° and B = arctan(4 ÷ 3) ≈ 53.1301°, which add up to 90°.",
+          "Legs a = 7 and b = 10 do not give a whole number. 7² + 10² = 49 + 100 = 149, so c = √149 ≈ 12.2066. The area is 7 × 10 ÷ 2 = 35 and the perimeter is 7 + 10 + 12.2066 ≈ 29.2066.",
+        ],
+        code: "a = 3, b = 4:   c² = 9 + 16 = 25     c = 5\na = 7, b = 10:  c² = 49 + 100 = 149  c ≈ 12.2066",
+      },
+      {
+        title: "Finding a missing leg",
+        body: [
+          "Hypotenuse c = 13 and leg a = 5. Square both: 13² = 169 and 5² = 25. Subtract: 169 − 25 = 144. Take the square root: b = √144 = 12. That is the 5-12-13 triple, with an area of 5 × 12 ÷ 2 = 30 and a perimeter of 5 + 12 + 13 = 30.",
+          "A 12 ft ladder stands with its foot 3 ft from a wall. The ladder is the hypotenuse, so the height it reaches is √(12² − 3²) = √(144 − 9) = √135 ≈ 11.619 ft. The angle between the ladder and the ground is arccos(3 ÷ 12) ≈ 75.5225°, close to the 75° that ladder safety guides recommend.",
+        ],
+        code: "c = 13, a = 5:  b² = 169 − 25 = 144  b = 12\nc = 12, a = 3:  b² = 144 − 9 = 135   b ≈ 11.619",
+      },
+      {
+        title: "Screen sizes and room diagonals",
+        body: [
+          "TVs and monitors are sold by their diagonal. A 55-inch 16:9 screen has sides in the ratio 16 : 9, whose diagonal is √(16² + 9²) = √337 ≈ 18.3576 units. Scaling to 55 inches gives a width of 55 × 16 ÷ 18.3576 ≈ 47.9367 in and a height of 55 × 9 ÷ 18.3576 ≈ 26.9644 in.",
+          "To check that a 12 ft × 16 ft room or slab is square, measure the diagonal. It should be √(12² + 16²) = √(144 + 256) = √400 = 20 ft exactly; if it is not, the corners are not at 90°.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How the Pythagorean theorem works",
+      formula: "a² + b² = c²   ·   c = √(a² + b²)   ·   a = √(c² − b²)   ·   b = √(c² − a²)",
+      paragraphs: [
+        "In a right triangle, if you draw a square on each side, the area of the square on the hypotenuse equals the combined area of the squares on the two legs. Written with side lengths, that is a² + b² = c².",
+        "To find the hypotenuse, add the squares of the legs and take the square root. To find a leg, subtract the square of the known leg from the square of the hypotenuse and take the square root. Because the hypotenuse is always the longest side, c² − a² must be positive; if it is not, the measurements cannot form a right triangle and the calculator shows an error.",
+        "The extra results use basic trigonometry and geometry. Angle A, opposite side a, is arctan(a ÷ b); angle B is arctan(b ÷ a); the third angle is 90°. The area of a right triangle is half the product of the legs, a × b ÷ 2, and the perimeter is a + b + c.",
+      ],
+    },
+    useCases: [
+      "Checking geometry and trigonometry homework, including Pythagorean triples and word problems.",
+      "DIY and construction: ladder reach, roof rafter length, stair stringers and checking that corners are square with the 3-4-5 method.",
+      "Working out a screen's width and height from its diagonal size and aspect ratio.",
+      "Finding the straight-line distance between two points on a map or grid, where the horizontal and vertical offsets are the legs.",
+    ],
+    tips: [
+      "Make sure the side you call c really is the hypotenuse, the one opposite the right angle. Putting a leg in as c is the most common mistake.",
+      "Square first, then add or subtract, then take the root. √(3² + 4²) is 5, but 3 + 4 is 7: you cannot add the sides directly.",
+      "Use the same unit for every side. Convert inches to centimetres (or feet to inches) before you start, for example with the CM to Inches converter.",
+      "Only use a² + b² = c² for right triangles. If no angle is 90°, you need the law of cosines instead.",
+      "For the distance between two coordinates, the Slope Calculator applies the same theorem and also gives the slope and midpoint.",
+    ],
+  },
 };

@@ -25,6 +25,7 @@ import { ProportionCalculatorWidget } from "@/components/ProportionCalculatorWid
 import { MeanMedianModeCalculatorWidget } from "@/components/MeanMedianModeCalculatorWidget";
 import { MarkdownToHtmlWidget } from "@/components/MarkdownToHtmlWidget";
 import { SlopeCalculatorWidget } from "@/components/SlopeCalculatorWidget";
+import { PythagoreanTheoremCalculatorWidget } from "@/components/PythagoreanTheoremCalculatorWidget";
 import { LcmCalculatorWidget } from "@/components/LcmCalculatorWidget";
 import { RatioCalculatorWidget } from "@/components/RatioCalculatorWidget";
 import { TipCalculatorWidget } from "@/components/TipCalculatorWidget";
@@ -113,6 +114,9 @@ export function ToolShell({ tool }: ToolShellProps) {
   }
   if (tool.slug === "slope-calculator") {
     return <SlopeCalculatorWidget />;
+  }
+  if (tool.slug === "pythagorean-theorem-calculator") {
+    return <PythagoreanTheoremCalculatorWidget />;
   }
   if (tool.slug === "gcf-calculator") {
     return <GcfCalculatorWidget />;

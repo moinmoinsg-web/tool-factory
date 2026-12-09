@@ -132,4 +132,8 @@ export const overviews: Record<string, string[]> = {
     "Slope is the number that tells you how steep a line is and which way it goes. It appears everywhere from algebra homework to wheelchair ramps, roof pitch, road grades and the trend line on a chart.",
     "Enter any two points and this calculator finds the slope as a decimal and a simplified fraction, writes the line's equation in slope-intercept form, and converts the slope to an angle and a percentage grade. It also gives the distance and midpoint between the points, all in your browser.",
   ],
+  "pythagorean-theorem-calculator": [
+    "The Pythagorean theorem is one of the most useful results in geometry: in a right triangle, the two shorter sides and the longest side are linked by a² + b² = c². Know any two sides and you can always work out the third.",
+    "This calculator solves for the hypotenuse or either leg, shows each step of the working, and also gives the two acute angles, the area and the perimeter of the triangle. It is handy for homework, DIY measuring, screen sizes and any job where you need a straight-line distance, and it runs entirely in your browser.",
+  ],
 };
