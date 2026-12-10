@@ -27,7 +27,7 @@ export const categories: ToolCategory[] = [
   {
     id: "converters",
     name: "Unit converters",
-    description: "Length, weight, distance, temperature and area conversions.",
+    description: "Length, weight, distance, temperature, area and square footage.",
     slugs: [
       "cm-to-inches",
       "kg-to-lbs",
@@ -36,6 +36,7 @@ export const categories: ToolCategory[] = [
       "celsius-to-fahrenheit",
       "fahrenheit-to-celsius",
       "acres-to-square-feet",
+      "square-footage-calculator",
     ],
   },
   {

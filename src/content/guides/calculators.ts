@@ -668,4 +668,59 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "For the distance between two coordinates, the Slope Calculator applies the same theorem and also gives the slope and midpoint.",
     ],
   },
+  "square-footage-calculator": {
+    howTo: [
+      "Choose the unit you measured in: feet, feet + inches, inches, yards, meters or centimeters. Every dimension you enter uses that unit, and the result is always given in square feet plus square meters, square yards, square inches and acres.",
+      "Pick a shape for the first area. Rectangles and squares need a length and a width, circles need the diameter, and triangles need the base and the perpendicular height.",
+      "For L-shaped rooms, open-plan spaces or a whole floor, press Add another area and enter each part separately. The calculator adds every area together and shows the working line by line.",
+      "Optionally enter a waste percentage to cover offcuts and a price per square foot. The cost card multiplies the total (including waste) by your price so you can budget for flooring, paint, sod or tiles.",
+    ],
+    examples: [
+      {
+        title: "A rectangular room, with waste and cost",
+        body: [
+          "A bedroom measures 12 ft by 15 ft. Its area is 12 × 15 = 180 sq ft. In other units that is 180 × 0.09290304 = 16.7225 m², 180 ÷ 9 = 20 sq yd and 180 × 144 = 25,920 sq in.",
+          "Laminate flooring costs $4.50 per sq ft and you want 10% extra for cuts. 180 × 1.10 = 198 sq ft to buy, and 198 × $4.50 = $891.00.",
+        ],
+        code: "12 ft × 15 ft = 180 sq ft  (16.7225 m², 20 sq yd)\n180 × 1.10 = 198 sq ft      198 × $4.50 = $891.00",
+      },
+      {
+        title: "Feet and inches, and an L-shaped room",
+        body: [
+          "A kitchen is 10 ft 6 in by 12 ft 3 in. Convert the inches to feet first: 6 ÷ 12 = 0.5 and 3 ÷ 12 = 0.25, so the sides are 10.5 ft and 12.25 ft. The area is 10.5 × 12.25 = 128.625 sq ft, which is 128.625 ÷ 9 ≈ 14.2917 sq yd or about 11.9497 m².",
+          "An L-shaped living room splits into a 20 × 12 ft rectangle and a 10 × 8 ft rectangle. That is 240 + 80 = 320 sq ft. With 10% waste you need 320 × 1.10 = 352 sq ft, and if a box of flooring covers 22 sq ft you need 352 ÷ 22 = 16 boxes.",
+        ],
+        code: "10.5 ft × 12.25 ft = 128.625 sq ft\n20 × 12 + 10 × 8 = 240 + 80 = 320 sq ft   → 352 sq ft with 10% waste",
+      },
+      {
+        title: "Circles, triangles and metric measurements",
+        body: [
+          "A round patio is 10 ft across. Its radius is 10 ÷ 2 = 5 ft, so the area is π × 5² = π × 25 ≈ 78.5398 sq ft. A triangular garden bed with a 12 ft base and a 9 ft height is 12 × 9 ÷ 2 = 54 sq ft.",
+          "A room measured in meters as 4 m × 5 m is 20 m². Dividing by 0.09290304 gives about 215.2782 sq ft. You get the same answer by converting each side to feet first (4 ÷ 0.3048 ≈ 13.1234 ft and 5 ÷ 0.3048 ≈ 16.4042 ft) and multiplying.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How square footage is calculated",
+      formula: "Rectangle: L × W   ·   Circle: π × (D ÷ 2)²   ·   Triangle: B × H ÷ 2   ·   1 m² = 10.7639 sq ft",
+      paragraphs: [
+        "Square footage is simply area measured in square feet: the number of 1 ft × 1 ft squares that would cover a surface. For a rectangle or square it is length times width. For a circle it is π times the radius squared, and for a triangle it is half the base times the height.",
+        "Every dimension is converted to feet before multiplying, so mixed inputs come out right. One inch is 1/12 ft, one yard is 3 ft, one meter is 1 ÷ 0.3048 ≈ 3.2808 ft and one centimeter is 1 ÷ 30.48 ft. Irregular spaces are handled by breaking them into simple shapes and adding the areas.",
+        "The total is then converted to other units: square meters (× 0.09290304), square yards (÷ 9), square inches (× 144) and acres (÷ 43,560). A waste percentage multiplies the total by (1 + waste ÷ 100), and the cost is that adjusted total times your price per square foot.",
+      ],
+    },
+    useCases: [
+      "Measuring rooms before buying flooring, carpet, tile, underlay or paint for ceilings.",
+      "Comparing listings, rents or renovation quotes that are priced per square foot or per square meter.",
+      "Planning patios, decks, lawns, sod, artificial turf and garden beds, including round and triangular areas.",
+      "Estimating material and labor costs for contractors, cleaners and home-improvement projects.",
+    ],
+    tips: [
+      "Measure each wall at floor level to the nearest inch and round up slightly; it is better to have a little left over than to run short.",
+      "Do not add feet and inches as if inches were decimals: 10 ft 6 in is 10.5 ft, not 10.6 ft. Use the Feet + inches unit to avoid this mistake.",
+      "For odd shapes, split the space into rectangles, triangles and circles rather than guessing an average length.",
+      "Remember that square feet and feet are different: doubling both sides of a room multiplies its area by four, not two.",
+      "For land and large lots, the Acres to Square Feet converter is a quicker way to switch between acres and square feet.",
+    ],
+  },
 };

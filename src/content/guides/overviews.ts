@@ -136,4 +136,8 @@ export const overviews: Record<string, string[]> = {
     "The Pythagorean theorem is one of the most useful results in geometry: in a right triangle, the two shorter sides and the longest side are linked by a² + b² = c². Know any two sides and you can always work out the third.",
     "This calculator solves for the hypotenuse or either leg, shows each step of the working, and also gives the two acute angles, the area and the perimeter of the triangle. It is handy for homework, DIY measuring, screen sizes and any job where you need a straight-line distance, and it runs entirely in your browser.",
   ],
+  "square-footage-calculator": [
+    "Square footage is the number most home projects start with. Flooring, carpet, tile, paint, sod and even rent are priced by the square foot, so a quick and accurate area figure saves money and extra trips to the store.",
+    "This calculator handles rectangles, circles and triangles in feet, feet and inches, inches, yards, meters or centimeters. Add as many areas as you need for L-shaped rooms or a whole floor, include a waste allowance, and see the total in square feet, square meters, square yards and acres along with an optional cost estimate, all calculated in your browser.",
+  ],
 };

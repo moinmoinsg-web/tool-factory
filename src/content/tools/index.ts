@@ -810,7 +810,7 @@ export const tools: ToolDefinition[] = [
           "Yes. It is free with no signup, and every calculation runs in your browser. Numbers you enter are never sent to or stored on a server.",
       },
     ],
-    relatedSlugs: ["km-to-miles", "cm-to-inches", "kg-to-lbs", "percentage-calculator", "date-calculator"],
+    relatedSlugs: ["square-footage-calculator", "km-to-miles", "cm-to-inches", "kg-to-lbs", "percentage-calculator", "date-calculator"],
   },
   {
     slug: "pounds-to-ounces",
@@ -1190,6 +1190,28 @@ export const tools: ToolDefinition[] = [
       { question: "Is my data sent to a server?", answer: "No. Everything is calculated in your browser, so your numbers never leave your device." },
     ],
     relatedSlugs: ["slope-calculator", "ratio-calculator", "proportion-calculator", "acres-to-square-feet", "cm-to-inches"],
+  },
+  {
+    slug: "square-footage-calculator",
+    keyword: "square footage calculator",
+    title: "Square Footage Calculator",
+    description:
+      "Work out the square footage of a room, floor, lot or any area. Add rectangles, circles and triangles in feet, inches, yards or meters, include waste, and estimate the cost.",
+    metaTitle: "Square Footage Calculator \u2014 Area in Sq Ft, m\u00b2 & Cost",
+    metaDescription:
+      "Free square footage calculator. Enter length and width in feet, inches or meters to get square feet, square meters and square yards, add rooms, waste and cost.",
+    faq: [
+      { question: "How do I calculate square footage?", answer: "Multiply the length by the width, with both measured in feet. A room 12 ft long and 15 ft wide is 12 \u00d7 15 = 180 square feet." },
+      { question: "How do I calculate square footage with feet and inches?", answer: "Turn the inches into a decimal of a foot by dividing by 12, then multiply. 10 ft 6 in is 10.5 ft and 12 ft 3 in is 12.25 ft, so the area is 10.5 \u00d7 12.25 = 128.625 sq ft. Choose the Feet + inches unit and the calculator does this for you." },
+      { question: "How do I find the square footage of an L-shaped room?", answer: "Split it into rectangles, work out each one and add them. A 20 \u00d7 12 ft section plus a 10 \u00d7 8 ft section is 240 + 80 = 320 sq ft. Use Add another area to enter each part." },
+      { question: "How do I calculate the area of a circle or triangle in square feet?", answer: "A circle is \u03c0 \u00d7 (diameter \u00f7 2)\u00b2, so a 10 ft circle is about 78.54 sq ft. A triangle is base \u00d7 height \u00f7 2, so a 12 ft base with a 9 ft height is 54 sq ft." },
+      { question: "How do I convert square meters to square feet?", answer: "Divide square meters by 0.09290304, or multiply by about 10.7639. A 4 m \u00d7 5 m room is 20 m\u00b2, which is about 215.28 sq ft." },
+      { question: "How much extra flooring or tile should I buy?", answer: "Most installers add 5\u201310% for cuts and mistakes on simple layouts and 10\u201315% for diagonal or patterned layouts. Enter the percentage in the waste field and the calculator adds it to the total." },
+      { question: "How many square feet are in a square yard or an acre?", answer: "One square yard is 9 sq ft (3 ft \u00d7 3 ft) and one acre is 43,560 sq ft. Carpet is often priced per square yard, so divide square feet by 9 to compare." },
+      { question: "How is the cost estimate worked out?", answer: "The total square footage, including any waste percentage, is multiplied by your price per square foot. 180 sq ft plus 10% waste is 198 sq ft, and at $4.50 per sq ft that is $891.00." },
+      { question: "Is my data sent to a server?", answer: "No. Everything is calculated in your browser, so your measurements never leave your device." },
+    ],
+    relatedSlugs: ["acres-to-square-feet", "cm-to-inches", "pythagorean-theorem-calculator", "percentage-calculator", "km-to-miles"],
   },
 ];
 
