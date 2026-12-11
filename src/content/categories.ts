@@ -40,6 +40,12 @@ export const categories: ToolCategory[] = [
     ],
   },
   {
+    id: "home",
+    name: "Home & DIY",
+    description: "Roofing and home-improvement material estimates.",
+    slugs: ["roofing-calculator"],
+  },
+  {
     id: "everyday",
     name: "Text, dates & fitness",
     description: "Word counts, date math and training calculators.",

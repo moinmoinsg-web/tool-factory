@@ -140,4 +140,8 @@ export const overviews: Record<string, string[]> = {
     "Square footage is the number most home projects start with. Flooring, carpet, tile, paint, sod and even rent are priced by the square foot, so a quick and accurate area figure saves money and extra trips to the store.",
     "This calculator handles rectangles, circles and triangles in feet, feet and inches, inches, yards, meters or centimeters. Add as many areas as you need for L-shaped rooms or a whole floor, include a waste allowance, and see the total in square feet, square meters, square yards and acres along with an optional cost estimate, all calculated in your browser.",
   ],
+  "roofing-calculator": [
+    "Every roofing job starts with one question: how much roof is there? Shingles, underlayment and labor are all priced by the square (100 sq ft), but the number you can measure from the ground or a floor plan is the flat footprint, not the sloped surface. The steeper the roof, the bigger the gap between the two.",
+    "This roofing calculator turns the building size and roof pitch into the real roof area, then adds a waste allowance and converts the result into roofing squares, shingle bundles and an optional cost estimate. It shows the pitch factor, the angle in degrees and each step of the working, and it runs entirely in your browser.",
+  ],
 };

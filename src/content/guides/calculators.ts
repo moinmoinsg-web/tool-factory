@@ -723,4 +723,61 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "For land and large lots, the Acres to Square Feet converter is a quicker way to switch between acres and square feet.",
     ],
   },
+  "roofing-calculator": {
+    howTo: [
+      "Choose how to enter the size. Length × width is easiest for a rectangular house: type the building length and width in feet plus the eave overhang on each side, and the calculator adds the overhang to both ends. If you already know the footprint area including overhangs (for example from a plan or satellite measurement), switch to Footprint area and type it in square feet.",
+      "Enter the roof pitch as the rise in inches for every 12 inches of horizontal run, or tap one of the common pitch buttons such as 4/12, 6/12 or 12/12. A flat roof is 0/12.",
+      "Set a waste percentage. Around 10% suits a simple gable roof; use 15% or more for hips, valleys, dormers and other roofs that need a lot of cutting.",
+      "Check the bundles per square for your shingle (3 for most asphalt shingles) and, if you want a budget, enter a price per square. The results show the roof area, squares, bundles to buy, the estimated cost and every step of the working.",
+    ],
+    examples: [
+      {
+        title: "A gable roof at 6/12 with overhangs, waste and cost",
+        body: [
+          "A house measures 38 ft by 28 ft and the eaves overhang 1 ft on every side. The footprint of the roof is (38 + 2) × (28 + 2) = 40 × 30 = 1,200 sq ft.",
+          "The pitch is 6/12, so the pitch factor is √(1 + (6 ÷ 12)²) = √1.25 ≈ 1.118034. The sloped roof surface is 1,200 × 1.118034 ≈ 1,341.64 sq ft, or about 13.4164 squares (about 124.64 m²).",
+          "Adding 10% waste gives 1,341.64 × 1.10 ≈ 1,475.80 sq ft, which is 14.7580 squares. At 3 bundles per square that is 14.7580 × 3 ≈ 44.27, so you buy 45 bundles. At an installed price of $450 per square the estimate is 14.7580 × $450 ≈ $6,641.12.",
+        ],
+        code: "Footprint: 40 × 30 = 1,200 sq ft      Factor 6/12 = 1.118034\nRoof area: 1,200 × 1.118034 = 1,341.64 sq ft\n+10% waste: 1,475.80 sq ft = 14.7580 squares → 45 bundles → $6,641.12 at $450/square",
+      },
+      {
+        title: "A steep 12/12 hip roof",
+        body: [
+          "A 60 ft by 30 ft footprint (overhangs included) is 60 × 30 = 1,800 sq ft. A 12/12 pitch rises 12 in for every 12 in of run, which is a 45° slope, and its factor is √(1 + 1²) = √2 ≈ 1.414214.",
+          "The roof surface is 1,800 × 1.414214 ≈ 2,545.58 sq ft. Because a hip roof needs more cuts, use 15% waste: 2,545.58 × 1.15 ≈ 2,927.42 sq ft, or 29.2742 squares. At 3 bundles per square, 29.2742 × 3 ≈ 87.82, so you need 88 bundles.",
+        ],
+        code: "1,800 × 1.414214 = 2,545.58 sq ft\n× 1.15 = 2,927.42 sq ft = 29.2742 squares → 88 bundles",
+      },
+      {
+        title: "Measuring pitch on a shed or garage",
+        body: [
+          "You hold a level against the rafter of a 20 ft by 15 ft shed, mark 12 in along the level and measure 4 in straight up to the roof. That is a 4/12 pitch, which works out to about 18.43°, with a factor of √(1 + (4 ÷ 12)²) ≈ 1.054093.",
+          "The footprint is 20 × 15 = 300 sq ft, so the roof surface is 300 × 1.054093 ≈ 316.23 sq ft. With 10% waste that is about 347.85 sq ft, or 3.4785 squares. At 3 bundles per square, 3.4785 × 3 ≈ 10.44, so buy 11 bundles.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How roof area and roofing squares are calculated",
+      formula: "Roof area = footprint × √(1 + (rise ÷ 12)²)   ·   Squares = roof area × (1 + waste ÷ 100) ÷ 100   ·   Bundles = ⌈squares × bundles per square⌉",
+      paragraphs: [
+        "A sloped roof covers more surface than the flat ground beneath it. If the roof rises a given number of inches for every 12 inches of run, each sloped section is the hypotenuse of a right triangle with sides 12 and the rise. By the Pythagorean theorem its length is √(12² + rise²), so the surface is longer than its flat projection by the factor √(1 + (rise ÷ 12)²). Multiplying the footprint (including overhangs) by this pitch factor gives the true roof area.",
+        "The same factor works for gable, hip and shed roofs, as long as every plane has the same pitch. Different roof shapes change how much cutting and waste there is, not the basic surface area. For roofs with sections at different pitches, calculate each section separately and add the results.",
+        "Roofing materials are sold by the square, which is 100 sq ft. The calculator adds your waste percentage, divides by 100 to get squares, and multiplies by the bundles per square before rounding up to whole bundles, because you cannot buy part of a bundle. The cost is the squares including waste multiplied by your price per square. The pitch angle shown is arctan(rise ÷ 12), converted to degrees.",
+      ],
+    },
+    useCases: [
+      "Estimating shingles, underlayment and other materials before a reroof or a new build.",
+      "Checking a roofing contractor's quote, which is usually given per square or as a total for a number of squares.",
+      "Budgeting for garages, sheds, porches and extensions, including steep or low-slope roofs.",
+      "Comparing the cost of materials, such as asphalt shingles against metal or tile, using different prices per square.",
+    ],
+    tips: [
+      "Always include the eave and gable overhangs. Measuring only the walls of the house can understate the roof by 10% or more.",
+      "Do not multiply by the pitch angle in degrees. Use the rise per 12 in of run, or let the calculator convert the pitch for you; 6/12 is about 26.57°, not 6°.",
+      "Round bundles up, not down, and keep a spare bundle for future repairs; shingle colors change between production runs.",
+      "Ridge caps, starter strips and drip edge are measured in linear feet and are usually bought separately from the field shingles.",
+      "If you measure the roof surface directly on the slope, do not apply the pitch factor again. Use Footprint area with a 0/12 pitch, or enter the sloped measurements as the length and width.",
+      "For the flat floor area of rooms instead of the roof, use the Square Footage Calculator, and for rise-over-run between two points use the Slope Calculator.",
+    ],
+  },
 };

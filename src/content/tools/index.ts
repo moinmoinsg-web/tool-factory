@@ -1213,6 +1213,28 @@ export const tools: ToolDefinition[] = [
     ],
     relatedSlugs: ["acres-to-square-feet", "cm-to-inches", "pythagorean-theorem-calculator", "percentage-calculator", "km-to-miles"],
   },
+  {
+    slug: "roofing-calculator",
+    keyword: "roofing calculator",
+    title: "Roofing Calculator",
+    description:
+      "Estimate how much roofing you need. Enter the building size and roof pitch to get the roof area in square feet, roofing squares, shingle bundles with waste, and a cost estimate.",
+    metaTitle: "Roofing Calculator \u2014 Roof Area, Squares, Bundles & Cost",
+    metaDescription:
+      "Free roofing calculator. Enter length, width, overhang and pitch to get roof square footage, roofing squares, shingle bundles with waste and an estimated cost.",
+    faq: [
+      { question: "How do I calculate the square footage of a roof?", answer: "Measure the footprint of the roof, including the eave overhangs, and multiply it by the pitch factor \u221a(1 + (rise \u00f7 12)\u00b2). A 40 \u00d7 30 ft footprint is 1,200 sq ft; at a 6/12 pitch the factor is about 1.118034, so the roof surface is about 1,341.64 sq ft." },
+      { question: "What is a roofing square?", answer: "A roofing square is 100 square feet of roof surface. Shingles, underlayment and labor are often priced per square, so a 1,341.64 sq ft roof is about 13.42 squares before waste." },
+      { question: "How many bundles of shingles are in a square?", answer: "Most standard 3-tab and architectural asphalt shingles come three bundles to the square, so each bundle covers about 33.3 sq ft. Some heavier designer shingles need four or five bundles per square, so check the wrapper and change the Bundles per square field." },
+      { question: "How much waste should I add for roofing?", answer: "About 10% is typical for a simple gable roof and 15% or more for hip roofs, valleys, dormers and other cut-heavy designs. The waste is added to the roof area before squares and bundles are worked out." },
+      { question: "What is a pitch factor?", answer: "It is the ratio between the sloped roof surface and the flat area it covers: \u221a(1 + (rise \u00f7 12)\u00b2). Common values are 1.054093 for 4/12, 1.118034 for 6/12, 1.201850 for 8/12 and 1.414214 for 12/12." },
+      { question: "How do I find my roof pitch?", answer: "Hold a level horizontally against the roof or a rafter, measure 12 inches along it, then measure straight up to the roof surface. That vertical distance in inches is the rise, so 6 inches means a 6/12 pitch, which is about 26.57\u00b0." },
+      { question: "Does a hip roof have more area than a gable roof?", answer: "Not if every plane has the same pitch. For a roof where all slopes share one pitch, the surface area is always the footprint times the pitch factor, whatever the shape. Hip roofs do create more cutting waste, so use a higher waste percentage." },
+      { question: "How is the cost estimate worked out?", answer: "The number of squares, including waste, is multiplied by your price per square. For example, 14.7580 squares at $450 per square is about $6,641.12. Use a materials-only price or an installed price, depending on what you want to estimate." },
+      { question: "Is my data sent to a server?", answer: "No. Every calculation runs in your browser, so your measurements never leave your device." },
+    ],
+    relatedSlugs: ["square-footage-calculator", "slope-calculator", "pythagorean-theorem-calculator", "acres-to-square-feet", "percentage-calculator"],
+  },
 ];
 
 export function getAllTools(): ToolDefinition[] {
