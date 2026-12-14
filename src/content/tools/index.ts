@@ -1235,6 +1235,28 @@ export const tools: ToolDefinition[] = [
     ],
     relatedSlugs: ["square-footage-calculator", "slope-calculator", "pythagorean-theorem-calculator", "acres-to-square-feet", "percentage-calculator"],
   },
+  {
+    slug: "gravel-calculator",
+    keyword: "gravel calculator",
+    title: "Gravel Calculator",
+    description:
+      "Work out how much gravel you need. Enter the length, width (or diameter) and depth to get cubic yards, cubic feet and tons of gravel, with extra for compaction and an optional cost estimate.",
+    metaTitle: "Gravel Calculator \u2014 Cubic Yards, Tons & Cost",
+    metaDescription:
+      "Free gravel calculator. Enter length, width and depth in inches to get cubic yards, cubic feet and tons of gravel for a driveway, path or patio, plus cost.",
+    faq: [
+      { question: "How do I calculate how much gravel I need?", answer: "Multiply length \u00d7 width in feet by the depth in feet (inches \u00f7 12) to get cubic feet, then divide by 27 for cubic yards. A 20 \u00d7 10 ft area 4 in deep is 200 \u00d7 (4 \u00f7 12) \u2248 66.67 cu ft, or about 2.47 cubic yards." },
+      { question: "How much does a cubic yard of gravel weigh?", answer: "Most gravel weighs about 1.4 tons (2,800 lb) per cubic yard, and typical figures range from roughly 1.3 to 1.5 tons depending on the stone, size and moisture. Ask your supplier for their figure and type it in the density field." },
+      { question: "How do I convert cubic yards of gravel to tons?", answer: "Multiply cubic yards by the density in tons per cubic yard. At 1.4 tons per yard, 2.716 cubic yards is 2.716 \u00d7 1.4 \u2248 3.80 tons. To go the other way, divide tons by the density." },
+      { question: "How much area does a cubic yard of gravel cover?", answer: "A cubic yard is 324 square feet at 1 inch deep, so divide 324 by the depth in inches: about 162 sq ft at 2 in, 108 sq ft at 3 in, 81 sq ft at 4 in and 54 sq ft at 6 in." },
+      { question: "How deep should gravel be?", answer: "As a rough guide, garden paths and decorative beds use about 2\u20133 in, patios and walkways about 3\u20134 in, and driveways about 4\u20136 in of surface gravel, often over a compacted base layer. Follow local practice and your supplier's advice for heavy loads." },
+      { question: "Why add extra gravel for compaction and waste?", answer: "Loose gravel settles when it is raked and compacted, the ground is rarely perfectly level, and some is lost at the edges. Adding about 5\u201310% helps avoid running short; the calculator adds it before working out tons and cost." },
+      { question: "How many bags of gravel equal a cubic yard?", answer: "A cubic yard is 27 cubic feet, so it takes 54 bags of 0.5 cu ft or 27 bags of 1 cu ft. For larger jobs bulk gravel by the ton or yard is usually far cheaper than bags." },
+      { question: "How do I calculate gravel for a round area?", answer: "Choose Circle and enter the diameter. The area is \u03c0 \u00d7 (diameter \u00f7 2)\u00b2, so a 12 ft circle is about 113.10 sq ft; at 3 in deep that is about 28.27 cu ft, or 1.05 cubic yards before extra." },
+      { question: "Is my data sent to a server?", answer: "No. Every calculation runs in your browser, so your measurements never leave your device." },
+    ],
+    relatedSlugs: ["roofing-calculator", "square-footage-calculator", "acres-to-square-feet", "slope-calculator", "percentage-calculator"],
+  },
 ];
 
 export function getAllTools(): ToolDefinition[] {

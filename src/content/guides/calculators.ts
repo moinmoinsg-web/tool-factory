@@ -780,4 +780,62 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "For the flat floor area of rooms instead of the roof, use the Square Footage Calculator, and for rise-over-run between two points use the Slope Calculator.",
     ],
   },
+  "gravel-calculator": {
+    howTo: [
+      "Pick the shape of the area. Rectangle suits most driveways, paths and patios: enter the length and width in feet. Use Circle for round beds or fire-pit surrounds and enter the diameter, or choose Known area if you already have the square footage, for example from the Square Footage Calculator.",
+      "Enter the depth of gravel in inches, or tap a common depth such as 2, 3, 4 or 6 in. Use the finished depth you want after the gravel has been raked and compacted.",
+      "Set the extra percentage for compaction and waste. About 10% is a sensible default; use less for a small decorative bed and more for uneven ground or a driveway that will be compacted with a plate compactor.",
+      "Check the density. 1.4 tons per cubic yard is a common figure for gravel; tap a preset or type your supplier's number. Optionally enter a price and choose whether it is per ton or per cubic yard to see the cost. The results show cubic yards, cubic feet, cubic meters, tons, pounds and metric tonnes, with the full working underneath.",
+    ],
+    examples: [
+      {
+        title: "A 20 ft by 10 ft patio base, 4 inches deep",
+        body: [
+          "The area is 20 × 10 = 200 sq ft. Four inches is 4 ÷ 12 ≈ 0.3333 ft, so the volume is 200 × 0.3333 ≈ 66.67 cubic feet. Dividing by 27 gives 66.6667 ÷ 27 ≈ 2.4691 cubic yards.",
+          "Adding 10% for compaction and waste gives 2.4691 × 1.10 ≈ 2.7160 cubic yards, which is about 73.33 cubic feet or 2.08 m³.",
+          "At a typical 1.4 tons per cubic yard the gravel weighs 2.7160 × 1.4 ≈ 3.80 tons, about 7,605 lb or 3.45 metric tonnes. If the yard charges $45 per ton, the estimate is 3.8025 × $45 ≈ $171.11.",
+        ],
+        code: "Area: 20 × 10 = 200 sq ft\nVolume: 200 × (4 ÷ 12) = 66.6667 ft³ ÷ 27 = 2.4691 yd³\n+10%: 2.7160 yd³ × 1.4 t/yd³ = 3.8025 tons → $171.11 at $45/ton",
+      },
+      {
+        title: "A gravel driveway, 120 ft long and 10 ft wide, 6 inches deep",
+        body: [
+          "The area is 120 × 10 = 1,200 sq ft. At 6 in (0.5 ft) deep the volume is 1,200 × 0.5 = 600 cubic feet, and 600 ÷ 27 ≈ 22.2222 cubic yards.",
+          "With 10% extra that becomes 22.2222 × 1.10 ≈ 24.4444 cubic yards. At 1.4 tons per yard the order is 24.4444 × 1.4 ≈ 34.22 tons. At $30 per ton delivered, the gravel costs about 34.2222 × $30 ≈ $1,026.67.",
+          "Without the extra allowance you would have ordered only 22.2222 × 1.4 ≈ 31.11 tons, about 3.1 tons short once the stone is compacted.",
+        ],
+        code: "1,200 sq ft × 0.5 ft = 600 ft³ = 22.2222 yd³\n× 1.10 = 24.4444 yd³ × 1.4 = 34.2222 tons → $1,026.67 at $30/ton",
+      },
+      {
+        title: "A round bed 12 ft across, 3 inches of pea gravel",
+        body: [
+          "The area of a circle is π × (diameter ÷ 2)², so π × 6² ≈ 113.10 sq ft. At 3 in (0.25 ft) deep the volume is 113.0973 × 0.25 ≈ 28.27 cubic feet, or 28.2743 ÷ 27 ≈ 1.0472 cubic yards.",
+          "With 10% extra that is about 1.1519 cubic yards (31.10 cubic feet). In 0.5 cu ft bags that would be 31.1018 ÷ 0.5 ≈ 62.2, so 63 bags; bought loose at 1.4 tons per yard it is about 1.61 tons.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How gravel volume and tonnage are calculated",
+      formula: "Cubic yards = length × width × (depth in inches ÷ 12) ÷ 27 × (1 + extra ÷ 100)   ·   Tons = cubic yards × density (tons per cubic yard)",
+      paragraphs: [
+        "Gravel is a volume problem. First find the surface area in square feet: length × width for a rectangle, π × (diameter ÷ 2)² for a circle, or the area you already know. Then multiply by the depth converted to feet, which means dividing the depth in inches by 12. The result is the volume in cubic feet.",
+        "Bulk gravel is sold by the cubic yard, and one cubic yard is 3 ft × 3 ft × 3 ft = 27 cubic feet, so the calculator divides cubic feet by 27. It then multiplies by 1 plus your extra percentage to allow for settling, compaction and spillage. Cubic meters are shown using 1 cubic yard = 0.764555 m³.",
+        "Many quarries sell by weight instead. Weight is volume × density, and gravel typically weighs about 1.4 US tons (2,800 lb) per cubic yard, with common figures between about 1.3 and 1.5 tons depending on the type of stone, its size and how wet it is. Tons here are US short tons of 2,000 lb; metric tonnes are tons × 0.907185. The cost is tons × your price per ton, or cubic yards × your price per yard.",
+      ],
+    },
+    useCases: [
+      "Ordering crushed stone or gravel for a new driveway, or a top-up layer for an existing one.",
+      "Estimating base material for patios, paver bases, shed pads and walkways.",
+      "Working out how many bags of pea gravel or decorative stone a garden bed, path or fire-pit area needs.",
+      "Comparing a supplier's price per ton with another's price per cubic yard for the same job.",
+    ],
+    tips: [
+      "Enter the depth in inches, not feet. Typing 4 as feet instead of inches would give an answer 12 times too big.",
+      "Do not forget to divide by 27 when going from cubic feet to cubic yards; dividing by 3 or 9 is a common slip.",
+      "Ask your supplier for the weight per cubic yard of the exact product. Washed pea gravel, crushed limestone and wet stone do not weigh the same, and the difference adds up on large orders.",
+      "Most delivery trucks have a minimum and maximum load, so round your order up to what the supplier actually sells rather than ordering an exact decimal.",
+      "For deep driveways, calculate each layer separately (for example a coarse base and a finer top layer) because the stone and its density are usually different.",
+      "Measure irregular areas as several rectangles or use the Square Footage Calculator to add them up, then enter the total with Known area.",
+    ],
+  },
 };

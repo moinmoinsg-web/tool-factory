@@ -42,8 +42,8 @@ export const categories: ToolCategory[] = [
   {
     id: "home",
     name: "Home & DIY",
-    description: "Roofing and home-improvement material estimates.",
-    slugs: ["roofing-calculator"],
+    description: "Roofing, gravel and home-improvement material estimates.",
+    slugs: ["roofing-calculator", "gravel-calculator"],
   },
   {
     id: "everyday",

@@ -144,4 +144,8 @@ export const overviews: Record<string, string[]> = {
     "Every roofing job starts with one question: how much roof is there? Shingles, underlayment and labor are all priced by the square (100 sq ft), but the number you can measure from the ground or a floor plan is the flat footprint, not the sloped surface. The steeper the roof, the bigger the gap between the two.",
     "This roofing calculator turns the building size and roof pitch into the real roof area, then adds a waste allowance and converts the result into roofing squares, shingle bundles and an optional cost estimate. It shows the pitch factor, the angle in degrees and each step of the working, and it runs entirely in your browser.",
   ],
+  "gravel-calculator": [
+    "Ordering gravel is easy to get wrong. Landscape suppliers sell it by the cubic yard or by the ton, but what you can measure is a length, a width and a depth in inches. Mixing up feet and inches, or forgetting that a yard is 27 cubic feet, can leave you with half a load or a pile that will never fit on the driveway.",
+    "This gravel calculator turns the size and depth of a driveway, path, patio or garden bed into cubic feet, cubic yards and tons. It adds an allowance for compaction and waste, lets you set the density of your stone, estimates the cost per ton or per yard, and shows every step of the working. It runs entirely in your browser.",
+  ],
 };
