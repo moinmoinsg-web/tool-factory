@@ -148,4 +148,8 @@ export const overviews: Record<string, string[]> = {
     "Ordering gravel is easy to get wrong. Landscape suppliers sell it by the cubic yard or by the ton, but what you can measure is a length, a width and a depth in inches. Mixing up feet and inches, or forgetting that a yard is 27 cubic feet, can leave you with half a load or a pile that will never fit on the driveway.",
     "This gravel calculator turns the size and depth of a driveway, path, patio or garden bed into cubic feet, cubic yards and tons. It adds an allowance for compaction and waste, lets you set the density of your stone, estimates the cost per ton or per yard, and shows every step of the working. It runs entirely in your browser.",
   ],
+  "cubic-feet-calculator": [
+    "Cubic feet is the everyday unit for the space inside things: a moving truck, a refrigerator, a storage unit, a room, a raised bed or a water tank. Shipping quotes, appliance labels, soil and mulch bags and HVAC sizing all quote volume in cubic feet, yet the measurements you can take with a tape are usually lengths in feet, inches or meters.",
+    "This cubic feet calculator multiplies length, width and height (or works out a cylinder from its diameter and height) in the unit you choose, then shows the volume in cubic feet, cubic inches, cubic yards, cubic meters, liters and US gallons. It can also convert a volume you already know, handles several identical items at once, and shows the working. It runs entirely in your browser.",
+  ],
 };

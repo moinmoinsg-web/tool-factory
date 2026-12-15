@@ -838,4 +838,68 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "Measure irregular areas as several rectangles or use the Square Footage Calculator to add them up, then enter the total with Known area.",
     ],
   },
+  "cubic-feet-calculator": {
+    howTo: [
+      "Choose the shape. Box / room suits crates, rooms, trenches, raised beds and storage units: enter the length, width and height. Cylinder suits tanks, pipes, barrels and round planters: enter the diameter and height. Convert a volume turns cubic inches, cubic yards, cubic meters or liters into cubic feet.",
+      "Pick the unit you measured in: feet, inches, yards, meters or centimeters. All the measurements for one shape must use the same unit; the calculator converts them to feet for you.",
+      "Enter the quantity if you have several identical items, such as 12 identical boxes, and the total volume is multiplied for you.",
+      "Read the result in cubic feet, with the same volume in cubic inches, cubic yards, cubic meters, liters and US gallons. The working line underneath shows exactly how the figure was reached so you can check it by hand.",
+    ],
+    examples: [
+      {
+        title: "A box 10 ft long, 8 ft wide and 6 ft high",
+        body: [
+          "Multiply the three dimensions: 10 × 8 × 6 = 480 cubic feet.",
+          "Dividing by 27 gives 480 ÷ 27 ≈ 17.7778 cubic yards. Multiplying by 0.028316846592 gives about 13.5921 cubic meters, which is 13,592.09 liters or about 3,590.65 US gallons.",
+        ],
+        code: "10 × 8 × 6 = 480 ft³\n480 ÷ 27 = 17.7778 yd³\n480 × 0.0283168 = 13.5921 m³",
+      },
+      {
+        title: "A round tank 4 ft across and 3 ft high",
+        body: [
+          "The radius is half the diameter, 2 ft, so the volume is π × 2² × 3 = 12π ≈ 37.6991 cubic feet.",
+          "That is 37.6991 ÷ 27 ≈ 1.3963 cubic yards, and at 7.4805 US gallons per cubic foot the tank holds about 282.01 gallons.",
+        ],
+        code: "π × 2² × 3 = 37.6991 ft³\n37.6991 ÷ 27 = 1.3963 yd³\n37.6991 × 7.4805 = 282.01 US gal",
+      },
+      {
+        title: "A refrigerator measured in inches: 30 × 28 × 66",
+        body: [
+          "In inches the volume is 30 × 28 × 66 = 55,440 cubic inches. A cubic foot is 12 × 12 × 12 = 1,728 cubic inches, so 55,440 ÷ 1,728 ≈ 32.0833 cubic feet.",
+          "That equals about 0.9085 cubic meters. Appliance labels quote interior capacity, which is smaller than this outside volume.",
+        ],
+        code: "30 × 28 × 66 = 55,440 in³\n55,440 ÷ 1,728 = 32.0833 ft³\n32.0833 × 0.0283168 = 0.9085 m³",
+      },
+      {
+        title: "A space measured in meters: 5 × 3 × 2.5",
+        body: [
+          "In meters the volume is 5 × 3 × 2.5 = 37.5 cubic meters. One cubic meter is about 35.3147 cubic feet, so the space is 37.5 × 35.3147 ≈ 1,324.30 cubic feet.",
+        ],
+        code: "5 × 3 × 2.5 = 37.5 m³\n37.5 × 35.3147 = 1,324.30 ft³",
+      },
+    ],
+    method: {
+      heading: "How cubic feet are calculated",
+      paragraphs: [
+        "Volume is the amount of three-dimensional space inside a shape. For a box (a rectangular prism) it is length × width × height. If all three are in feet the answer is already in cubic feet, because feet × feet × feet is cubic feet.",
+        "When you measure in other units, convert each length to feet first, or convert the finished volume. One inch is 1/12 ft, so a cubic foot is 1,728 cubic inches. One yard is 3 ft, so a cubic yard is 27 cubic feet. One meter is 1 ÷ 0.3048 ≈ 3.2808 ft, so a cubic meter is about 35.3147 cubic feet, and one cubic foot is exactly 0.028316846592 cubic meters, or 28.3168 liters.",
+        "A cylinder's volume is the area of its circular end times its height: π × radius² × height, where the radius is half the diameter. A US gallon is defined as 231 cubic inches, so one cubic foot holds 1,728 ÷ 231 ≈ 7.4805 gallons.",
+      ],
+      formula: "Box: V = L × W × H\nCylinder: V = π × (d ÷ 2)² × H\n1 yd³ = 27 ft³ · 1 ft³ = 1,728 in³ = 0.0283168 m³ = 28.3168 L",
+    },
+    useCases: [
+      "Sizing a moving truck, storage unit, shipping container or freight shipment, which are all priced or rated by cubic feet.",
+      "Estimating the volume of a room to choose an air conditioner, heater, ventilation fan or air purifier.",
+      "Working out how much soil, mulch, sand or concrete fills a raised bed, trench or form, before converting to cubic yards or bags.",
+      "Comparing appliance capacities, such as refrigerators, freezers and washing machines, or checking whether an item fits in a space.",
+      "Finding the capacity of a water tank, barrel or pipe in cubic feet, liters or gallons.",
+    ],
+    tips: [
+      "Use the same unit for every measurement. Mixing feet and inches in one box is the most common cause of wrong answers; convert 6 ft 3 in to 6.25 ft first.",
+      "Do not confuse cubic feet with square feet. Square feet measure a flat area; cubic feet add the third dimension of height or depth.",
+      "For irregular spaces, split them into simple boxes and cylinders, calculate each, and add the results.",
+      "Round up when you are buying materials, and add 5–10% for settling and waste with loose fill such as soil or gravel.",
+      "For gravel, tons or cost, use the Gravel Calculator, and use the Square Footage Calculator when you only need the flat area.",
+    ],
+  },
 };

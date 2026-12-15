@@ -1257,6 +1257,28 @@ export const tools: ToolDefinition[] = [
     ],
     relatedSlugs: ["roofing-calculator", "square-footage-calculator", "acres-to-square-feet", "slope-calculator", "percentage-calculator"],
   },
+  {
+    slug: "cubic-feet-calculator",
+    keyword: "cubic feet calculator",
+    title: "Cubic Feet Calculator",
+    description:
+      "Calculate volume in cubic feet from length, width and height, or from the diameter and height of a cylinder. Use feet, inches, yards, meters or centimeters, and see the result in cubic inches, cubic yards, cubic meters, liters and US gallons.",
+    metaTitle: "Cubic Feet Calculator \u2014 Volume of Boxes, Rooms & Cylinders",
+    metaDescription:
+      "Free cubic feet calculator. Enter length, width and height (ft, in, yd, m or cm) to get volume in cubic feet, cubic yards, cubic meters, liters and gallons.",
+    faq: [
+      { question: "How do you calculate cubic feet?", answer: "Multiply length \u00d7 width \u00d7 height, with every measurement in feet. A box 10 ft long, 8 ft wide and 6 ft high holds 10 \u00d7 8 \u00d7 6 = 480 cubic feet." },
+      { question: "How do I calculate cubic feet from inches?", answer: "Multiply the three measurements in inches to get cubic inches, then divide by 1,728 (12 \u00d7 12 \u00d7 12). A 30 \u00d7 28 \u00d7 66 in refrigerator is 55,440 cubic inches, or 55,440 \u00f7 1,728 \u2248 32.0833 cubic feet." },
+      { question: "How many cubic feet are in a cubic yard?", answer: "27, because a cubic yard is 3 ft \u00d7 3 ft \u00d7 3 ft. To convert cubic feet to cubic yards, divide by 27: 480 cubic feet is about 17.7778 cubic yards." },
+      { question: "How do I convert cubic feet to cubic meters?", answer: "Multiply by 0.0283168. For example, 480 cubic feet \u00d7 0.0283168 \u2248 13.5921 cubic meters. To go the other way, multiply cubic meters by about 35.3147." },
+      { question: "How do I find the cubic feet of a cylinder?", answer: "Use \u03c0 \u00d7 radius\u00b2 \u00d7 height in feet, where the radius is half the diameter. A tank 4 ft across and 3 ft high is \u03c0 \u00d7 2\u00b2 \u00d7 3 \u2248 37.6991 cubic feet." },
+      { question: "How many gallons are in a cubic foot?", answer: "About 7.4805 US gallons, since a US gallon is 231 cubic inches and a cubic foot is 1,728 cubic inches. A 37.6991 cubic foot tank holds roughly 282.01 US gallons." },
+      { question: "How do I find the cubic feet of a room?", answer: "Multiply the room's length, width and ceiling height. A 12 \u00d7 10 ft room with 8 ft ceilings is 960 cubic feet, which is useful for sizing heating, cooling and air-flow equipment." },
+      { question: "Can I enter the measurements in meters or centimeters?", answer: "Yes. Pick the unit and the calculator converts each measurement to feet before multiplying, so a 5 \u00d7 3 \u00d7 2.5 m space comes out as 37.5 cubic meters, about 1,324.30 cubic feet." },
+      { question: "Is my data sent to a server?", answer: "No. Every calculation runs in your browser, so your measurements never leave your device." },
+    ],
+    relatedSlugs: ["gravel-calculator", "square-footage-calculator", "roofing-calculator", "acres-to-square-feet", "percentage-calculator"],
+  },
 ];
 
 export function getAllTools(): ToolDefinition[] {
