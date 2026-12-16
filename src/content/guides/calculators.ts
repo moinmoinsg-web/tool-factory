@@ -902,4 +902,71 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "For gravel, tons or cost, use the Gravel Calculator, and use the Square Footage Calculator when you only need the flat area.",
     ],
   },
+  "cubic-yard-calculator": {
+    howTo: [
+      "Choose the shape of the area. Rectangle / slab suits patios, driveways, garden beds, trenches and concrete slabs: enter the length, width and depth. Circle suits round beds, tree rings and circular pads: enter the diameter and depth. Triangle handles corner beds and wedge-shaped pours: enter the base, the triangle's height and the depth. Convert a volume turns cubic feet, cubic inches, cubic meters, liters or US gallons into cubic yards.",
+      "Set the length / width unit (feet, inches, yards, meters or centimeters) and, separately, the depth unit. Landscaping and concrete depths are usually given in inches while the area is measured in feet, so the depth defaults to inches.",
+      "Optionally add an extra percentage for waste, spillage and uneven ground, a material density in tons per cubic yard to get the weight, a price per cubic yard for a cost estimate, and a bag size in cubic feet to see how many bags to buy.",
+      "Read the result in cubic yards, rounded up to the nearest quarter yard for ordering, with the same amount in cubic feet, cubic meters, liters and US gallons. The working box lists each step so you can check the figure by hand.",
+    ],
+    examples: [
+      {
+        title: "Mulch for a 20 × 10 ft bed, 4 inches deep",
+        body: [
+          "Convert the depth: 4 in ÷ 12 = 0.3333 ft. The area is 20 × 10 = 200 sq ft, so the volume is 200 × 0.3333 ≈ 66.6667 cubic feet.",
+          "Divide by 27: 66.6667 ÷ 27 ≈ 2.4691 cubic yards. Adding 10% extra gives 2.4691 × 1.1 ≈ 2.7160 cubic yards, so you would order 2.75 cubic yards.",
+          "That is about 2.4691 × 0.7646 ≈ 1.8878 cubic meters, or roughly 1,887.79 liters, before the extra allowance.",
+        ],
+        code: "4 in ÷ 12 = 0.3333 ft\n20 × 10 × 0.3333 = 66.6667 ft³\n66.6667 ÷ 27 = 2.4691 yd³\n2.4691 × 1.10 = 2.7160 yd³ → order 2.75 yd³",
+      },
+      {
+        title: "Concrete for a 12 × 10 ft slab, 6 inches thick",
+        body: [
+          "The thickness is 6 in ÷ 12 = 0.5 ft, so the volume is 12 × 10 × 0.5 = 60 cubic feet, which is 60 ÷ 27 ≈ 2.2222 cubic yards.",
+          "With 5% extra for waste, 2.2222 × 1.05 ≈ 2.3333 cubic yards, which rounds up to 2.5 cubic yards. At $140 per cubic yard that is about $326.67, and at about 2 tons per cubic yard the concrete weighs roughly 4.6667 tons.",
+        ],
+        code: "12 × 10 × 0.5 = 60 ft³\n60 ÷ 27 = 2.2222 yd³\n2.2222 × 1.05 = 2.3333 yd³ → order 2.5 yd³\n2.3333 × $140 = $326.67",
+      },
+      {
+        title: "A round bed 12 ft across, 3 inches deep, bought in 2 cu ft bags",
+        body: [
+          "The radius is 6 ft, so the area is π × 6² ≈ 113.0973 sq ft. At 3 in (0.25 ft) deep the volume is 113.0973 × 0.25 ≈ 28.2743 cubic feet.",
+          "In cubic yards that is 28.2743 ÷ 27 ≈ 1.0472. In 2 cubic foot bags you need 28.2743 ÷ 2 ≈ 14.14, so 15 bags.",
+        ],
+        code: "π × 6² = 113.0973 ft²\n113.0973 × 0.25 = 28.2743 ft³\n28.2743 ÷ 27 = 1.0472 yd³\n28.2743 ÷ 2 = 14.14 → 15 bags",
+      },
+      {
+        title: "A triangular corner 10 ft × 6 ft, 6 inches deep",
+        body: [
+          "The area of a triangle is half the base times the height: ½ × 10 × 6 = 30 sq ft. At 6 in (0.5 ft) deep the volume is 30 × 0.5 = 15 cubic feet, or 15 ÷ 27 ≈ 0.5556 cubic yards.",
+        ],
+        code: "½ × 10 × 6 = 30 ft²\n30 × 0.5 = 15 ft³\n15 ÷ 27 = 0.5556 yd³",
+      },
+    ],
+    method: {
+      heading: "How cubic yards are calculated",
+      paragraphs: [
+        "A cubic yard is the volume of a cube that is 1 yard (3 feet) long on every side, so it holds 3 × 3 × 3 = 27 cubic feet. To find cubic yards, work out the volume in cubic feet and divide by 27.",
+        "For a rectangular area the volume is length × width × depth. All three measurements must be in the same unit; when the depth is in inches, divide it by 12 first. A circular area uses π × radius² × depth, and a triangular area uses ½ × base × height × depth.",
+        "One cubic yard equals exactly 0.764554857984 cubic meters, or about 764.55 liters, and holds about 201.97 US gallons. Coverage is easy to remember too: one cubic yard spread 1 inch deep covers 324 square feet, so at d inches deep it covers 324 ÷ d square feet.",
+        "Suppliers usually sell bulk material in quarter-yard or half-yard steps, and ready-mix concrete by the yard, so the calculator rounds the order up to the next quarter yard.",
+      ],
+      formula: "Rectangle: yd³ = L × W × D ÷ 27\nCircle: yd³ = π × r² × D ÷ 27\nTriangle: yd³ = ½ × base × height × D ÷ 27\n(L, W, D in feet) · 1 yd³ = 27 ft³ = 0.7646 m³",
+    },
+    useCases: [
+      "Ordering mulch, compost or topsoil for garden beds, borders and tree rings.",
+      "Estimating ready-mix concrete for slabs, footings, paths and shed bases.",
+      "Working out how many cubic yards of gravel, sand or crushed stone a driveway, patio base or trench needs.",
+      "Planning fill dirt for leveling a yard or filling a hole, and comparing bulk prices per cubic yard.",
+      "Deciding between buying bulk by the yard or bagged material from a store.",
+    ],
+    tips: [
+      "Convert inches to feet before multiplying. Using a 4-inch depth as 4 instead of 0.3333 ft makes the result 12 times too big.",
+      "Do not confuse cubic yards with square yards. Square yards measure a flat surface; cubic yards add depth.",
+      "Measure depth in several places and use the average, because ground and old slabs are rarely perfectly level.",
+      "Add 5–10% extra for waste, settling and spillage, and more for loose fill that will be compacted.",
+      "Split irregular shapes into rectangles, circles and triangles, calculate each, and add the results.",
+      "Use the Cubic Feet Calculator for the volume of boxes, rooms and tanks, and the Gravel Calculator for gravel priced by the ton.",
+    ],
+  },
 };

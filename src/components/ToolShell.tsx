@@ -29,6 +29,7 @@ import { PythagoreanTheoremCalculatorWidget } from "@/components/PythagoreanTheo
 import { SquareFootageCalculatorWidget } from "@/components/SquareFootageCalculatorWidget";
 import { RoofingCalculatorWidget } from "@/components/RoofingCalculatorWidget";
 import { CubicFeetCalculatorWidget } from "@/components/CubicFeetCalculatorWidget";
+import { CubicYardCalculatorWidget } from "@/components/CubicYardCalculatorWidget";
 import { GravelCalculatorWidget } from "@/components/GravelCalculatorWidget";
 import { LcmCalculatorWidget } from "@/components/LcmCalculatorWidget";
 import { RatioCalculatorWidget } from "@/components/RatioCalculatorWidget";
@@ -130,6 +131,9 @@ export function ToolShell({ tool }: ToolShellProps) {
   }
   if (tool.slug === "cubic-feet-calculator") {
     return <CubicFeetCalculatorWidget />;
+  }
+  if (tool.slug === "cubic-yard-calculator") {
+    return <CubicYardCalculatorWidget />;
   }
   if (tool.slug === "gravel-calculator") {
     return <GravelCalculatorWidget />;

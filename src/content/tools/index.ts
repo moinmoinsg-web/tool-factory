@@ -1255,7 +1255,7 @@ export const tools: ToolDefinition[] = [
       { question: "How do I calculate gravel for a round area?", answer: "Choose Circle and enter the diameter. The area is \u03c0 \u00d7 (diameter \u00f7 2)\u00b2, so a 12 ft circle is about 113.10 sq ft; at 3 in deep that is about 28.27 cu ft, or 1.05 cubic yards before extra." },
       { question: "Is my data sent to a server?", answer: "No. Every calculation runs in your browser, so your measurements never leave your device." },
     ],
-    relatedSlugs: ["roofing-calculator", "square-footage-calculator", "acres-to-square-feet", "slope-calculator", "percentage-calculator"],
+    relatedSlugs: ["cubic-yard-calculator", "roofing-calculator", "square-footage-calculator", "acres-to-square-feet", "slope-calculator", "percentage-calculator"],
   },
   {
     slug: "cubic-feet-calculator",
@@ -1277,7 +1277,29 @@ export const tools: ToolDefinition[] = [
       { question: "Can I enter the measurements in meters or centimeters?", answer: "Yes. Pick the unit and the calculator converts each measurement to feet before multiplying, so a 5 \u00d7 3 \u00d7 2.5 m space comes out as 37.5 cubic meters, about 1,324.30 cubic feet." },
       { question: "Is my data sent to a server?", answer: "No. Every calculation runs in your browser, so your measurements never leave your device." },
     ],
-    relatedSlugs: ["gravel-calculator", "square-footage-calculator", "roofing-calculator", "acres-to-square-feet", "percentage-calculator"],
+    relatedSlugs: ["cubic-yard-calculator", "gravel-calculator", "square-footage-calculator", "roofing-calculator", "acres-to-square-feet", "percentage-calculator"],
+  },
+  {
+    slug: "cubic-yard-calculator",
+    keyword: "cubic yard calculator",
+    title: "Cubic Yard Calculator",
+    description:
+      "Calculate cubic yards of concrete, mulch, soil, gravel or fill for a rectangular, circular or triangular area. Enter length and width in feet and depth in inches, add a waste allowance, and see cubic feet, cubic meters, tons, bags and cost.",
+    metaTitle: "Cubic Yard Calculator \u2014 Concrete, Mulch, Soil & Gravel in Yards",
+    metaDescription:
+      "Free cubic yard calculator. Enter length, width and depth (feet or inches) to find cubic yards of concrete, mulch, soil or gravel, plus tons, bags and cost.",
+    faq: [
+      { question: "How do you calculate cubic yards?", answer: "Multiply length \u00d7 width \u00d7 depth, with all three in feet, to get cubic feet, then divide by 27. A 20 \u00d7 10 ft area that is 4 inches (0.3333 ft) deep is 66.6667 cubic feet, or 66.6667 \u00f7 27 \u2248 2.4691 cubic yards." },
+      { question: "How many cubic feet are in a cubic yard?", answer: "27, because a cubic yard is 3 ft \u00d7 3 ft \u00d7 3 ft. So 270 cubic feet is 270 \u00f7 27 = 10 cubic yards." },
+      { question: "How do I calculate cubic yards when the depth is in inches?", answer: "Divide the depth in inches by 12 to get feet first. For a depth of 4 inches, use 4 \u00f7 12 \u2248 0.3333 ft. This calculator lets you set the depth unit separately, so it converts inches for you." },
+      { question: "How many square feet does a cubic yard cover?", answer: "324 square feet at 1 inch deep, 162 at 2 inches, 108 at 3 inches, 81 at 4 inches and 54 at 6 inches. The formula is 324 \u00f7 depth in inches." },
+      { question: "How do I calculate cubic yards of concrete for a slab?", answer: "Multiply the slab length \u00d7 width \u00d7 thickness in feet and divide by 27, then add 5\u201310% for waste. A 12 \u00d7 10 ft slab 6 inches thick is 60 cubic feet, or about 2.2222 cubic yards; with 5% extra that is about 2.3333 cubic yards." },
+      { question: "How do I find the cubic yards of a circular area?", answer: "Find the area with \u03c0 \u00d7 radius\u00b2, multiply by the depth in feet, and divide by 27. A circle 12 ft across and 3 inches deep has an area of about 113.0973 sq ft, a volume of 28.2743 cubic feet, or about 1.0472 cubic yards." },
+      { question: "How much does a cubic yard weigh?", answer: "It depends on the material. As rough guides, mulch is about 0.5 tons per cubic yard, topsoil about 1.1, sand about 1.35, gravel about 1.4 and concrete about 2 tons. Enter a density to get the weight in tons and pounds." },
+      { question: "How many cubic meters are in a cubic yard?", answer: "About 0.7646 cubic meters, or 764.55 liters. One cubic yard also holds about 201.97 US gallons." },
+      { question: "Is my data sent to a server?", answer: "No. Every calculation runs in your browser, so your measurements never leave your device." },
+    ],
+    relatedSlugs: ["cubic-feet-calculator", "gravel-calculator", "square-footage-calculator", "roofing-calculator", "acres-to-square-feet"],
   },
 ];
 

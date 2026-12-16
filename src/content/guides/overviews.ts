@@ -152,4 +152,8 @@ export const overviews: Record<string, string[]> = {
     "Cubic feet is the everyday unit for the space inside things: a moving truck, a refrigerator, a storage unit, a room, a raised bed or a water tank. Shipping quotes, appliance labels, soil and mulch bags and HVAC sizing all quote volume in cubic feet, yet the measurements you can take with a tape are usually lengths in feet, inches or meters.",
     "This cubic feet calculator multiplies length, width and height (or works out a cylinder from its diameter and height) in the unit you choose, then shows the volume in cubic feet, cubic inches, cubic yards, cubic meters, liters and US gallons. It can also convert a volume you already know, handles several identical items at once, and shows the working. It runs entirely in your browser.",
   ],
+  "cubic-yard-calculator": [
+    "Bulk materials are sold by the cubic yard: a truckload of mulch, a ready-mix concrete order, a load of topsoil or gravel. What you can measure, though, is the length and width of an area in feet and a depth that is usually given in inches, and turning those mixed units into yards is where most ordering mistakes happen.",
+    "This cubic yard calculator works out the cubic yards needed for a rectangular, circular or triangular area, converting inches, feet, yards, meters or centimeters to feet for you. It can also convert a volume you already know, adds an allowance for waste, estimates weight from the material density, bag count and cost per cubic yard, and shows every step of the working. It runs entirely in your browser.",
+  ],
 };
