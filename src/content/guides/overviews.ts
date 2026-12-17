@@ -156,4 +156,8 @@ export const overviews: Record<string, string[]> = {
     "Bulk materials are sold by the cubic yard: a truckload of mulch, a ready-mix concrete order, a load of topsoil or gravel. What you can measure, though, is the length and width of an area in feet and a depth that is usually given in inches, and turning those mixed units into yards is where most ordering mistakes happen.",
     "This cubic yard calculator works out the cubic yards needed for a rectangular, circular or triangular area, converting inches, feet, yards, meters or centimeters to feet for you. It can also convert a volume you already know, adds an allowance for waste, estimates weight from the material density, bag count and cost per cubic yard, and shows every step of the working. It runs entirely in your browser.",
   ],
+  "asphalt-calculator": [
+    "Asphalt for driveways, parking areas and paths is sold by the ton, but what you can measure is the length and width of the area and the thickness of the finished layer. Turning those measurements into tons means working out the volume and then allowing for how heavy compacted asphalt is, which is where estimates often go wrong.",
+    "This asphalt calculator finds the tons of asphalt needed for a rectangular or circular area from its size and compacted thickness, using a density you can adjust (145 lb per cubic foot by default). It adds an allowance for waste, rounds the order up to the next half ton, shows the area, pounds, cubic feet and cubic yards, estimates cost per ton, and can also tell you how much area a given number of tons will cover. It runs entirely in your browser.",
+  ],
 };

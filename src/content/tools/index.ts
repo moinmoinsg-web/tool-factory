@@ -1255,7 +1255,7 @@ export const tools: ToolDefinition[] = [
       { question: "How do I calculate gravel for a round area?", answer: "Choose Circle and enter the diameter. The area is \u03c0 \u00d7 (diameter \u00f7 2)\u00b2, so a 12 ft circle is about 113.10 sq ft; at 3 in deep that is about 28.27 cu ft, or 1.05 cubic yards before extra." },
       { question: "Is my data sent to a server?", answer: "No. Every calculation runs in your browser, so your measurements never leave your device." },
     ],
-    relatedSlugs: ["cubic-yard-calculator", "roofing-calculator", "square-footage-calculator", "acres-to-square-feet", "slope-calculator", "percentage-calculator"],
+    relatedSlugs: ["asphalt-calculator", "cubic-yard-calculator", "roofing-calculator", "square-footage-calculator", "acres-to-square-feet", "slope-calculator", "percentage-calculator"],
   },
   {
     slug: "cubic-feet-calculator",
@@ -1299,7 +1299,29 @@ export const tools: ToolDefinition[] = [
       { question: "How many cubic meters are in a cubic yard?", answer: "About 0.7646 cubic meters, or 764.55 liters. One cubic yard also holds about 201.97 US gallons." },
       { question: "Is my data sent to a server?", answer: "No. Every calculation runs in your browser, so your measurements never leave your device." },
     ],
-    relatedSlugs: ["cubic-feet-calculator", "gravel-calculator", "square-footage-calculator", "roofing-calculator", "acres-to-square-feet"],
+    relatedSlugs: ["asphalt-calculator", "cubic-feet-calculator", "gravel-calculator", "square-footage-calculator", "roofing-calculator", "acres-to-square-feet"],
+  },
+  {
+    slug: "asphalt-calculator",
+    keyword: "asphalt calculator",
+    title: "Asphalt Calculator",
+    description:
+      "Calculate how many tons of asphalt you need for a driveway, parking area, path or round pad. Enter the length, width (or diameter) and compacted thickness to get tons, pounds, cubic yards and square yards, add extra for waste, estimate cost per ton, or find the area a given tonnage covers.",
+    metaTitle: "Asphalt Calculator \u2014 Tons of Asphalt for Driveways & Paving",
+    metaDescription:
+      "Free asphalt calculator. Enter length, width and thickness to find tons of asphalt for a driveway or parking area, plus cubic yards, area covered and cost.",
+    faq: [
+      { question: "How do I calculate how much asphalt I need?", answer: "Find the volume: length \u00d7 width in feet \u00d7 thickness in feet (inches \u00f7 12). Multiply by the density in pounds per cubic foot (about 145 for compacted hot mix), then divide by 2,000 to get US tons. A 50 \u00d7 12 ft driveway 3 inches thick is 150 cubic feet, which weighs 21,750 lb, or 10.875 tons." },
+      { question: "How much does a cubic yard of asphalt weigh?", answer: "Compacted hot-mix asphalt is commonly estimated at about 145 lb per cubic foot, so a cubic yard (27 cubic feet) weighs about 3,915 lb, or roughly 1.96 US tons. Real mixes vary, so check with your supplier." },
+      { question: "How many square feet does a ton of asphalt cover?", answer: "At about 145 lb per cubic foot, one ton covers roughly 165.5 sq ft at 1 inch thick, 110.3 sq ft at 1.5 inches, 82.8 sq ft at 2 inches, 66.2 sq ft at 2.5 inches and 55.2 sq ft at 3 inches." },
+      { question: "How many tons of asphalt do I need for a driveway?", answer: "A typical 50 \u00d7 12 ft residential driveway paved 3 inches thick needs about 10.875 tons, or about 11.42 tons with 5% extra. A 2-inch overlay on a 60 \u00d7 20 ft area needs about 14.5 tons." },
+      { question: "How thick should asphalt be for a driveway?", answer: "Residential driveways are often paved 2 to 3 inches thick over a compacted gravel base, while parking areas that carry trucks are thicker. Use the compacted thickness your contractor or local code specifies." },
+      { question: "How do I convert cubic yards of asphalt to tons?", answer: "Multiply cubic yards by the weight of one cubic yard in tons. At 145 lb per cubic foot, one cubic yard is about 1.9575 tons, so 5 cubic yards is about 9.7875 tons." },
+      { question: "Should I order extra asphalt?", answer: "Yes. Add about 5\u201310% for uneven bases, edges, hand work and spillage. This calculator lets you set the extra percentage and rounds the order up to the next half ton." },
+      { question: "How do I calculate asphalt for a circular area?", answer: "Find the area with \u03c0 \u00d7 radius\u00b2, multiply by the thickness in feet and by the density, then divide by 2,000. A circle 20 ft across paved 2 inches thick has an area of about 314.16 sq ft and needs about 3.796 tons at 145 lb per cubic foot." },
+      { question: "Is my data sent to a server?", answer: "No. Every calculation runs in your browser, so your measurements never leave your device." },
+    ],
+    relatedSlugs: ["gravel-calculator", "cubic-yard-calculator", "square-footage-calculator", "cubic-feet-calculator", "roofing-calculator"],
   },
 ];
 

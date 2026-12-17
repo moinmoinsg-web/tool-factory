@@ -969,4 +969,74 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "Use the Cubic Feet Calculator for the volume of boxes, rooms and tanks, and the Gravel Calculator for gravel priced by the ton.",
     ],
   },
+  "asphalt-calculator": {
+    howTo: [
+      "Choose what you want to work out. Rectangle / driveway suits driveways, parking areas, paths and rectangular patches: enter the length, width and compacted thickness. Circle suits round turnarounds and pads: enter the diameter and thickness. Tons → area covered works the other way: enter how many tons you have or plan to buy and the thickness, and it shows how much area that asphalt will pave.",
+      "Set the length / width unit (feet, inches, yards or meters) and the thickness unit (inches, centimeters or feet). Paving thickness is almost always quoted in inches, so inches is the default.",
+      "Check the density. The calculator starts at 145 lb per cubic foot, a common figure for compacted hot-mix asphalt; presets are available for denser mixes, porous asphalt and cold patch, or type the density your supplier gives you.",
+      "Optionally add an extra percentage for waste (5% by default) and a price per ton for a cost estimate.",
+      "Read the tons of asphalt needed, rounded up to the next half ton for ordering, along with the area in square feet and square yards, the weight in pounds, the volume in cubic feet and cubic yards, and how many square feet one ton covers at your thickness. The working box lists every step.",
+    ],
+    examples: [
+      {
+        title: "A 50 × 12 ft driveway paved 3 inches thick",
+        body: [
+          "The area is 50 × 12 = 600 sq ft, which is 600 ÷ 9 ≈ 66.6667 square yards. The thickness is 3 in ÷ 12 = 0.25 ft, so the volume is 600 × 0.25 = 150 cubic feet, or 150 ÷ 27 ≈ 5.5556 cubic yards.",
+          "At 145 lb per cubic foot the asphalt weighs 150 × 145 = 21,750 lb, and 21,750 ÷ 2,000 = 10.875 US tons.",
+          "Adding 5% extra gives 10.875 × 1.05 ≈ 11.4188 tons, so you would order about 11.5 tons. At $120 per ton, 11.4188 tons costs about $1,370.25.",
+        ],
+        code: "50 × 12 = 600 ft²\n3 in ÷ 12 = 0.25 ft\n600 × 0.25 = 150 ft³\n150 × 145 = 21,750 lb\n21,750 ÷ 2,000 = 10.875 tons\n10.875 × 1.05 = 11.4188 tons → order 11.5 tons",
+      },
+      {
+        title: "A 2-inch overlay on a 60 × 20 ft parking area",
+        body: [
+          "The area is 60 × 20 = 1,200 sq ft. At 2 in (0.1667 ft) thick the volume is 1,200 × 0.1667 = 200 cubic feet, about 7.4074 cubic yards.",
+          "The weight is 200 × 145 = 29,000 lb, which is 29,000 ÷ 2,000 = 14.5 tons before any extra allowance.",
+        ],
+        code: "60 × 20 = 1,200 ft²\n1,200 × (2 ÷ 12) = 200 ft³\n200 × 145 = 29,000 lb\n29,000 ÷ 2,000 = 14.5 tons",
+      },
+      {
+        title: "A round turnaround 20 ft across, 2 inches thick",
+        body: [
+          "The radius is 10 ft, so the area is π × 10² ≈ 314.1593 sq ft. At 2 in thick the volume is 314.1593 × 0.1667 ≈ 52.3599 cubic feet.",
+          "That weighs 52.3599 × 145 ≈ 7,592.19 lb, or about 3.7961 tons.",
+        ],
+        code: "π × 10² = 314.1593 ft²\n314.1593 × 0.1667 = 52.3599 ft³\n52.3599 × 145 = 7,592.19 lb\n7,592.19 ÷ 2,000 = 3.7961 tons",
+      },
+      {
+        title: "How much area 10 tons covers at 2 inches",
+        body: [
+          "Ten tons is 20,000 lb. At 145 lb per cubic foot that is 20,000 ÷ 145 ≈ 137.9310 cubic feet of asphalt.",
+          "Spread 2 in (0.1667 ft) thick, it covers 137.9310 ÷ 0.1667 ≈ 827.59 sq ft, or about 91.95 square yards. One ton covers about 82.76 sq ft at 2 inches.",
+        ],
+        code: "10 × 2,000 = 20,000 lb\n20,000 ÷ 145 = 137.9310 ft³\n137.9310 ÷ 0.1667 = 827.59 ft²",
+      },
+    ],
+    method: {
+      heading: "How asphalt tonnage is calculated",
+      paragraphs: [
+        "Asphalt is sold by weight, usually in US tons, but the amount a job needs depends on volume: the area to be paved multiplied by the compacted thickness. So the calculation first finds the volume and then converts it to weight using the density of the mix.",
+        "Convert the thickness to feet by dividing inches by 12. Multiply length × width × thickness, all in feet, to get cubic feet. Multiply by the density in pounds per cubic foot, then divide by 2,000 because one US short ton is 2,000 lb. A circular area uses π × radius² in place of length × width.",
+        "At 145 lb per cubic foot, one cubic yard of compacted asphalt weighs 27 × 145 = 3,915 lb, about 1.9575 tons. Coverage follows from the same numbers: one ton is 2,000 ÷ 145 ≈ 13.7931 cubic feet, which at t inches thick covers 13.7931 ÷ (t ÷ 12) square feet, about 55.17 sq ft at 3 inches.",
+        "Asphalt compact loose when it is laid, so always use the finished, compacted thickness. Loose mix is thicker before rolling, and ordering by the loose depth would overstate the tonnage.",
+      ],
+      formula: "Cubic feet = L × W × (thickness in ÷ 12)\nTons = cubic feet × density (lb/ft³) ÷ 2,000\nCircle: area = π × r²\nSq ft per ton = 2,000 ÷ (density × thickness in ÷ 12)",
+    },
+    useCases: [
+      "Estimating asphalt for a new residential driveway or an extension.",
+      "Planning an overlay or resurfacing layer on an existing driveway or parking lot.",
+      "Working out tonnage for paths, basketball pads, turnarounds and small commercial lots.",
+      "Checking a contractor's quote by comparing their tonnage with your own measurements.",
+      "Seeing how far a delivered load of asphalt or cold patch will go at a chosen thickness.",
+    ],
+    tips: [
+      "Use the compacted thickness. A 3-inch finished layer is what the tonnage is based on, not the loose depth before compaction.",
+      "Convert inches to feet before multiplying. Treating a 3-inch thickness as 3 ft makes the result 12 times too big.",
+      "Do not confuse square yards with cubic yards: paving quotes often use square yards of area, while tonnage depends on thickness too.",
+      "Ask the supplier for the density of their mix. A change from 145 to 150 lb per cubic foot adds about 3.4% to the tonnage.",
+      "Add 5–10% for uneven bases, edges, hand work around obstacles and spillage.",
+      "Split irregular areas into rectangles and circles, calculate each, and add the tonnages.",
+      "Use the Gravel Calculator for the compacted stone base under the asphalt, and the Cubic Yard Calculator for volume-based materials.",
+    ],
+  },
 };
