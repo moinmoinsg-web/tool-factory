@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Submit URLs to IndexNow (Bing, Yandex, Seznam, etc.).
 // Usage: node scripts/indexnow.mjs [url ...]   (no args = all URLs in live sitemap)
-const HOST = 'tool-factory-one.vercel.app';
+const HOST = 'mytoolfactory.com';
 const KEY = 'f869bac94e0223feb0b44e1e01cc239c';
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 const ENDPOINTS = ['https://api.indexnow.org/indexnow', 'https://www.bing.com/indexnow'];
@@ -15,7 +15,9 @@ async function sitemapUrls() {
 
 let urlList = process.argv.slice(2);
 if (urlList.length === 0) urlList = await sitemapUrls();
-urlList = urlList.filter((u) => new URL(u).host === HOST);
+// Accept URLs on the custom domain or the old vercel.app host (which now 308-redirects).
+const ACCEPTED_HOSTS = new Set([HOST, 'tool-factory-one.vercel.app']);
+urlList = urlList.filter((u) => ACCEPTED_HOSTS.has(new URL(u).host)).map((u) => { const x = new URL(u); x.host = HOST; x.protocol = 'https:'; return x.toString(); });
 if (urlList.length === 0) { console.error('No URLs for host', HOST); process.exit(1); }
 
 const body = JSON.stringify({ host: HOST, key: KEY, keyLocation: KEY_LOCATION, urlList });

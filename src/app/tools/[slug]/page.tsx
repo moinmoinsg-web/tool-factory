@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { AdUnit } from "@/components/AdSense";
 import { FaqSection } from "@/components/FaqSection";
 import { ToolGuide } from "@/components/ToolGuide";
 import { ToolShell } from "@/components/ToolShell";
@@ -101,10 +100,6 @@ export default async function ToolPage({
           </ul>
         </section>
       )}
-
-      <div className="mt-12">
-        <AdUnit className="w-full" slot="3333333333" />
-      </div>
 
       <p className="mt-12 text-sm text-zinc-500 dark:text-zinc-400">
         <Link

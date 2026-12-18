@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AdUnit } from "@/components/AdSense";
 import { groupToolsByCategory } from "@/content/categories";
 import { getAllTools } from "@/content/tools";
 import { SITE_NAME } from "@/lib/site";
@@ -92,9 +91,6 @@ export default function Home() {
         )}
       </section>
 
-      <div className="mt-12">
-        <AdUnit className="w-full" slot="1111111111" />
-      </div>
     </main>
   );
 }

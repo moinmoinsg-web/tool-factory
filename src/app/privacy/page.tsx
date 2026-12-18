@@ -26,7 +26,7 @@ export default function PrivacyPage() {
             href="/"
             className="font-medium text-zinc-800 underline-offset-4 hover:underline dark:text-zinc-200"
           >
-            tool-factory-one.vercel.app
+            mytoolfactory.com
           </Link>{" "}
           and related pages.
         </p>
