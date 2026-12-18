@@ -1039,4 +1039,73 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "Use the Gravel Calculator for the compacted stone base under the asphalt, and the Cubic Yard Calculator for volume-based materials.",
     ],
   },
+  "siding-calculator": {
+    howTo: [
+      "Choose how you want to start. Walls, gables & openings is the full method: enter the length and height of each wall, the gable ends, and the windows and doors to subtract. Known wall area is for when you already have the net wall area in square feet, for example from a contractor's takeoff.",
+      "Pick the length / height unit: feet, inches or meters. Feet is the default, and the calculator converts everything to square feet for you.",
+      "Enter each wall. Each row has a length, a height and a How many box, so two identical walls, such as the front and back of a rectangular house, can go on one row. Leave unused rows blank, and use + Add wall if you have more than four different wall sizes.",
+      "Enter the gable ends, the triangular parts of the wall under a pitched roof: the number of gables, their width (the width of the wall below) and their height (from the top of the wall to the peak). Leave the number at 0 if the house has no gables on the sides being sided.",
+      "Enter the openings to subtract: the number of windows with their average width and height, and the number of doors (including garage doors) with their average width and height. If openings are very different sizes, work out their total area and enter it as one opening with height 1.",
+      "Set the waste allowance (10% by default), the coverage per carton (200 sq ft by default, with a 100 sq ft preset) and, if you want a budget, a price per square.",
+      "Read the squares of siding needed, the area in square feet, the number of cartons to buy and, if you entered a price, the estimated material cost. The working box lists every step.",
+    ],
+    examples: [
+      {
+        title: "A single-story 40 × 30 ft house with 9 ft walls",
+        body: [
+          "The two long walls are 40 × 9 = 360 sq ft each, or 720 sq ft together. The two short walls are 30 × 9 = 270 sq ft each, or 540 sq ft together. The walls total 720 + 540 = 1,260 sq ft.",
+          "The two gable ends are on the 30 ft walls. Each is a triangle 30 ft wide and 6 ft high, so each is 30 × 6 ÷ 2 = 90 sq ft, and the two gables add 180 sq ft. The gross area is 1,260 + 180 = 1,440 sq ft.",
+          "There are 8 windows of 3 × 4 ft, which is 8 × 12 = 96 sq ft, and 2 doors of 3 × 7 ft, which is 2 × 21 = 42 sq ft. The openings total 96 + 42 = 138 sq ft.",
+          "The net siding area is 1,440 − 138 = 1,302 sq ft, or 13.02 squares before waste. Adding 10% waste gives 1,302 × 1.10 = 1,432.2 sq ft, which is 1,432.2 ÷ 100 = 14.322 squares, so you would order 15 squares.",
+          "With cartons that cover 200 sq ft, 1,432.2 ÷ 200 = 7.161, so you need 8 cartons. At $350 per square, 14.322 squares cost about $5,012.70, or $5,250 for 15 whole squares.",
+        ],
+        code: "2 × (40 × 9) = 720 ft²\n2 × (30 × 9) = 540 ft²\n2 × (30 × 6 ÷ 2) = 180 ft²\nGross: 720 + 540 + 180 = 1,440 ft²\nOpenings: 8 × 3 × 4 + 2 × 3 × 7 = 96 + 42 = 138 ft²\nNet: 1,440 − 138 = 1,302 ft²\nWith 10% waste: 1,302 × 1.10 = 1,432.2 ft²\nSquares: 1,432.2 ÷ 100 = 14.322 → order 15\nCartons: 1,432.2 ÷ 200 = 7.161 → 8 cartons",
+      },
+      {
+        title: "A 12 × 10 ft shed with a gable roof",
+        body: [
+          "The two 12 ft walls are 12 × 8 = 96 sq ft each, or 192 sq ft. The two 10 ft walls are 10 × 8 = 80 sq ft each, or 160 sq ft. The walls total 352 sq ft.",
+          "The two gables sit on the 10 ft ends and rise 3 ft. Each is 10 × 3 ÷ 2 = 15 sq ft, so the gables add 30 sq ft and the gross area is 382 sq ft.",
+          "The door is 3 × 6.5 ft = 19.5 sq ft and the window is 2 × 3 ft = 6 sq ft, so 25.5 sq ft of openings come off. The net area is 382 − 25.5 = 356.5 sq ft.",
+          "With 10% waste the shed needs 356.5 × 1.10 = 392.15 sq ft, or 3.9215 squares. At 200 sq ft per carton, 392.15 ÷ 200 = 1.9608, so 2 cartons are enough.",
+        ],
+        code: "2 × (12 × 8) + 2 × (10 × 8) = 192 + 160 = 352 ft²\n2 × (10 × 3 ÷ 2) = 30 ft²\nGross: 382 ft²\nOpenings: 19.5 + 6 = 25.5 ft²\nNet: 356.5 ft²\nWith 10% waste: 392.15 ft² = 3.9215 squares\nCartons: 392.15 ÷ 200 = 1.9608 → 2 cartons",
+      },
+      {
+        title: "Starting from a known wall area of 1,500 sq ft",
+        body: [
+          "If a quote or a drawing already gives the net wall area, switch to Known wall area and enter 1,500. That is 15 squares before waste.",
+          "Adding 10% waste gives 1,500 × 1.10 = 1,650 sq ft, or 16.5 squares. At 200 sq ft per carton, 1,650 ÷ 200 = 8.25, so you would buy 9 cartons. At 100 sq ft per carton it would be 17 cartons.",
+        ],
+        code: "1,500 × 1.10 = 1,650 ft²\n1,650 ÷ 100 = 16.5 squares\n1,650 ÷ 200 = 8.25 → 9 cartons",
+      },
+    ],
+    method: {
+      heading: "How siding quantities are calculated",
+      paragraphs: [
+        "Siding is estimated by area. Measure each wall as a rectangle, length × height, and add the walls together. A wall with a different height, such as a two-story end or a raised section, is entered as its own row.",
+        "Gable ends are triangles sitting on top of the rectangular wall, so each gable adds width × height ÷ 2. The gable height is measured from the top of the wall to the ridge, not the height of the whole wall.",
+        "Windows, doors and garage doors are not sided, so their area is subtracted to get the net siding area. The waste allowance is then added as a percentage, and the result is divided by 100 because one square of siding covers 100 sq ft.",
+        "Cartons are found by dividing the area with waste by the coverage printed for the product and rounding up to a whole carton. Because you cannot buy part of a carton, the carton count is always rounded up.",
+      ],
+      formula: "Wall area = Σ (length × height × count)\nGable area = number × (width × height ÷ 2)\nNet area = wall area + gable area − windows − doors\nArea with waste = net area × (1 + waste % ÷ 100)\nSquares = area with waste ÷ 100\nCartons = area with waste ÷ coverage per carton (rounded up)",
+    },
+    useCases: [
+      "Estimating vinyl, fiber cement, engineered wood or cedar siding for a whole house.",
+      "Working out siding for a garage, shed, workshop or home addition.",
+      "Checking a contractor's material list or quote against your own measurements.",
+      "Comparing the material cost of siding options using a price per square.",
+      "Turning a wall area from plans into squares and cartons before ordering.",
+    ],
+    tips: [
+      "Measure the walls, not the floor. A house's floor area says nothing reliable about its outside wall area, which depends on wall height, stories and gables.",
+      "Measure gable height from the top of the wall to the peak. Using the height from the ground makes the gable far too large.",
+      "Include every outside wall that will be sided, and remember that opposite walls are often the same size, so the How many box saves typing.",
+      "Decide how to treat small openings. Subtracting every small window and using a low waste allowance can leave you short, because offcuts around openings are often unusable.",
+      "Add more waste for houses with many corners, dormers, bay windows or diagonal siding; 15% is safer in those cases.",
+      "Check the coverage per carton on the product label. Cartons of 1 square and 2 squares are both common, and using the wrong figure doubles or halves the carton count.",
+      "Do not forget trim. Corners, starter strips, J-channel around windows and doors and soffit are ordered separately from the siding itself.",
+      "Use the Square Footage Calculator to add up irregular wall sections, and the Roofing Calculator for the roof above the walls.",
+    ],
+  },
 };

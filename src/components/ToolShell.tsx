@@ -31,6 +31,7 @@ import { RoofingCalculatorWidget } from "@/components/RoofingCalculatorWidget";
 import { CubicFeetCalculatorWidget } from "@/components/CubicFeetCalculatorWidget";
 import { CubicYardCalculatorWidget } from "@/components/CubicYardCalculatorWidget";
 import { AsphaltCalculatorWidget } from "@/components/AsphaltCalculatorWidget";
+import { SidingCalculatorWidget } from "@/components/SidingCalculatorWidget";
 import { GravelCalculatorWidget } from "@/components/GravelCalculatorWidget";
 import { LcmCalculatorWidget } from "@/components/LcmCalculatorWidget";
 import { RatioCalculatorWidget } from "@/components/RatioCalculatorWidget";
@@ -138,6 +139,9 @@ export function ToolShell({ tool }: ToolShellProps) {
   }
   if (tool.slug === "asphalt-calculator") {
     return <AsphaltCalculatorWidget />;
+  }
+  if (tool.slug === "siding-calculator") {
+    return <SidingCalculatorWidget />;
   }
   if (tool.slug === "gravel-calculator") {
     return <GravelCalculatorWidget />;

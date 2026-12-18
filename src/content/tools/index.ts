@@ -1323,6 +1323,28 @@ export const tools: ToolDefinition[] = [
     ],
     relatedSlugs: ["gravel-calculator", "cubic-yard-calculator", "square-footage-calculator", "cubic-feet-calculator", "roofing-calculator"],
   },
+  {
+    slug: "siding-calculator",
+    keyword: "siding calculator",
+    title: "Siding Calculator",
+    description:
+      "Work out how much siding you need for a house, garage or shed. Enter the length and height of each wall, add gable ends, subtract windows and doors, and get the siding area in square feet, squares (100 sq ft) and cartons, with a waste allowance and an optional cost estimate.",
+    metaTitle: "Siding Calculator — Squares, Square Feet & Cartons of Siding",
+    metaDescription:
+      "Free siding calculator. Enter wall sizes, gables, windows and doors to find siding in square feet, squares and cartons, with waste allowance and cost.",
+    faq: [
+      { question: "How do I calculate how much siding I need?", answer: "Multiply the length by the height of each wall and add the results, add the area of any gable ends, then subtract windows and doors. Add 10% for waste and divide by 100 to get squares. A house with 1,260 sq ft of walls and 180 sq ft of gables, minus 138 sq ft of openings, has 1,302 sq ft net, which is 1,432.2 sq ft (14.322 squares) with 10% waste." },
+      { question: "What is a square of siding?", answer: "A square is 100 square feet of siding. It is the unit suppliers and contractors usually use to price vinyl, fiber cement and wood siding. Divide the siding area in square feet by 100 to get squares." },
+      { question: "How do I calculate the area of a gable end?", answer: "A gable is a triangle, so its area is width \u00d7 height \u00f7 2. A gable 30 ft wide and 6 ft high is 30 \u00d7 6 \u00f7 2 = 90 sq ft, and two such gables add 180 sq ft." },
+      { question: "Should I subtract windows and doors?", answer: "Yes for large openings such as garage doors and picture windows. Many installers do not subtract small windows because the offcuts around them are often waste, so if you keep small openings in, you can use a lower waste percentage." },
+      { question: "How much extra siding should I order for waste?", answer: "About 10% is a common allowance for cuts, overlaps and mistakes. Use 15% or more for houses with many corners, angles or openings, or for diagonal siding." },
+      { question: "How many square feet are in a carton of siding?", answer: "A carton of vinyl siding commonly covers 100 sq ft (1 square) or 200 sq ft (2 squares), depending on the profile and maker. Check the label, and enter the coverage to get the number of cartons." },
+      { question: "How many squares of siding does a typical house need?", answer: "It depends on the wall area, not the floor area. A single-story 40 \u00d7 30 ft house with 9 ft walls needs about 14.3 squares in the example above, including gables and 10% waste." },
+      { question: "Can I enter measurements in meters?", answer: "Yes. Choose feet, inches or meters for the wall, gable and opening measurements; the calculator converts everything to square feet before finding squares." },
+      { question: "Is my data sent to a server?", answer: "No. Every calculation runs in your browser, so your measurements never leave your device." },
+    ],
+    relatedSlugs: ["square-footage-calculator", "roofing-calculator", "asphalt-calculator", "gravel-calculator", "cubic-feet-calculator"],
+  },
 ];
 
 export function getAllTools(): ToolDefinition[] {

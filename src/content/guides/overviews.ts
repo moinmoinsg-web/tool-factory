@@ -160,4 +160,8 @@ export const overviews: Record<string, string[]> = {
     "Asphalt for driveways, parking areas and paths is sold by the ton, but what you can measure is the length and width of the area and the thickness of the finished layer. Turning those measurements into tons means working out the volume and then allowing for how heavy compacted asphalt is, which is where estimates often go wrong.",
     "This asphalt calculator finds the tons of asphalt needed for a rectangular or circular area from its size and compacted thickness, using a density you can adjust (145 lb per cubic foot by default). It adds an allowance for waste, rounds the order up to the next half ton, shows the area, pounds, cubic feet and cubic yards, estimates cost per ton, and can also tell you how much area a given number of tons will cover. It runs entirely in your browser.",
   ],
+  "siding-calculator": [
+    "Siding is sold and priced by the square, which is 100 square feet, but what you can measure with a tape is the length and height of each outside wall. Turning those measurements into squares means adding up the walls, allowing for the triangular gable ends under the roof, taking off windows and doors, and adding a little extra for cuts and waste.",
+    "This siding calculator works out the siding needed for a house, garage or shed from the size of each wall, with rows for repeated walls, gable ends, and windows and doors to subtract. It adds a waste allowance, shows the result in square feet, squares and cartons based on the coverage per carton, estimates material cost from a price per square, and can also start from a wall area you already know. It runs entirely in your browser.",
+  ],
 };
