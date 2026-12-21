@@ -164,4 +164,9 @@ export const overviews: Record<string, string[]> = {
     "Siding is sold and priced by the square, which is 100 square feet, but what you can measure with a tape is the length and height of each outside wall. Turning those measurements into squares means adding up the walls, allowing for the triangular gable ends under the roof, taking off windows and doors, and adding a little extra for cuts and waste.",
     "This siding calculator works out the siding needed for a house, garage or shed from the size of each wall, with rows for repeated walls, gable ends, and windows and doors to subtract. It adds a waste allowance, shows the result in square feet, squares and cartons based on the coverage per carton, estimates material cost from a price per square, and can also start from a wall area you already know. It runs entirely in your browser.",
   ],
+
+  "mm-to-inches": [
+    "Millimeters are the small metric length on engineering drawings, hardware, jewelry, phone specs and 3D-printing files. Inches are still what many US tapes, rulers and product listings use, often as fractions such as 1/4 inch or 5/16 inch. The two meet constantly when a part made to a millimeter size has to be matched to an inch size, or the other way around.",
+    "This mm to inches converter divides millimeters by the exact international inch of 25.4 mm and shows the result as decimal inches, as feet plus inches, as centimeters, and as the nearest 1/64 inch. It also converts decimal inches, and feet plus inches, back to millimeters, with a reference table of common millimeter sizes and common inch fractions. It runs entirely in your browser.",
+  ],
 };

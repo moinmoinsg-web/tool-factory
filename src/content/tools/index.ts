@@ -1345,6 +1345,65 @@ export const tools: ToolDefinition[] = [
     ],
     relatedSlugs: ["square-footage-calculator", "roofing-calculator", "asphalt-calculator", "gravel-calculator", "cubic-feet-calculator"],
   },
+
+  {
+    slug: "mm-to-inches",
+    keyword: "mm to inches",
+    title: "MM to Inches Converter",
+    description:
+      "Convert millimeters to inches and inches to millimeters instantly. Enter mm to get decimal inches, feet plus inches, centimeters and the nearest 1/64 inch, or convert inches, including feet and inches, back to millimeters. Every result uses the exact 25.4 mm inch and shows the formula.",
+    metaTitle: "MM to Inches Converter — Free Millimeters to Inches Calculator",
+    metaDescription:
+      "Free mm to inches converter. Convert millimeters to decimal inches, feet and inches, and the nearest 1/64 inch, or convert inches back to millimeters with the exact 25.4 factor.",
+    faq: [
+      {
+        question: "How do I convert mm to inches?",
+        answer:
+          "Divide the length in millimeters by 25.4. For example, 10 mm ÷ 25.4 = 0.393701 inches, and 100 mm ÷ 25.4 = 3.937008 inches. This converter uses the international definition that 1 inch equals exactly 25.4 millimeters.",
+      },
+      {
+        question: "How many inches is 1 mm?",
+        answer:
+          "One millimeter is 1 ÷ 25.4 = 0.039370 inches, which is a little under 3/64 inch (3/64 inch is 0.046875 inches).",
+      },
+      {
+        question: "How do I convert inches to mm?",
+        answer:
+          "Multiply the length in inches by 25.4. One inch is 25.4 mm, 1/2 inch is 12.7 mm, 1/4 inch is 6.35 mm, and 2 inches is 50.8 mm.",
+      },
+      {
+        question: "How many mm is 1 inch?",
+        answer:
+          "One inch is exactly 25.4 millimeters. That definition has been used internationally since 1959, so the conversion is exact.",
+      },
+      {
+        question: "What is the difference between mm and cm when converting to inches?",
+        answer:
+          "There are 10 millimeters in 1 centimeter. Divide millimeters by 25.4, but divide centimeters by 2.54. Using 2.54 on a millimeter value makes the result 10 times too large.",
+      },
+      {
+        question: "How do I show millimeters as a fraction of an inch?",
+        answer:
+          "Convert to decimal inches, multiply by 64, and round to the nearest whole number. Write that number over 64 and reduce it. For 8 mm, 0.314961 × 64 = 20.16, which rounds to 20/64, or 5/16 inch.",
+      },
+      {
+        question: "How do I convert feet and inches to millimeters?",
+        answer:
+          "Turn the measurement into inches by multiplying feet by 12 and adding the leftover inches, then multiply by 25.4. For 5 ft 6 in: (5 × 12) + 6 = 66 inches, and 66 × 25.4 = 1,676.4 mm.",
+      },
+      {
+        question: "How many millimeters are in a foot?",
+        answer:
+          "One foot is 12 inches, and 12 × 25.4 = 304.8 mm exactly.",
+      },
+      {
+        question: "Is my data sent to a server?",
+        answer:
+          "No. Every conversion runs in your browser, so the measurements you enter never leave your device.",
+      },
+    ],
+    relatedSlugs: ["cm-to-inches", "km-to-miles", "acres-to-square-feet", "square-footage-calculator", "pounds-to-ounces"],
+  },
 ];
 
 export function getAllTools(): ToolDefinition[] {

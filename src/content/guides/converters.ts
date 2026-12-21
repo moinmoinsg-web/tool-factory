@@ -311,4 +311,58 @@ export const converterGuides: Record<string, ToolGuide> = {
       "Kitchen scales are often accurate only to a few grams, so do not over-round small amounts.",
     ],
   },
+
+  "mm-to-inches": {
+    howTo: [
+      "Type a length in millimeters in the millimeters box. The converter shows decimal inches, the same length as feet plus inches, the nearest 1/64 inch, and centimeters.",
+      "To convert the other way, type decimal inches in the inches box. You get millimeters and centimeters. Fractions should be entered as decimals: 1/4 inch is 0.25, and 3/8 inch is 0.375.",
+      "If the measurement is given as feet and inches, use the feet and inches box. Enter the feet and the leftover inches separately, and the converter adds them before multiplying by 25.4.",
+      "Use the inch-fraction table for hardware sizes such as 1/8, 1/4 and 1/2 inch, and the quick reference table for common millimeter sizes and their nearest 1/64 inch.",
+      "Read the formula under each result if you want to repeat the conversion by hand or check a drawing.",
+    ],
+    examples: [
+      {
+        title: "Small parts: a phone, a bolt and a sheet",
+        body: [
+          "A phone is 8 mm thick. 8 ÷ 25.4 = 0.314961 inches. Multiplying by 64 gives 0.314961 × 64 = 20.1575, which rounds to 20. So the nearest 1/64 inch is 20/64, which reduces to 5/16 inch. In centimeters, 8 mm ÷ 10 = 0.8 cm.",
+          "A 10 mm spacer: 10 ÷ 25.4 = 0.393701 inches. Then 0.393701 × 64 = 25.1968, which rounds to 25/64 inch. 10 mm is also exactly 1 cm.",
+          "A 1 mm gap is 1 ÷ 25.4 = 0.039370 inches. That is nearest to 3/64 inch, because 0.039370 × 64 = 2.5197, which rounds to 3, and 3/64 inch is 0.046875 inches. The fraction is close, but not exact.",
+          "Sheet metal marked 25 mm is 25 ÷ 25.4 = 0.984252 inches, nearest 63/64 inch, just under one inch. Exactly 25.4 mm is 1 inch.",
+        ],
+      },
+      {
+        title: "Longer lengths and the reverse conversion",
+        body: [
+          "A 100 mm ruler is 100 ÷ 25.4 = 3.937008 inches. Then 3.937008 × 64 = 251.9685, which rounds to 252/64. Dividing 252 and 64 by 4 gives 63/16, or 3 15/16 inches.",
+          "A 500 mm board is 500 ÷ 25.4 = 19.685039 inches. There are 12 inches in a foot, so that is 1 ft 7.685039 in.",
+          "One meter is 1,000 mm. 1,000 ÷ 25.4 = 39.370079 inches, which is 3 ft 3.370079 in.",
+          "Going the other way, 1/4 inch = 0.25 × 25.4 = 6.35 mm, 1/2 inch = 12.7 mm, 3/4 inch = 19.05 mm, and 2 inches = 50.8 mm. A height of 5 ft 6 in is (5 × 12) + 6 = 66 inches, and 66 × 25.4 = 1,676.4 mm.",
+        ],
+      },
+    ],
+    method: {
+      heading: "The millimeter to inch formula",
+      formula: "inches = mm ÷ 25.4    mm = inches × 25.4    cm = mm ÷ 10",
+      paragraphs: [
+        "Since 1959 the international inch has been defined as exactly 25.4 millimeters. Dividing by 25.4 therefore converts millimeters to inches with no conversion error beyond the number of decimals you choose to display. Multiplying by 25.4 converts inches back to millimeters.",
+        "One centimeter is 10 millimeters, so a millimeter value divided by 10 is the length in centimeters. Do not divide millimeters by 2.54: that factor is for centimeters, and it would make a millimeter result 10 times too big.",
+        "To write the result in feet and inches, divide the decimal inches by 12. The whole number is feet, and what remains is inches. One foot is 12 × 25.4 = 304.8 mm.",
+        "To find the nearest fraction of an inch, multiply the decimal inches by the denominator you want, usually 64, 32 or 16, round to the nearest whole number, and reduce the fraction. The converter uses 64ths, which is fine enough for most rulers and drill charts.",
+      ],
+    },
+    useCases: [
+      "Matching metric bolt, drill-bit and spacer sizes to inch hardware.",
+      "Reading phone, watch, jewelry and eyeglass dimensions given in millimeters.",
+      "Converting 3D-printing and CAD measurements exported in millimeters.",
+      "Checking sheet, panel and board thickness on product specifications.",
+      "Following sewing, craft or workshop plans that mix millimeters and inch fractions.",
+    ],
+    tips: [
+      "Check the unit before you divide. Millimeters use 25.4; centimeters use 2.54. A result that is exactly 10 times too large usually means the wrong factor was used.",
+      "Enter fractions as decimals in the inches box. Typing 1/4 is not a number; type 0.25 instead.",
+      "A nearest fraction is an approximation. 10 mm is 0.393701 inches, while 25/64 inch is 0.390625 inches, a difference of about 0.003 inches.",
+      "Do not treat feet-and-inches notation as a decimal. 5.6 ft is not 5 ft 6 in. 5 ft 6 in is 66 inches, while 5.6 ft is 67.2 inches.",
+      "Round only the final displayed value. Rounding 25.4 to 25 early in a long conversion adds a noticeable error.",
+    ],
+  },
 };

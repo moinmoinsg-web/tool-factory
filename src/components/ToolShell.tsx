@@ -15,6 +15,7 @@ import { PoundsToOuncesWidget } from "@/components/PoundsToOuncesWidget";
 import { FahrenheitToCelsiusWidget } from "@/components/FahrenheitToCelsiusWidget";
 import { CelsiusToFahrenheitWidget } from "@/components/CelsiusToFahrenheitWidget";
 import { CmToInchesWidget } from "@/components/CmToInchesWidget";
+import { MmToInchesWidget } from "@/components/MmToInchesWidget";
 import { KgToLbsWidget } from "@/components/KgToLbsWidget";
 import { SqlFormatterWidget } from "@/components/SqlFormatterWidget";
 import { IpSubnetCalculatorWidget } from "@/components/IpSubnetCalculatorWidget";
@@ -172,6 +173,9 @@ export function ToolShell({ tool }: ToolShellProps) {
   }
   if (tool.slug === "cm-to-inches") {
     return <CmToInchesWidget />;
+  }
+  if (tool.slug === "mm-to-inches") {
+    return <MmToInchesWidget />;
   }
 
   return (

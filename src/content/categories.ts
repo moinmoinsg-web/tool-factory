@@ -30,6 +30,7 @@ export const categories: ToolCategory[] = [
     description: "Length, weight, distance, temperature, area and square footage.",
     slugs: [
       "cm-to-inches",
+      "mm-to-inches",
       "kg-to-lbs",
       "pounds-to-ounces",
       "km-to-miles",
