@@ -4,7 +4,7 @@ import { SITE_NAME } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: `Contact ${SITE_NAME} at moinmoinsg@gmail.com for feedback, corrections, partnership questions, or privacy requests.`,
+  description: `Contact ${SITE_NAME} at f1zxh9jn@mail.grokbot.com for feedback, corrections, partnership questions, or privacy requests.`,
   alternates: { canonical: "/contact" },
 };
 
@@ -24,10 +24,10 @@ export default function ContactPage() {
         <p>
           Email:{" "}
           <a
-            href="mailto:moinmoinsg@gmail.com"
+            href="mailto:f1zxh9jn@mail.grokbot.com"
             className="font-medium text-zinc-800 underline-offset-4 hover:underline dark:text-zinc-200"
           >
-            moinmoinsg@gmail.com
+            f1zxh9jn@mail.grokbot.com
           </a>
         </p>
 

@@ -115,10 +115,10 @@ export default function PrivacyPage() {
         <p>
           For privacy questions, email{" "}
           <a
-            href="mailto:moinmoinsg@gmail.com"
+            href="mailto:f1zxh9jn@mail.grokbot.com"
             className="font-medium text-zinc-800 underline-offset-4 hover:underline dark:text-zinc-200"
           >
-            moinmoinsg@gmail.com
+            f1zxh9jn@mail.grokbot.com
           </a>
           . More ways to reach us are on the{" "}
           <Link

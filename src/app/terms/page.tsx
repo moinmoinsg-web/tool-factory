@@ -120,8 +120,8 @@ export default function TermsPage() {
         <h2 className={h2}>Contact</h2>
         <p>
           Found an error in a tool or have a question about these terms? Email{" "}
-          <a href="mailto:moinmoinsg@gmail.com" className={link}>
-            moinmoinsg@gmail.com
+          <a href="mailto:f1zxh9jn@mail.grokbot.com" className={link}>
+            f1zxh9jn@mail.grokbot.com
           </a>{" "}
           or visit the{" "}
           <Link href="/contact" className={link}>

@@ -83,10 +83,10 @@ export default function AboutPage() {
         <p>
           Questions, feedback, or corrections are welcome. Reach us at{" "}
           <a
-            href="mailto:moinmoinsg@gmail.com"
+            href="mailto:f1zxh9jn@mail.grokbot.com"
             className="font-medium text-zinc-800 underline-offset-4 hover:underline dark:text-zinc-200"
           >
-            moinmoinsg@gmail.com
+            f1zxh9jn@mail.grokbot.com
           </a>
           , or see the{" "}
           <Link
