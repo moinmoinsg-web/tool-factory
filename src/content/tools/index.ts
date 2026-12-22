@@ -1404,6 +1404,65 @@ export const tools: ToolDefinition[] = [
     ],
     relatedSlugs: ["cm-to-inches", "km-to-miles", "acres-to-square-feet", "square-footage-calculator", "pounds-to-ounces"],
   },
+
+  {
+    slug: "feet-to-meters",
+    keyword: "feet to meters",
+    title: "Feet to Meters Converter",
+    description:
+      "Convert feet to meters and meters to feet instantly. Enter feet to get meters, centimeters, millimeters and yards, enter feet and inches to get meters, or convert meters back to decimal feet and feet plus inches. Every result uses the exact 0.3048 meter foot and shows the formula.",
+    metaTitle: "Feet to Meters Converter — Free Feet to Meters Calculator",
+    metaDescription:
+      "Free feet to meters converter. Convert feet, or feet and inches, to meters, centimeters and millimeters, or convert meters back to decimal feet and feet plus inches with the exact 0.3048 factor.",
+    faq: [
+      {
+        question: "How do I convert feet to meters?",
+        answer:
+          "Multiply the length in feet by 0.3048. For example, 5 ft × 0.3048 = 1.524 m, and 10 ft × 0.3048 = 3.048 m. This converter uses the international definition that 1 foot equals exactly 0.3048 meters.",
+      },
+      {
+        question: "How many meters is 1 foot?",
+        answer:
+          "One foot is exactly 0.3048 meters, which is 30.48 centimeters or 304.8 millimeters.",
+      },
+      {
+        question: "How do I convert meters to feet?",
+        answer:
+          "Divide the length in meters by 0.3048. One meter is 1 ÷ 0.3048 = 3.280840 feet, which is 3 feet 3.3701 inches.",
+      },
+      {
+        question: "How many feet are in a meter?",
+        answer:
+          "One meter is about 3.280840 feet, or 3 feet 3.3701 inches. The exact relationship is 1 ft = 0.3048 m, so 1 m = 1 ÷ 0.3048 ft.",
+      },
+      {
+        question: "How do I convert feet and inches to meters?",
+        answer:
+          "Turn the measurement into decimal feet by dividing the inches by 12 and adding that to the feet, then multiply by 0.3048. For 5 ft 6 in: 5 + 6 ÷ 12 = 5.5 ft, and 5.5 × 0.3048 = 1.6764 m.",
+      },
+      {
+        question: "How do I convert feet to centimeters?",
+        answer:
+          "Multiply feet by 30.48, because 1 foot is 30.48 centimeters. For example, 6 ft × 30.48 = 182.88 cm, which is 1.8288 m.",
+      },
+      {
+        question: "Is a US survey foot the same as this foot?",
+        answer:
+          "Almost, but not exactly. The international foot used here is exactly 0.3048 m. The older US survey foot is 1200/3937 m, about 0.3048006 m. The difference is about 2 parts per million and matters mainly for surveying, not everyday lengths.",
+      },
+      {
+        question: "How many meters are in a mile?",
+        answer:
+          "One mile is 5,280 feet, and 5,280 × 0.3048 = 1,609.344 m exactly.",
+      },
+      {
+        question: "Is my data sent to a server?",
+        answer:
+          "No. Every conversion runs in your browser, so the measurements you enter never leave your device.",
+      },
+    ],
+    relatedSlugs: ["mm-to-inches", "cm-to-inches", "km-to-miles", "acres-to-square-feet", "square-footage-calculator"],
+  },
 ];
 
 export function getAllTools(): ToolDefinition[] {

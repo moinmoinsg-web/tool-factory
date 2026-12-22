@@ -31,6 +31,7 @@ export const categories: ToolCategory[] = [
     slugs: [
       "cm-to-inches",
       "mm-to-inches",
+      "feet-to-meters",
       "kg-to-lbs",
       "pounds-to-ounces",
       "km-to-miles",

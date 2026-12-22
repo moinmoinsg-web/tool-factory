@@ -365,4 +365,64 @@ export const converterGuides: Record<string, ToolGuide> = {
       "Round only the final displayed value. Rounding 25.4 to 25 early in a long conversion adds a noticeable error.",
     ],
   },
+
+  "feet-to-meters": {
+    howTo: [
+      "Type a length in decimal feet in the feet box. The converter shows meters, centimeters, millimeters and yards, and each result includes the formula it used.",
+      "If the measurement is given as feet and inches, use the feet and inches box. Enter the whole feet and the leftover inches separately. The converter divides the inches by 12, adds that to the feet, and then multiplies by 0.3048.",
+      "To convert the other way, type meters in the meters box. You get decimal feet and the same length as feet plus inches.",
+      "Use the quick reference tables for common foot values in meters and centimeters, and common meter values in decimal feet and feet plus inches.",
+    ],
+    examples: [
+      {
+        title: "A 6 foot person's height",
+        body: [
+          "6 ft × 0.3048 = 1.8288 m. In centimeters, 1.8288 × 100 = 182.88 cm.",
+          "A height of 5 ft 9 in is 5 + 9 ÷ 12 = 5.75 ft. Then 5.75 × 0.3048 = 1.7526 m, or 175.26 cm.",
+          "Going the other way, 1.8 m ÷ 0.3048 = 5.905512 ft. The leftover 0.905512 × 12 = 10.8661 in, so 1.8 m is 5 ft 10.8661 in.",
+        ],
+      },
+      {
+        title: "A room measured in feet",
+        body: [
+          "A room that is 12 ft long is 12 × 0.3048 = 3.6576 m.",
+          "A 20 ft wall is 20 × 0.3048 = 6.096 m, which is 609.6 cm.",
+          "100 ft is 100 × 0.3048 = 30.48 m. One mile is 5,280 ft, and 5,280 × 0.3048 = 1,609.344 m.",
+        ],
+      },
+      {
+        title: "Meters back to feet and inches",
+        body: [
+          "2 m ÷ 0.3048 = 6.561680 ft. The leftover 0.561680 × 12 = 6.7402 in, so 2 m is 6 ft 6.7402 in.",
+          "1.5 m ÷ 0.3048 = 4.921260 ft, which is 4 ft 11.0551 in.",
+          "10 m ÷ 0.3048 = 32.808399 ft, which is 32 ft 9.7008 in.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How feet and meters convert",
+      formula: "m = ft × 0.3048    ft = m ÷ 0.3048",
+      paragraphs: [
+        "Since 1959 the international foot has been defined as exactly 0.3048 meters. That makes feet to meters a multiplication by 0.3048, and meters to feet a division by 0.3048.",
+        "One foot is also exactly 30.48 centimeters and exactly 304.8 millimeters, because a meter is 100 centimeters and 1,000 millimeters.",
+        "To turn feet and inches into decimal feet, divide the inches by 12 and add the result to the whole feet. 5 ft 6 in is 5 + 0.5 = 5.5 ft. Do not write 5 ft 6 in as 5.6 ft: 5.6 ft is 5 ft 7.2 in.",
+        "To write decimal feet as feet and inches, keep the whole number as feet and multiply the decimal part by 12. For 3.280840 ft, the whole number is 3, and 0.280840 × 12 = 3.3701 in.",
+        "The older US survey foot is 1200/3937 meters, about 0.3048006096 m. It differs from the international foot by about 2 parts per million. This converter uses the international foot.",
+      ],
+    },
+    useCases: [
+      "Converting a person's height between feet and inches and meters or centimeters.",
+      "Reading room, ceiling and building dimensions on plans that mix feet and meters.",
+      "Converting sports distances, such as track lengths, between feet and meters.",
+      "Checking product sizes, furniture and shipping dimensions listed in different units.",
+      "Turning land, fence or driveway lengths from feet into meters for metric documents.",
+    ],
+    tips: [
+      "Multiply by 0.3048 to go from feet to meters. Dividing by 0.3048 goes the other way and makes a feet value about 3.28 times larger, not smaller.",
+      "Feet and inches are not a decimal. 5.6 ft is not 5 ft 6 in. Convert the inches to a fraction of a foot first: 6 in is 0.5 ft.",
+      "Inches left over from a meter conversion can be close to 12 because of rounding. If the leftover inches round to 12, add 1 to the feet and set the inches to 0.",
+      "Do not use 0.3 as a shortcut for 0.3048 on long distances. On 100 ft, 0.3 gives 30 m instead of 30.48 m, an error of 0.48 m.",
+      "Round only the final displayed value. Rounding 0.3048 to 0.30 early in a multi-step conversion adds a noticeable error.",
+    ],
+  },
 };

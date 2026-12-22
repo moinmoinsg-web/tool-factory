@@ -169,4 +169,9 @@ export const overviews: Record<string, string[]> = {
     "Millimeters are the small metric length on engineering drawings, hardware, jewelry, phone specs and 3D-printing files. Inches are still what many US tapes, rulers and product listings use, often as fractions such as 1/4 inch or 5/16 inch. The two meet constantly when a part made to a millimeter size has to be matched to an inch size, or the other way around.",
     "This mm to inches converter divides millimeters by the exact international inch of 25.4 mm and shows the result as decimal inches, as feet plus inches, as centimeters, and as the nearest 1/64 inch. It also converts decimal inches, and feet plus inches, back to millimeters, with a reference table of common millimeter sizes and common inch fractions. It runs entirely in your browser.",
   ],
+
+  "feet-to-meters": [
+    "Feet are still the everyday length for heights, rooms and building plans in the United States, while meters are the standard length in most other countries and in science, sport and international product specs. The two meet whenever a height, a room size or a distance written in feet has to be read in meters, or a metric measurement has to be matched to feet and inches.",
+    "This feet to meters converter multiplies feet by the exact international foot of 0.3048 meters and shows the result in meters, centimeters, millimeters and yards. It also converts feet and inches into meters, and converts meters back to decimal feet and to feet plus inches, with reference tables of common values. It runs entirely in your browser.",
+  ],
 };
