@@ -174,4 +174,9 @@ export const overviews: Record<string, string[]> = {
     "Feet are still the everyday length for heights, rooms and building plans in the United States, while meters are the standard length in most other countries and in science, sport and international product specs. The two meet whenever a height, a room size or a distance written in feet has to be read in meters, or a metric measurement has to be matched to feet and inches.",
     "This feet to meters converter multiplies feet by the exact international foot of 0.3048 meters and shows the result in meters, centimeters, millimeters and yards. It also converts feet and inches into meters, and converts meters back to decimal feet and to feet plus inches, with reference tables of common values. It runs entirely in your browser.",
   ],
+
+  "grams-to-ounces": [
+    "Grams are the metric unit on most kitchen scales, food labels and recipes outside the United States, while ounces are still the everyday small weight in US recipes, postage and packaging. The two meet whenever a metric amount has to be weighed on an ounce scale, or an ounce amount in a US recipe has to be measured in grams.",
+    "This grams to ounces converter divides grams by the exact avoirdupois ounce of 28.349523125 grams and shows the result as decimal ounces, as the nearest 1/16 and 1/8 ounce, and in kilograms and pounds. It also converts ounces back to grams, with reference tables of common gram and ounce values. It uses avoirdupois ounces, not troy ounces. It runs entirely in your browser.",
+  ],
 };

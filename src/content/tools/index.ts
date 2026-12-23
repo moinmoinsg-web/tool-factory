@@ -1463,6 +1463,64 @@ export const tools: ToolDefinition[] = [
     ],
     relatedSlugs: ["mm-to-inches", "cm-to-inches", "km-to-miles", "acres-to-square-feet", "square-footage-calculator"],
   },
+  {
+    slug: "grams-to-ounces",
+    keyword: "grams to ounces",
+    title: "Grams to Ounces Converter",
+    description:
+      "Convert grams to ounces and ounces to grams instantly. Enter grams to get avoirdupois ounces, the nearest 1/16 and 1/8 ounce, kilograms and pounds, or enter ounces to get grams back. Every result uses the exact 28.349523125 grams per ounce and shows the formula, with reference tables for common gram and ounce values.",
+    metaTitle: "Grams to Ounces Converter — Free g to oz Calculator",
+    metaDescription:
+      "Free grams to ounces converter. Convert g to oz and oz to g with the exact 28.349523125 grams per avoirdupois ounce, plus nearest ounce fractions, kilograms, pounds and quick tables.",
+    faq: [
+      {
+        question: "How do I convert grams to ounces?",
+        answer:
+          "Divide the weight in grams by 28.349523125. For example, 100 g ÷ 28.349523125 = 3.5274 oz, and 500 g ÷ 28.349523125 = 17.6370 oz. This converter uses the avoirdupois ounce, which is exactly 28.349523125 grams.",
+      },
+      {
+        question: "How many ounces is 1 gram?",
+        answer:
+          "One gram is about 0.035274 ounces (1 ÷ 28.349523125). It takes about 28.35 grams to make one ounce.",
+      },
+      {
+        question: "How do I convert ounces to grams?",
+        answer:
+          "Multiply the weight in ounces by 28.349523125. For example, 4 oz × 28.349523125 = 113.3981 g, and 8 oz × 28.349523125 = 226.7962 g.",
+      },
+      {
+        question: "How many grams is 1 ounce?",
+        answer:
+          "One avoirdupois ounce is exactly 28.349523125 grams, usually rounded to 28.35 g. Sixteen ounces make one pound, which is exactly 453.59237 grams.",
+      },
+      {
+        question: "How many ounces is 100 grams?",
+        answer:
+          "100 grams is 3.5274 ounces (100 ÷ 28.349523125), which rounds to 3 1/2 oz to the nearest 1/16 ounce.",
+      },
+      {
+        question: "How many ounces is 250 grams?",
+        answer:
+          "250 grams is 8.8185 ounces (250 ÷ 28.349523125), which rounds to 8 13/16 oz to the nearest 1/16 ounce.",
+      },
+      {
+        question: "What is the difference between an ounce and a troy ounce?",
+        answer:
+          "The everyday (avoirdupois) ounce used here is exactly 28.349523125 grams. A troy ounce, used for gold, silver and other precious metals, is 31.1034768 grams, about 2.754 grams or 9.71% heavier. One troy ounce equals about 1.0971 avoirdupois ounces. Use avoirdupois ounces for food, recipes and postage.",
+      },
+      {
+        question: "Are fluid ounces the same as ounces of weight?",
+        answer:
+          "No. Ounces of weight (mass) are what this converter uses. Fluid ounces measure volume, and how many grams a fluid ounce weighs depends on the liquid.",
+      },
+      {
+        question: "Is this grams to ounces converter free and private?",
+        answer:
+          "Yes. It is free with no signup, and every conversion runs in your browser. Numbers you enter are never sent to or stored on a server.",
+      },
+    ],
+    relatedSlugs: ["pounds-to-ounces", "kg-to-lbs", "feet-to-meters", "cm-to-inches", "mm-to-inches"],
+  },
 ];
 
 export function getAllTools(): ToolDefinition[] {

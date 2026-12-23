@@ -425,4 +425,74 @@ export const converterGuides: Record<string, ToolGuide> = {
       "Round only the final displayed value. Rounding 0.3048 to 0.30 early in a multi-step conversion adds a noticeable error.",
     ],
   },
+
+  "grams-to-ounces": {
+    howTo: [
+      "Type a weight in grams in the grams box. The converter shows the weight in avoirdupois ounces, rounded to the nearest 1/16 ounce and the nearest 1/8 ounce, plus the same weight in kilograms and pounds. Each result includes the formula it used.",
+      "To convert the other way, type ounces in the ounces box. You get grams back, along with kilograms, pounds and the ounces rounded to the nearest 1/16 ounce.",
+      "Use the grams to ounces reference table for common gram values such as 1, 5, 10, 25, 28.35, 50, 100, 200, 250, 454, 500 and 1,000 g, and the ounces to grams table for 1/4, 1/2, 1, 2, 4, 8 and 16 oz.",
+      "All ounces on this page are avoirdupois ounces of weight. They are not troy ounces and not fluid ounces.",
+    ],
+    examples: [
+      {
+        title: "A recipe amount of butter",
+        body: [
+          "A recipe lists 250 g of butter and your kitchen scale reads ounces. 250 \u00f7 28.349523125 = 8.8185 oz.",
+          "To the nearest 1/16 ounce, 8.8185 \u00d7 16 = 141.096, which rounds to 141 sixteenths, or 8 13/16 oz. To the nearest 1/8 ounce it is 8 7/8 oz.",
+          "In pounds, 8.8185 \u00f7 16 = 0.5512 lb. In kilograms, 250 \u00f7 1,000 = 0.25 kg.",
+        ],
+      },
+      {
+        title: "A 500 g bag and a 1 kg bag",
+        body: [
+          "500 g \u00f7 28.349523125 = 17.6370 oz, which is 17 5/8 oz to the nearest 1/16 ounce. In pounds, 17.6370 \u00f7 16 = 1.1023 lb.",
+          "1,000 g \u00f7 28.349523125 = 35.2740 oz, which is 35 1/4 oz to the nearest 1/16 ounce, or 2.2046 lb.",
+          "A 454 g pack is close to one pound: 454 \u00f7 28.349523125 = 16.0144 oz. Exactly one pound is 453.59237 g, which is exactly 16 oz.",
+        ],
+      },
+      {
+        title: "Ounces back to grams",
+        body: [
+          "A US recipe calls for 4 oz of chocolate. 4 \u00d7 28.349523125 = 113.3981 g, about 113 g on a metric scale.",
+          "8 oz, which is half a pound, is 8 \u00d7 28.349523125 = 226.7962 g.",
+          "A quarter ounce is 0.25 \u00d7 28.349523125 = 7.0874 g, and half an ounce is 14.1748 g.",
+        ],
+      },
+      {
+        title: "Small amounts in grams",
+        body: [
+          "10 g \u00f7 28.349523125 = 0.3527 oz, which is 3/8 oz to the nearest 1/16 ounce.",
+          "25 g \u00f7 28.349523125 = 0.8818 oz, which rounds to 7/8 oz.",
+          "1 g \u00f7 28.349523125 = 0.0353 oz, which rounds to 1/16 oz. For very small weights, the decimal value is more useful than the fraction.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How grams and ounces convert",
+      formula: "oz = g \u00f7 28.349523125    g = oz \u00d7 28.349523125",
+      paragraphs: [
+        "The avoirdupois ounce, the everyday ounce of weight used in the US and UK, is defined as exactly 28.349523125 grams. So grams to ounces is a division by 28.349523125, and ounces to grams is a multiplication by the same number.",
+        "Sixteen avoirdupois ounces make one pound, so one pound is 16 \u00d7 28.349523125 = 453.59237 grams. To show pounds, the converter divides the ounces by 16. Kilograms come straight from grams: divide the grams by 1,000.",
+        "To round to the nearest 1/16 ounce, multiply the decimal ounces by 16, round to the nearest whole number, and write that number over 16. For 3.5274 oz, 3.5274 \u00d7 16 = 56.438, which rounds to 56, and 56/16 reduces to 3 1/2 oz. The same steps with 8 give the nearest 1/8 ounce.",
+        "For a quick mental estimate, divide grams by 28, or multiply ounces by 28. For 200 g, 200 \u00f7 28 = 7.14 oz, close to the exact 7.0548 oz. Using 30 instead gives a rougher answer: 200 \u00f7 30 = 6.67 oz.",
+        "A troy ounce is a different unit. It weighs 31.1034768 grams and is used for gold, silver, platinum and other precious metals. That is about 2.754 grams, or 9.71%, more than an avoirdupois ounce, so one troy ounce is about 1.0971 avoirdupois ounces. A troy pound has 12 troy ounces, not 16. This converter always uses avoirdupois ounces.",
+      ],
+    },
+    useCases: [
+      "Following a metric recipe when your kitchen scale or measuring notes use ounces.",
+      "Converting US recipe amounts in ounces into grams for a digital scale.",
+      "Reading food labels and package sizes that list grams, and comparing them with ounces.",
+      "Checking the weight of letters and small parcels in ounces when the scale shows grams.",
+      "Portioning coffee, spices, baking ingredients and supplements sold by the gram.",
+      "Turning nutrition or supplement amounts in grams into ounces, kilograms and pounds.",
+    ],
+    tips: [
+      "Divide grams by 28.349523125 to get ounces. Multiplying grams by 28.349523125 gives a far too large number, because ounces are the bigger unit.",
+      "Do not use the troy ounce of 31.1034768 g for food or postage. With the troy ounce, 100 g would look like 3.2151 oz instead of the correct 3.5274 oz.",
+      "Fluid ounces are a volume, not a weight. 8 fl oz of water weighs about 8 oz, but 8 fl oz of flour weighs much less.",
+      "Kitchen labels often round 28.349523125 g to 28 g or 28.35 g. Using 28 g makes one ounce look like 0.9877 oz, a small but growing error on larger amounts.",
+      "Nearest fractions hide small differences. 1 g rounds to 1/16 oz, but it is really only about 0.0353 oz, so use decimals for small weights.",
+      "Round only the final displayed value. Rounding 28.349523125 to 28 early in a multi-step conversion adds a noticeable error.",
+    ],
+  },
 };
