@@ -18,6 +18,7 @@ import { CmToInchesWidget } from "@/components/CmToInchesWidget";
 import { MmToInchesWidget } from "@/components/MmToInchesWidget";
 import { FeetToMetersWidget } from "@/components/FeetToMetersWidget";
 import { GramsToOuncesWidget } from "@/components/GramsToOuncesWidget";
+import { MorseCodeTranslatorWidget } from "@/components/MorseCodeTranslatorWidget";
 import { KgToLbsWidget } from "@/components/KgToLbsWidget";
 import { SqlFormatterWidget } from "@/components/SqlFormatterWidget";
 import { IpSubnetCalculatorWidget } from "@/components/IpSubnetCalculatorWidget";
@@ -185,6 +186,10 @@ export function ToolShell({ tool }: ToolShellProps) {
 
   if (tool.slug === "grams-to-ounces") {
     return <GramsToOuncesWidget />;
+  }
+
+  if (tool.slug === "morse-code-translator") {
+    return <MorseCodeTranslatorWidget />;
   }
 
   return (

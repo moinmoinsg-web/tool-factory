@@ -438,4 +438,74 @@ export const developerGuides: Record<string, ToolGuide> = {
       "Because raw HTML is escaped, paste HTML into the HTML Viewer if you want to see it rendered.",
     ],
   },
+
+  "morse-code-translator": {
+    howTo: [
+      "Type or paste your message into the Text box under Text to Morse code. The Morse code appears underneath as you type. Letters are separated by one space, and words are separated by a slash with a space on each side ( / ).",
+      "Click Copy to copy the Morse code. Click Play sound to hear it as tones, and use the Speed slider to choose a pace from 5 to 40 words per minute (WPM). The boxes below show the number of characters and words, the length of the message in timing units, and how long playback will take.",
+      "To decode, paste Morse code into the Morse code box under Morse code to text. Put a space between letters and a slash, a vertical bar, a line break or at least three spaces between words. The Send Morse result here to decode button copies the Morse output from the left side so you can check that a message decodes back to the original text.",
+      "Use the International Morse code chart at the bottom of the tool to look up any letter, number or punctuation mark, and the prosigns listed under it.",
+    ],
+    examples: [
+      {
+        title: "HELLO WORLD",
+        body: [
+          "Each letter has its own pattern: H is ...., E is ., L is .-.., O is ---, W is .--, R is .-. and D is -... HELLO WORLD therefore becomes .... . .-.. .-.. --- / .-- --- .-. .-.. -..",
+          "In timing units, with a dot as 1 unit, HELLO takes 49 units: H is 7, E is 1, each L is 9 and O is 11, plus four 3-unit gaps between the five letters. WORLD takes 55 units: W is 9, O is 11, R is 7, L is 9 and D is 7, plus four letter gaps. With the 7-unit gap between the two words, the whole message is 49 + 7 + 55 = 111 units.",
+          "At 15 WPM one unit lasts 1.2 / 15 = 0.08 seconds, so playing HELLO WORLD takes 111 x 0.08 = 8.88 seconds.",
+        ],
+      },
+      {
+        title: "SOS",
+        body: [
+          "SOS is the best known Morse signal. S is ... and O is ---, so SOS is ... --- ...",
+          "Each S is three dots with two 1-unit gaps, which is 5 units. O is three dashes with two 1-unit gaps, which is 11 units. With two 3-unit letter gaps, SOS lasts 5 + 3 + 11 + 3 + 5 = 27 units.",
+          "At 15 WPM that is 27 x 0.08 = 2.16 seconds. At 10 WPM one unit lasts 0.12 seconds, so it takes 27 x 0.12 = 3.24 seconds. Sent without the gaps between the letters, the nine symbols ...---... are read as the single distress prosign <SOS>.",
+        ],
+      },
+      {
+        title: "Numbers and punctuation",
+        body: [
+          "Numbers always use five symbols: 1 is .----, 5 is ..... and 0 is -----. The message Meet at 5:30? becomes -- . . - / .- - / ..... ---... ...-- ----- ..--.., because the colon is ---... and the question mark is ..--..",
+          "The slash inside a word is a character of its own (-..-.), not a word break. A/B is .- -..-. -... Decoding .- -..-. -... gives A/B back.",
+          "An email address works too: @ is .--.-. and the full stop is .-.-.-, so email@example.com becomes . -- .- .. .-.. .--.-. . -..- .- -- .--. .-.. . .-.-.- -.-. --- --",
+        ],
+      },
+      {
+        title: "Decoding Morse with different separators",
+        body: [
+          "The decoder accepts several ways of writing Morse. .... . .-.. .-.. --- / .-- --- .-. .-.. -.., the same code with three spaces instead of the slash, and the same code with a vertical bar or a line break between the words all decode to HELLO WORLD.",
+          "Look-alike symbols are normalized first: the bullets and long dashes in \u2022\u2022\u2022 \u2014\u2014\u2014 \u2022\u2022\u2022 decode to SOS.",
+          "A group that is not a valid Morse character, such as ..--..x, is shown as \uFFFD and listed as unknown, so you can find the typing mistake.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How Morse code works",
+      formula: "dot = 1 unit, dash = 3 units, gap inside a letter = 1, gap between letters = 3, gap between words = 7; unit (seconds) = 1.2 / WPM",
+      paragraphs: [
+        "Morse code represents each letter, number and punctuation mark as a short sequence of dots and dashes. Samuel Morse and Alfred Vail developed it in the 1830s and 1840s for the electric telegraph, and the International Morse code used today is the standard defined by the International Telecommunication Union (ITU-R M.1677-1). Morse code has no separate uppercase and lowercase letters, so this translator shows decoded text in capitals.",
+        "Timing is measured in units, where one dot lasts 1 unit. A dash lasts 3 units. Inside a letter, the symbols are separated by 1 unit of silence. Letters are separated by 3 units, and words by 7 units. When Morse is written down, the silence between letters becomes a space and the silence between words becomes a slash or a longer gap.",
+        "Speed is given in words per minute (WPM). The standard reference word PARIS contains 50 units when the 7-unit gap after it is counted, so one unit lasts 60 / (50 x WPM) = 1.2 / WPM seconds. At 20 WPM a unit is 0.06 seconds, and at 12 WPM it is 0.1 seconds. The tool uses this rule to work out the playback time of a message.",
+        "Short patterns belong to common letters, which keeps messages short. E, the most common letter in English, is a single dot, and T is a single dash. Less common letters such as Q (--.-) and punctuation marks use longer patterns. Numbers always have exactly five symbols, starting with one to five dots for 1 to 5 and one to five dashes for 6 to 0.",
+        "Prosigns are procedural signals sent as one character without letter gaps, such as AR (.-.-., end of message), SK (...-.-, end of contact) and SOS (...---...). Some prosigns share a pattern with a punctuation mark: AR is the same as +, BT (-...-) is the same as =, KN (-.--.) is the same as ( and AS (.-...) is the same as &. When a pattern matches a punctuation mark, the decoder shows the punctuation mark. The distress prosign ...---... is decoded as <SOS>.",
+      ],
+    },
+    useCases: [
+      "Learning Morse code for amateur (ham) radio, scouting badges or radio operator courses.",
+      "Solving escape-room puzzles, scavenger hunts, geocaches and riddles that hide a message in dots and dashes.",
+      "Designing jewelry, tattoos, bracelets and gifts that spell a name or date in Morse code.",
+      "Checking that a Morse message copied from a puzzle or a recording decodes to sensible text.",
+      "Listening to how a message sounds at different speeds before practising it with a key or a light.",
+      "Teaching timing, patterns and codes in classrooms and STEM activities.",
+    ],
+    tips: [
+      "When decoding, keep one space between letters. If letters run together, for example .... . becoming ..... , the decoder reads one different character: ..... is the number 5, not HE.",
+      "Mark word breaks clearly with a slash, a vertical bar or a line break. Without them, HELLO WORLD is read as one long word.",
+      "Morse code does not distinguish capital and small letters, so decoded text is always shown in capitals.",
+      "Accented letters are sent as their plain letter: caf\u00e9 is sent as CAFE. Characters with no Morse code, such as emoji, are skipped and listed under the result.",
+      "Count the symbols in a number carefully. Three dots is S, four dots is H and five dots is 5.",
+      "Do not confuse the slash that separates words with the slash character -..-., which is part of the message.",
+    ],
+  },
 };

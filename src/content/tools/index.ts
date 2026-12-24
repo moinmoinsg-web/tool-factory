@@ -1017,7 +1017,7 @@ export const tools: ToolDefinition[] = [
       { question: "Why do I get an error when decoding binary?", answer: "The binary must contain only 0 and 1, its length must be a multiple of 8, and the bytes must form valid UTF-8 text." },
       { question: "Is my data sent to a server?", answer: "No. Everything runs in your browser, so your text never leaves your device." },
     ],
-    relatedSlugs: ["diff-checker", "html-viewer", "sql-formatter", "word-counter", "json-formatter"],
+    relatedSlugs: ["morse-code-translator", "diff-checker", "html-viewer", "sql-formatter", "word-counter", "json-formatter"],
   },
   {
     slug: "ratio-calculator",
@@ -1520,6 +1520,64 @@ export const tools: ToolDefinition[] = [
       },
     ],
     relatedSlugs: ["pounds-to-ounces", "kg-to-lbs", "feet-to-meters", "cm-to-inches", "mm-to-inches"],
+  },
+  {
+    slug: "morse-code-translator",
+    keyword: "morse code translator",
+    title: "Morse Code Translator",
+    description:
+      "Translate text to Morse code and Morse code to text instantly. Type a message to get International Morse code with letters separated by spaces and words by slashes, play it as sound at 5 to 40 WPM, or paste dots and dashes to decode them back into text. Includes the full Morse code chart for letters, numbers, punctuation and prosigns.",
+    metaTitle: "Morse Code Translator \u2014 Free Text to Morse Code & Decoder",
+    metaDescription:
+      "Free Morse code translator. Convert text to Morse code and decode Morse code to text, play Morse as sound at adjustable speed, and look up the full International Morse code chart.",
+    faq: [
+      {
+        question: "How does the Morse code translator work?",
+        answer:
+          "Type text and each letter, number and punctuation mark is replaced by its International Morse code pattern. Letters are separated by a space and words by a slash ( / ). To decode, paste Morse code with spaces between letters, and the tool looks up each group and returns the matching character.",
+      },
+      {
+        question: "What is SOS in Morse code?",
+        answer:
+          "SOS is ... --- ... : three dots, three dashes, three dots. It lasts 27 timing units when sent as three letters. Sent as one continuous prosign without letter gaps, ...---... is the international distress signal.",
+      },
+      {
+        question: "What is HELLO WORLD in Morse code?",
+        answer:
+          "HELLO WORLD is .... . .-.. .-.. --- / .-- --- .-. .-.. -.. . It takes 111 timing units, which is about 8.9 seconds at 15 words per minute.",
+      },
+      {
+        question: "How do I separate letters and words in Morse code?",
+        answer:
+          "In written Morse code, letters are separated by one space and words by a slash or a longer gap. This decoder also accepts a vertical bar (|), a line break or three or more spaces as a word break.",
+      },
+      {
+        question: "Does Morse code distinguish uppercase and lowercase letters?",
+        answer:
+          "No. Morse code has one pattern per letter, so decoded text is shown in capital letters. Accented letters such as \u00e9 are sent as the plain letter.",
+      },
+      {
+        question: "Can this Morse code translator play sound?",
+        answer:
+          "Yes. Click Play sound to hear the Morse code as tones, and use the Speed slider to choose between 5 and 40 words per minute. The playback time is calculated from the standard rule that one timing unit lasts 1.2 divided by the WPM in seconds.",
+      },
+      {
+        question: "What are dots, dashes and timing units in Morse code?",
+        answer:
+          "A dot lasts 1 unit and a dash lasts 3 units. Symbols inside a letter are separated by 1 unit of silence, letters by 3 units and words by 7 units. One unit lasts 1.2 / WPM seconds, so at 15 WPM it is 0.08 seconds.",
+      },
+      {
+        question: "Can Morse code include numbers and punctuation?",
+        answer:
+          "Yes. Numbers use five symbols each, for example 1 is .---- and 0 is -----. Punctuation has its own patterns, such as the full stop .-.-.-, the comma --..--, the question mark ..--.. and the @ sign .--.-..",
+      },
+      {
+        question: "Is this Morse code translator free and private?",
+        answer:
+          "Yes. It is free with no signup, and every translation runs in your browser. Text you enter is never sent to or stored on a server.",
+      },
+    ],
+    relatedSlugs: ["binary-translator", "word-counter", "markdown-to-html", "diff-checker", "date-calculator"],
   },
 ];
 

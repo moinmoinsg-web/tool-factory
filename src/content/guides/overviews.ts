@@ -179,4 +179,9 @@ export const overviews: Record<string, string[]> = {
     "Grams are the metric unit on most kitchen scales, food labels and recipes outside the United States, while ounces are still the everyday small weight in US recipes, postage and packaging. The two meet whenever a metric amount has to be weighed on an ounce scale, or an ounce amount in a US recipe has to be measured in grams.",
     "This grams to ounces converter divides grams by the exact avoirdupois ounce of 28.349523125 grams and shows the result as decimal ounces, as the nearest 1/16 and 1/8 ounce, and in kilograms and pounds. It also converts ounces back to grams, with reference tables of common gram and ounce values. It uses avoirdupois ounces, not troy ounces. It runs entirely in your browser.",
   ],
+
+  "morse-code-translator": [
+    "Morse code turns letters, numbers and punctuation into short patterns of dots and dashes that can be sent as sound, light or taps. It began with the electric telegraph in the 19th century and is still used by amateur radio operators, taught in scouting and classrooms, and hidden in puzzles, escape rooms, jewelry and gifts.",
+    "This Morse code translator converts text to International Morse code and decodes Morse code back to text, with letters separated by spaces and words by slashes. It plays the Morse code as sound at an adjustable speed, shows the message length in timing units and the playback time, and includes the full Morse code chart. It runs entirely in your browser.",
+  ],
 };
