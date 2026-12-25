@@ -495,4 +495,74 @@ export const converterGuides: Record<string, ToolGuide> = {
       "Round only the final displayed value. Rounding 28.349523125 to 28 early in a multi-step conversion adds a noticeable error.",
     ],
   },
+
+  "inches-to-feet": {
+    howTo: [
+      "Type a length in inches in the inches box. The converter shows decimal feet, the same length as whole feet plus leftover inches, and the length in yards and centimeters. Each result includes the formula it used.",
+      "To convert the other way, type decimal feet in the feet box. You get inches back, along with feet plus inches, yards and centimeters. Decimal feet such as 1.5 and 5.25 both work.",
+      "If the measurement is already written as feet and inches, use the feet and inches boxes. Enter the whole feet and the leftover inches separately to get the total inches and the decimal feet.",
+      "Use the inches to feet reference table for common inch values such as 1, 6, 12, 18, 24, 30, 36, 48, 60, 72 and 120 inches, and the feet to inches table for 0.5, 1, 1.5, 2, 3, 5, 6 and 10 feet.",
+    ],
+    examples: [
+      {
+        title: "A 30 inch board",
+        body: [
+          "A board is 30 inches long and the plan asks for feet. 30 ÷ 12 = 2.5 feet.",
+          "As feet and leftover inches, 30 ÷ 12 = 2 remainder 6, because 2 × 12 = 24 and 30 − 24 = 6. So 30 inches is 2 ft 6 in.",
+          "In yards, 30 ÷ 36 = 0.833333 yd. In centimeters, 30 × 2.54 = 76.2 cm.",
+        ],
+      },
+      {
+        title: "A 100 inch length",
+        body: [
+          "100 inches ÷ 12 = 8.333333 feet.",
+          "8 × 12 = 96, and 100 − 96 = 4, so 100 inches is 8 ft 4 in.",
+          "In yards, 100 ÷ 36 = 2.777778 yd. In centimeters, 100 × 2.54 = 254 cm.",
+        ],
+      },
+      {
+        title: "Feet back to inches",
+        body: [
+          "A shelf is 5 feet long. 5 × 12 = 60 inches.",
+          "A length of 1.5 feet is 1.5 × 12 = 18 inches. A length of 5.25 feet is 5.25 × 12 = 63 inches, which is 5 ft 3 in, because 0.25 × 12 = 3.",
+          "Half a foot is 0.5 × 12 = 6 inches.",
+        ],
+      },
+      {
+        title: "Feet and inches to total inches",
+        body: [
+          "A doorway is 5 ft 6 in tall. (5 × 12) + 6 = 60 + 6 = 66 inches.",
+          "As decimal feet, 66 ÷ 12 = 5.5 feet.",
+          "A person who is 5 ft 10 in tall is (5 × 12) + 10 = 70 inches, which is 70 ÷ 12 = 5.833333 feet.",
+        ],
+      },
+    ],
+    method: {
+      heading: "How inches and feet convert",
+      formula: "ft = in ÷ 12    in = ft × 12",
+      paragraphs: [
+        "One foot is defined as exactly 12 inches. Dividing inches by 12 therefore converts inches to decimal feet, and multiplying feet by 12 converts feet back to inches. There is no rounding in the factor itself; any rounding comes only from how many decimals you choose to show.",
+        "Decimal feet and feet-plus-inches are two ways to write the same length. To turn decimal feet into feet and inches, keep the whole feet and multiply the decimal part by 12. For 2.5 feet, the decimal part 0.5 × 12 = 6, so 2.5 feet is 2 ft 6 in. To turn feet and inches into decimal feet, divide the leftover inches by 12 and add that to the whole feet. For 2 ft 6 in, 6 ÷ 12 = 0.5, so the length is 2.5 feet.",
+        "To split a total number of inches into feet and leftover inches, divide by 12 and use the remainder. The quotient's whole part is the feet, and what is left over is the inches. For 27 inches, 27 ÷ 12 = 2 remainder 3, so 27 inches is 2 ft 3 in, or 2.25 decimal feet.",
+        "Yards and centimeters follow from the same inch. One yard is 3 feet, which is 36 inches, so yards = inches ÷ 36. One inch is exactly 2.54 centimeters, so centimeters = inches × 2.54. One foot is 12 × 2.54 = 30.48 centimeters.",
+        "For a quick mental estimate, remember a few anchors: 6 inches is half a foot, 12 inches is 1 foot, 18 inches is 1.5 feet, 24 inches is 2 feet, and 36 inches is 3 feet, or 1 yard.",
+      ],
+    },
+    useCases: [
+      "Turning a tape-measure reading in inches into feet for a cut list, a room plan or a product listing.",
+      "Converting a height or length written in feet into inches for a drawing that uses inches.",
+      "Rewriting feet and inches, such as 5 ft 6 in, as total inches or as decimal feet.",
+      "Checking furniture, lumber, fabric and trim lengths that mix inches and feet.",
+      "Comparing a length in inches with the same length in yards or centimeters.",
+      "Preparing measurements for area or material calculations that expect feet rather than inches.",
+    ],
+    tips: [
+      "Divide inches by 12 to get feet. Multiplying inches by 12 makes the number larger, which is the opposite conversion.",
+      "Do not read decimal feet as feet and inches. 5.5 feet is 5 ft 6 in, not 5 ft 5 in, because 0.5 × 12 = 6.",
+      "When adding feet and inches, convert everything to inches first, or convert the inches to decimal feet first. Adding 5 ft and 6 in as 5.6 is wrong; 6 inches is 0.5 feet, so the length is 5.5 feet.",
+      "Leftover inches should be less than 12. If a calculation leaves 12 or more inches, carry 12 inches over as 1 extra foot.",
+      "Keep the unit clear when a length is written with a prime or quote mark. A single mark often means feet and a double mark means inches, so 5 ft 6 in can be written with a prime and a double prime, and it equals 66 inches.",
+      "Round only the final displayed value. Rounding 1/12 to 0.08 early makes 30 inches look like 2.4 feet instead of 2.5 feet.",
+    ],
+  },
 };

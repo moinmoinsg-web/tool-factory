@@ -1579,6 +1579,65 @@ export const tools: ToolDefinition[] = [
     ],
     relatedSlugs: ["binary-translator", "word-counter", "markdown-to-html", "diff-checker", "date-calculator"],
   },
+  {
+    slug: "inches-to-feet",
+    keyword: "inches to feet",
+    title: "Inches to Feet Converter",
+    description:
+      "Convert inches to feet and feet to inches instantly. Enter inches to get decimal feet, the same length as feet plus leftover inches, yards and centimeters, or enter decimal feet, or feet and inches, to get total inches. Every result uses the exact 12 inches in a foot and shows the formula, with reference tables for common inch and foot values.",
+    metaTitle: "Inches to Feet Converter — Free Inches to Feet Calculator",
+    metaDescription:
+      "Free inches to feet converter. Divide inches by 12 to get decimal feet and feet plus inches, or multiply feet by 12 to get inches. Includes yards, centimeters and quick tables.",
+    faq: [
+      {
+        question: "How do I convert inches to feet?",
+        answer:
+          "Divide the length in inches by 12. For example, 30 inches ÷ 12 = 2.5 feet, and 18 inches ÷ 12 = 1.5 feet. One foot is exactly 12 inches, so the conversion is exact.",
+      },
+      {
+        question: "How many feet is 1 inch?",
+        answer:
+          "One inch is 1 ÷ 12 = 0.083333 feet, which is one twelfth of a foot.",
+      },
+      {
+        question: "How do I convert feet to inches?",
+        answer:
+          "Multiply the length in feet by 12. One foot is 12 inches, 5 feet is 60 inches, and 1.5 feet is 18 inches.",
+      },
+      {
+        question: "How many inches are in a foot?",
+        answer:
+          "There are exactly 12 inches in one foot. Three feet make one yard, which is 36 inches.",
+      },
+      {
+        question: "How do I write inches as feet and leftover inches?",
+        answer:
+          "Divide the inches by 12. The whole-number part is the feet, and the remainder is the leftover inches. For 30 inches, 30 ÷ 12 = 2 remainder 6, so 30 inches is 2 ft 6 in. For 100 inches, 100 ÷ 12 = 8 remainder 4, so 100 inches is 8 ft 4 in.",
+      },
+      {
+        question: "How do I convert feet and inches to total inches?",
+        answer:
+          "Multiply the feet by 12 and add the leftover inches. For 5 ft 6 in: (5 × 12) + 6 = 66 inches. As decimal feet, 66 ÷ 12 = 5.5 feet.",
+      },
+      {
+        question: "How many feet is 100 inches?",
+        answer:
+          "100 inches ÷ 12 = 8.333333 feet, which is 8 ft 4 in, because 8 × 12 = 96 and 100 − 96 = 4.",
+      },
+      {
+        question: "Is decimal feet the same as feet and inches?",
+        answer:
+          "They describe the same length in different forms. 2.5 feet is 2 ft 6 in, because the 0.5 foot is 0.5 × 12 = 6 inches. Do not read 2.5 feet as 2 ft 5 in.",
+      },
+      {
+        question: "Is this inches to feet converter free and private?",
+        answer:
+          "Yes. It is free with no signup, and every conversion runs in your browser. Numbers you enter are never sent to or stored on a server.",
+      },
+    ],
+    relatedSlugs: ["feet-to-meters", "mm-to-inches", "cm-to-inches", "square-footage-calculator", "acres-to-square-feet"],
+  },
+
 ];
 
 export function getAllTools(): ToolDefinition[] {

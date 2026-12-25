@@ -35,6 +35,7 @@ export const categories: ToolCategory[] = [
       "kg-to-lbs",
       "pounds-to-ounces",
       "grams-to-ounces",
+      "inches-to-feet",
       "km-to-miles",
       "celsius-to-fahrenheit",
       "fahrenheit-to-celsius",
