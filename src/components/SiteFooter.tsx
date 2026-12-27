@@ -3,6 +3,8 @@ import { SITE_NAME } from "@/lib/site";
 
 const links = [
   { href: "/", label: "All tools" },
+  { href: "/categories", label: "Categories" },
+  { href: "/guides", label: "Guides" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
   { href: "/privacy", label: "Privacy" },

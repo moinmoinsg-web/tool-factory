@@ -32,9 +32,21 @@ export default function Home() {
           instantly on the same page.
         </p>
         <p className="mt-4 text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
-          New tools publish regularly. Browse the full list below, or jump
-          straight to a specific calculator or formatter when you know what
-          you need.
+          New tools publish regularly. Browse the full list below, explore{" "}
+          <Link
+            href="/categories"
+            className="font-medium text-zinc-800 underline underline-offset-4 dark:text-zinc-200"
+          >
+            tools by category
+          </Link>
+          , or read our{" "}
+          <Link
+            href="/guides"
+            className="font-medium text-zinc-800 underline underline-offset-4 dark:text-zinc-200"
+          >
+            in-depth guides
+          </Link>{" "}
+          for worked examples and planning advice.
         </p>
       </div>
 
@@ -56,12 +68,31 @@ export default function Home() {
           <div className="mt-8 space-y-10">
             {groupToolsByCategory(tools).map(({ category, tools: group }) => (
               <section key={category.id} aria-labelledby={`cat-${category.id}`}>
-                <h3
-                  id={`cat-${category.id}`}
-                  className="text-lg font-semibold tracking-tight text-zinc-900 dark:text-zinc-50"
-                >
-                  {category.name}
-                </h3>
+                <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                  <h3
+                    id={`cat-${category.id}`}
+                    className="text-lg font-semibold tracking-tight text-zinc-900 dark:text-zinc-50"
+                  >
+                    {category.id === "more" ? (
+                      category.name
+                    ) : (
+                      <Link
+                        href={`/categories/${category.id}`}
+                        className="underline-offset-4 hover:underline"
+                      >
+                        {category.name}
+                      </Link>
+                    )}
+                  </h3>
+                  {category.id !== "more" && (
+                    <Link
+                      href={`/categories/${category.id}`}
+                      className="text-sm font-medium text-zinc-600 underline-offset-4 hover:text-zinc-900 hover:underline dark:text-zinc-400 dark:hover:text-zinc-50"
+                    >
+                      Category guide →
+                    </Link>
+                  )}
+                </div>
                 <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
                   {category.description}
                 </p>

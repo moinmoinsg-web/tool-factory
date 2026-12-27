@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { LastUpdated } from "@/components/Editorial";
 import { FaqSection } from "@/components/FaqSection";
 import { ToolGuide } from "@/components/ToolGuide";
 import { ToolShell } from "@/components/ToolShell";
+import { getCategoryForSlug } from "@/content/categories";
+import { getEditorialGuidesForCategory } from "@/content/editorial-guides";
 import { getToolGuide } from "@/content/guides";
+import { getToolUpdatedDate } from "@/content/updated";
 import {
   getAllTools,
   getRelatedTools,
@@ -48,6 +52,8 @@ export default async function ToolPage({
 
   const related = getRelatedTools(tool);
   const guide = getToolGuide(tool.slug);
+  const category = getCategoryForSlug(tool.slug);
+  const categoryGuides = category ? getEditorialGuidesForCategory(category.id) : [];
 
   return (
     <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-10 sm:px-6 sm:py-14">
@@ -58,6 +64,19 @@ export default async function ToolPage({
         <span className="mx-2" aria-hidden>
           /
         </span>
+        {category && (
+          <>
+            <Link
+              href={`/categories/${category.id}`}
+              className="hover:text-zinc-800 dark:hover:text-zinc-200"
+            >
+              {category.name}
+            </Link>
+            <span className="mx-2" aria-hidden>
+              /
+            </span>
+          </>
+        )}
         <span className="text-zinc-800 dark:text-zinc-200">{tool.title}</span>
       </nav>
 
@@ -68,6 +87,17 @@ export default async function ToolPage({
         <p className="mt-4 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
           {tool.description}
         </p>
+        <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+          {category && (
+            <Link
+              href={`/categories/${category.id}`}
+              className="inline-flex rounded-full border border-zinc-200 bg-white px-3 py-1 text-xs font-medium text-zinc-700 hover:border-zinc-300 dark:border-zinc-700 dark:bg-zinc-950 dark:text-zinc-300 dark:hover:border-zinc-600"
+            >
+              {category.name}
+            </Link>
+          )}
+          <LastUpdated date={getToolUpdatedDate(tool.slug)} />
+        </div>
       </header>
 
       <section className="mt-8" aria-label="Tool">
@@ -97,6 +127,37 @@ export default async function ToolPage({
                 </Link>
               </li>
             ))}
+          </ul>
+        </section>
+      )}
+
+      {category && categoryGuides.length > 0 && (
+        <section className="mt-12 max-w-3xl" aria-labelledby="tool-guides-heading">
+          <h2
+            id="tool-guides-heading"
+            className="text-xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50"
+          >
+            Related guides
+          </h2>
+          <ul className="mt-4 list-disc space-y-2 pl-6 text-base text-zinc-700 dark:text-zinc-300">
+            {categoryGuides.map((g) => (
+              <li key={g.slug}>
+                <Link
+                  href={`/guides/${g.slug}`}
+                  className="font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-4 hover:decoration-zinc-600 dark:text-zinc-100 dark:decoration-zinc-600"
+                >
+                  {g.title}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link
+                href={`/categories/${category.id}`}
+                className="font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-4 hover:decoration-zinc-600 dark:text-zinc-100 dark:decoration-zinc-600"
+              >
+                More {category.name} tools and guidance
+              </Link>
+            </li>
           </ul>
         </section>
       )}
