@@ -1108,4 +1108,76 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "Use the Square Footage Calculator to add up irregular wall sections, and the Roofing Calculator for the roof above the walls.",
     ],
   },
+  "time-card-calculator": {
+    howTo: [
+      "For each day you worked, enter the start time and the end time. The rows are labelled Monday to Sunday, and you can rename any row, for example to a date. Leave days off blank.",
+      "Enter the unpaid break for that day in minutes, such as 30 for a half-hour lunch. Leave it blank if there was no unpaid break.",
+      "If you worked past midnight, just enter the end time as it appears on the clock. When the end time is earlier than the start time, the calculator treats the shift as overnight and adds 24 hours.",
+      "Choose whether to round each day: exact minutes, or the nearest 5, 6 (one-tenth of an hour) or 15 minutes (a quarter hour), to match how your employer rounds.",
+      "Set the overtime threshold in hours for the period (40 by default, the common US weekly rule). Clear it if you do not want overtime separated. Use + Add day for pay periods longer than a week.",
+      "Optionally enter an hourly rate and an overtime multiplier (1.5 by default, meaning time and a half) to see gross pay.",
+      "Read the total hours in hours and minutes and in decimal hours, the regular and overtime hours, and the pay breakdown. The working box lists each day's hours.",
+    ],
+    examples: [
+      {
+        title: "A standard Monday to Friday week, 8:00 AM to 5:00 PM",
+        body: [
+          "Each day runs from 8:00 AM to 5:00 PM, which is 9 hours, or 540 minutes. Subtracting a 30-minute unpaid lunch leaves 510 minutes, which is 8 hours 30 minutes, or 8.5 decimal hours.",
+          "Five identical days give 5 × 510 = 2,550 minutes. That is 2,550 ÷ 60 = 42.5 hours, or 42 hours 30 minutes.",
+          "With overtime after 40 hours, the week has 40 regular hours and 42.5 − 40 = 2.5 overtime hours. This is the example the calculator shows when it first loads.",
+        ],
+        code: "Each day: 17:00 − 08:00 = 9 h = 540 min\nMinus break: 540 − 30 = 510 min = 8 h 30 min = 8.5 h\nWeek: 5 × 510 = 2,550 min = 42.5 h\nOvertime: 42.5 − 40 = 2.5 h",
+      },
+      {
+        title: "A varied week with a Saturday shift and pay at $18.50",
+        body: [
+          "Monday: 8:00 AM to 5:30 PM is 9 hours 30 minutes, minus a 45-minute break = 8 hours 45 minutes = 8.75 hours.",
+          "Tuesday: 7:45 AM to 4:15 PM is 8 hours 30 minutes, minus 30 minutes = 8 hours = 8 hours.",
+          "Wednesday: 9:00 AM to 5:00 PM is 8 hours, minus 60 minutes = 7 hours.",
+          "Thursday: 8:00 AM to 6:00 PM is 10 hours, minus 30 minutes = 9 hours 30 minutes = 9.5 hours.",
+          "Friday: 8:00 AM to 3:00 PM with no break = 7 hours.",
+          "Saturday: 10:00 AM to 2:30 PM with no break = 4 hours 30 minutes = 4.5 hours.",
+          "The week totals 8.75 + 8 + 7 + 9.5 + 7 + 4.5 = 44.75 hours, which is 44 hours 45 minutes. Overtime is 44.75 − 40 = 4.75 hours, and regular hours are 40.",
+          "At $18.50 an hour, regular pay is 40 × 18.50 = $740.00. Overtime pay at time and a half is 4.75 × 18.50 × 1.5 = 4.75 × 27.75 = $131.81. Gross pay is 740.00 + 131.81 = $871.81, before taxes and deductions.",
+        ],
+        code: "Mon 8.75 + Tue 8 + Wed 7 + Thu 9.5 + Fri 7 + Sat 4.5 = 44.75 h\nRegular 40 h × $18.50 = $740.00\nOvertime 4.75 h × $18.50 × 1.5 = $131.81\nGross pay = $871.81",
+      },
+      {
+        title: "An overnight shift and rounding to the quarter hour",
+        body: [
+          "A night shift starts at 10:00 PM and ends at 6:30 AM. From 10:00 PM to midnight is 2 hours, and midnight to 6:30 AM is 6 hours 30 minutes, so the shift is 8 hours 30 minutes. Subtracting a 30-minute unpaid break leaves 8 hours.",
+          "For rounding, suppose a day runs from 8:07 AM to 5:00 PM with a 30-minute break. That is 8 hours 53 minutes minus 30 minutes = 8 hours 23 minutes = 503 minutes.",
+          "Rounded to the nearest 15 minutes, 503 ÷ 15 = 33.53, which rounds to 34, and 34 × 15 = 510 minutes = 8 hours 30 minutes. Rounded to the nearest 6 minutes, 503 ÷ 6 = 83.83, which rounds to 84, and 84 × 6 = 504 minutes = 8 hours 24 minutes.",
+        ],
+        code: "Overnight: (24:00 − 22:00) + 06:30 = 2 h + 6 h 30 min = 8 h 30 min\nMinus break: 8 h 30 min − 30 min = 8 h\nRounding: 17:00 − 08:07 − 30 min = 503 min\nNearest 15: 510 min = 8 h 30 min\nNearest 6: 504 min = 8 h 24 min",
+      },
+    ],
+    method: {
+      heading: "How time card hours are calculated",
+      paragraphs: [
+        "Each day is worked out in minutes. The start and end times are converted to minutes after midnight, and the end time minus the start time gives the length of the shift. If the end time is earlier than the start time, 24 hours (1,440 minutes) are added so that overnight shifts come out positive.",
+        "The unpaid break is subtracted to get the time worked that day. If rounding is on, the day's worked minutes are rounded to the nearest chosen step, and the rounded days are added to get the total for the period.",
+        "Minutes are shown as hours and minutes, and also as decimal hours by dividing by 60, because payroll systems usually multiply decimal hours by the hourly rate. If an overtime threshold is set, hours up to the threshold are regular hours and anything above it is overtime.",
+        "Gross pay is regular hours times the hourly rate, plus overtime hours times the hourly rate times the overtime multiplier. It does not include taxes, deductions, shift differentials or holiday premiums.",
+      ],
+      formula: "Shift minutes = end − start (+ 1,440 if end < start)\nWorked minutes = shift minutes − unpaid break\nDecimal hours = worked minutes ÷ 60\nOvertime hours = max(0, total hours − threshold)\nGross pay = regular hours × rate + overtime hours × rate × multiplier",
+    },
+    useCases: [
+      "Adding up a weekly paper or spreadsheet time card before submitting it.",
+      "Checking a payslip's hours and overtime against your own record of start, end and break times.",
+      "Estimating gross pay for hourly work, including time-and-a-half overtime.",
+      "Totalling hours for night shifts that cross midnight.",
+      "Freelancers and contractors totalling billable hours for a week or a two-week period.",
+      "Converting hours and minutes on a time card into decimal hours for payroll.",
+    ],
+    tips: [
+      "Do not add minutes as if they were decimals. 8 hours 30 minutes is 8.5 hours, not 8.3, and 7 hours 45 minutes is 7.75 hours.",
+      "Subtract only unpaid breaks. Paid rest breaks are usually counted as hours worked, so do not enter them as break minutes.",
+      "Use the same clock format throughout. 5:00 PM is 17:00; mixing up AM and PM changes a shift by 12 hours.",
+      "For overnight shifts, enter the actual clock times and let the calculator add the day. Do not add 12 or 24 by hand as well.",
+      "Match your employer's rounding rule. Some round each punch, some round each day, and some do not round at all; this calculator rounds each day's worked time.",
+      "Overtime rules vary. In the US, federal overtime is generally after 40 hours in a workweek, but some states also have daily overtime, and other countries differ. Adjust the threshold and multiplier to your rules.",
+      "Gross pay is before tax. Take-home pay will be lower after income tax, social security and other deductions.",
+    ],
+  },
 };

@@ -189,4 +189,8 @@ export const overviews: Record<string, string[]> = {
     "Inches and feet are both everyday US lengths, but they show up in different places. A tape measure is marked in inches, while lumber, room sizes, heights and many plans are written in feet, or in feet plus inches. The two meet whenever a measurement taken in inches has to be written in feet, or a length in feet has to be turned back into inches.",
     "This inches to feet converter divides inches by the exact 12 inches in a foot and shows the result as decimal feet, as whole feet plus leftover inches, and in yards and centimeters. It also converts decimal feet back to inches, and converts feet and inches into total inches, with reference tables of common values. It runs entirely in your browser.",
   ],
+  "time-card-calculator": [
+    "A time card records when you started and finished work each day, and how long your unpaid breaks were, but the total that matters for pay is in hours. Turning clock times into a weekly total means subtracting start from end for each day, taking off breaks, adding the days together, and converting minutes into decimal hours, which is where small mistakes in minutes and overnight shifts creep in.",
+    "This time card calculator adds up a week of start times, end times and unpaid breaks, and shows each day and the total in hours and minutes and in decimal hours. It handles overnight shifts, can round each day to the nearest 5, 6 or 15 minutes, separates overtime above a weekly threshold, and estimates gross pay from an hourly rate and overtime multiplier. It runs entirely in your browser.",
+  ],
 };

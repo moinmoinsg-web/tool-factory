@@ -55,6 +55,7 @@ const toolPublished: Record<string, string> = {
   "grams-to-ounces": "2026-12-23",
   "morse-code-translator": "2026-12-24",
   "inches-to-feet": "2026-12-25",
+  "time-card-calculator": "2026-12-28",
 };
 
 export function getToolUpdatedDate(slug: string): string {

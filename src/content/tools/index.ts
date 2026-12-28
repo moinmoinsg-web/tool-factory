@@ -1638,6 +1638,64 @@ export const tools: ToolDefinition[] = [
     relatedSlugs: ["feet-to-meters", "mm-to-inches", "cm-to-inches", "square-footage-calculator", "acres-to-square-feet"],
   },
 
+  {
+    slug: "time-card-calculator",
+    keyword: "time card calculator",
+    title: "Time Card Calculator",
+    description:
+      "Add up the hours on a weekly time card. Enter the start time, end time and unpaid break for each day to get daily and total hours in hours and minutes and in decimal hours, with overnight shifts, optional rounding to 5, 6 or 15 minutes, overtime after a weekly threshold, and gross pay from an hourly rate.",
+    metaTitle: "Time Card Calculator — Weekly Work Hours, Overtime & Pay",
+    metaDescription:
+      "Free time card calculator. Enter start, end and break times for each day to total weekly hours in hours:minutes and decimal hours, with overtime and gross pay.",
+    faq: [
+      {
+        question: "How do I calculate hours on a time card?",
+        answer:
+          "Subtract the start time from the end time for each day, subtract any unpaid break, then add the days together. A shift from 8:00 AM to 5:00 PM with a 30-minute lunch is 9 hours minus 0.5 hours = 8.5 hours. Five such days total 42.5 hours.",
+      },
+      {
+        question: "How do I convert time card minutes to decimal hours?",
+        answer:
+          "Divide the minutes by 60. 15 minutes is 0.25 hours, 30 minutes is 0.5 hours, and 45 minutes is 0.75 hours. So 8 hours 45 minutes is 8.75 hours, and a week of 42 hours 30 minutes is 42.5 hours.",
+      },
+      {
+        question: "How does the time card calculator handle overnight shifts?",
+        answer:
+          "If the end time is earlier than the start time, the calculator assumes the shift ended the next day and adds 24 hours. A shift from 10:00 PM to 6:30 AM is 8.5 hours, or 8 hours after a 30-minute unpaid break.",
+      },
+      {
+        question: "How is overtime calculated?",
+        answer:
+          "Hours above the overtime threshold are overtime. With the default 40-hour weekly threshold, a 42.5-hour week has 40 regular hours and 2.5 overtime hours. You can change the threshold or leave it blank to turn overtime off.",
+      },
+      {
+        question: "How do I calculate pay from a time card?",
+        answer:
+          "Multiply regular hours by the hourly rate, and overtime hours by the hourly rate times the overtime multiplier. For 44.75 hours at $18.50 with overtime after 40 hours at 1.5×: 40 × 18.50 = $740.00, and 4.75 × 18.50 × 1.5 = $131.81, for $871.81 gross pay.",
+      },
+      {
+        question: "What does rounding to the nearest 15 minutes mean?",
+        answer:
+          "Each day's worked time is rounded to the nearest quarter hour. 7 minutes or less rounds down, and 8 minutes or more rounds up. A day of 8 hours 23 minutes (503 minutes) rounds to 8 hours 30 minutes. You can also round to the nearest 5 or 6 minutes, or use exact minutes.",
+      },
+      {
+        question: "Should I subtract lunch breaks?",
+        answer:
+          "Subtract unpaid meal breaks. Paid rest breaks are usually counted as time worked, so leave them out of the break minutes. Check your employer's policy, because break rules vary.",
+      },
+      {
+        question: "Can I use it for a two-week pay period?",
+        answer:
+          "Yes. Use + Add day to add rows beyond the seven weekdays, and set the overtime threshold to match your pay period, or leave it blank if overtime is worked out weekly.",
+      },
+      {
+        question: "Is my data sent to a server?",
+        answer:
+          "No. Every calculation runs in your browser, so the times and pay rates you enter never leave your device.",
+      },
+    ],
+    relatedSlugs: ["date-calculator", "tip-calculator", "percentage-calculator", "fd-calculator", "margin-calculator"],
+  },
 ];
 
 export function getAllTools(): ToolDefinition[] {
