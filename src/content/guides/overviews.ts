@@ -193,4 +193,8 @@ export const overviews: Record<string, string[]> = {
     "A time card records when you started and finished work each day, and how long your unpaid breaks were, but the total that matters for pay is in hours. Turning clock times into a weekly total means subtracting start from end for each day, taking off breaks, adding the days together, and converting minutes into decimal hours, which is where small mistakes in minutes and overnight shifts creep in.",
     "This time card calculator adds up a week of start times, end times and unpaid breaks, and shows each day and the total in hours and minutes and in decimal hours. It handles overnight shifts, can round each day to the nearest 5, 6 or 15 minutes, separates overtime above a weekly threshold, and estimates gross pay from an hourly rate and overtime multiplier. It runs entirely in your browser.",
   ],
+  "amortization-calculator": [
+    "Amortization is the process of paying off a debt through a series of regular payments. With most fixed-rate mortgages, auto loans and personal loans, the payment stays the same each month, but the split inside that payment changes. A declining amount goes to interest, and a growing amount reduces the balance you owe.",
+    "This amortization calculator starts with the amount you borrow and builds that breakdown one month at a time. It is useful before signing a loan, when you want to compare offers, and after borrowing, when you want to estimate the effect of paying extra. You can switch between yearly and monthly views or download the full schedule to a spreadsheet."
+  ],
 };

@@ -1696,6 +1696,59 @@ export const tools: ToolDefinition[] = [
     ],
     relatedSlugs: ["date-calculator", "tip-calculator", "percentage-calculator", "fd-calculator", "margin-calculator"],
   },
+  {
+    "slug": "amortization-calculator",
+    "keyword": "amortization calculator",
+    "title": "Amortization Calculator",
+    "description": "Work out the monthly payment on a fixed-rate mortgage, car loan, personal loan or business loan. Enter the amount borrowed, annual interest rate and loan term to see a full amortization schedule showing principal, interest and the remaining balance, and add extra monthly payments to see how much sooner you could pay off the loan.",
+    "metaTitle": "Amortization Calculator — Loan Payment & Schedule with Extra Payments",
+    "metaDescription": "Free amortization calculator with a monthly and yearly loan schedule. See principal, interest and remaining balance, test extra payments, and download a CSV.",
+    "faq": [
+      {
+        "question": "What is an amortization calculator?",
+        "answer": "An amortization calculator shows how a loan is repaid through regular payments. For each payment, it splits the amount between interest on the outstanding balance and repayment of the principal, then shows the balance left."
+      },
+      {
+        "question": "How do you calculate an amortization payment?",
+        "answer": "For a fixed-rate loan with monthly payments, use M = P × r ÷ (1 − (1 + r)^−n). P is the loan amount, r is the annual interest rate divided by 12, and n is the number of monthly payments. For example, $10,000 at 6% over 36 months costs $304.22 per month."
+      },
+      {
+        "question": "Why is so much of my early payment interest?",
+        "answer": "Each month's interest is based on the balance still owed. That balance is highest at the beginning, so the interest portion is largest then. As the balance falls, more of the same payment goes toward principal."
+      },
+      {
+        "question": "What happens if I make extra payments?",
+        "answer": "This calculator applies every extra payment directly to principal. Paying an extra $100 each month on a $10,000 loan at 6% for 36 months reduces the payoff time from 36 to 27 months and saves $250.25 in interest, assuming no prepayment fees."
+      },
+      {
+        "question": "Why is my last payment different?",
+        "answer": "The monthly payment and each month's interest are rounded to the nearest cent. The final payment clears exactly what remains, so it can differ slightly from earlier payments. Extra payments also usually make the last payment smaller."
+      },
+      {
+        "question": "Can I calculate a zero-interest loan?",
+        "answer": "Yes. Enter 0% as the annual interest rate. The calculator divides the amount borrowed by the number of months. For example, $1,200 over 12 months at 0% is $100.00 per month."
+      },
+      {
+        "question": "Does this include taxes, insurance or loan fees?",
+        "answer": "No. It calculates principal and interest only. If your mortgage bill includes property taxes and insurance, or your loan has origination or prepayment fees, your actual costs will be higher."
+      },
+      {
+        "question": "Can I use it for an adjustable-rate loan?",
+        "answer": "It models a fixed interest rate for the entire term. You can make a rough estimate for an adjustable-rate loan by entering the current balance and treating the remaining term as a new loan at a chosen rate, but the lender's recalculation may differ."
+      },
+      {
+        "question": "Is my loan information stored?",
+        "answer": "No. The calculator and CSV download work entirely in your browser. The loan details you enter are not sent to or saved on our servers."
+      }
+    ],
+    "relatedSlugs": [
+      "percentage-calculator",
+      "fd-calculator",
+      "margin-calculator",
+      "date-calculator",
+      "ratio-calculator"
+    ]
+  },
 ];
 
 export function getAllTools(): ToolDefinition[] {

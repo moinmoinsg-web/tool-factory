@@ -1180,4 +1180,78 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "Gross pay is before tax. Take-home pay will be lower after income tax, social security and other deductions.",
     ],
   },
+  "amortization-calculator": {
+    "howTo": [
+      "Enter the loan amount. Use the amount actually borrowed, not the full purchase price: if you are buying a $30,000 vehicle with a $5,000 down payment, enter $25,000. Include any fees that the lender adds to the loan balance.",
+      "Enter the fixed annual interest rate as a percentage, such as 6 for 6%. Use 0 for an interest-free installment plan.",
+      "Enter the loan term in years and additional months. A five-year loan is 5 years and 0 months; an 18-month loan is 1 year and 6 months. Terms from 1 month to 50 years are supported.",
+      "Optionally enter an extra amount that you plan to pay every month on top of the regular payment. Leave it at zero to see the standard schedule.",
+      "Optionally choose the month of your first payment to add calendar months to the table and the downloaded file.",
+      "Read the regular monthly payment, total paid, total interest and payoff time. The annual table groups each 12 payments into a loan year. Switch to Monthly to see individual payments, or select Download CSV to save every payment, including separate scheduled and extra amounts."
+    ],
+    "examples": [
+      {
+        "title": "A $10,000 loan at 6% for 3 years",
+        "body": [
+          "The monthly interest rate is 6% ÷ 12 = 0.5%, or 0.005. The number of payments is 3 × 12 = 36. Raising 1.005 to the power of 36 gives approximately 1.196681.",
+          "The monthly payment is 10,000 × 0.005 ÷ (1 − (1.005)^−36), which is approximately $304.2194. This calculator rounds the regular payment to $304.22.",
+          "In month 1, interest is $10,000 × 0.005 = $50.00. The remaining $304.22 − $50.00 = $254.22 repays principal, leaving $10,000 − $254.22 = $9,745.78.",
+          "In month 2, interest is $9,745.78 × 0.005 = $48.7289, rounded to $48.73. Principal repaid is $304.22 − $48.73 = $255.49, leaving $9,745.78 − $255.49 = $9,490.29.",
+          "After 12 payments, you have paid $514.70 in interest and $3,135.94 in principal, and the balance is $6,864.06. The 36th and final payment is adjusted to $304.18 to clear the loan exactly.",
+          "Over the full term, 35 payments of $304.22 plus one of $304.18 equal $10,647.70 + $304.18 = $10,951.88. Total interest is $10,951.88 − $10,000 = $951.88. These are the loan details the calculator shows when it first loads."
+        ]
+      },
+      {
+        "title": "Adding $100 to each monthly payment",
+        "body": [
+          "Keep the same $10,000 loan, 6% rate and 3-year term, and enter $100 as the extra monthly payment. The first payment becomes $304.22 + $100 = $404.22. Interest is still $50.00, so principal falls by $304.22 − $50.00 + $100 = $354.22, leaving $9,645.78.",
+          "The debt is cleared in 27 months, which is 36 − 27 = 9 months early. The last payment is only $191.91, covering the remaining $190.96 of principal plus $0.95 of interest.",
+          "Total paid is $10,701.63, including $701.63 of interest. The interest saving is $951.88 − $701.63 = $250.25."
+        ],
+        "code": "Without extra payments: 36 months, $951.88 interest\nWith $100 extra monthly: 27 months, $701.63 interest\nInterest saved: $951.88 − $701.63 = $250.25"
+      },
+      {
+        "title": "Choosing between a 3-year and a 5-year term",
+        "body": [
+          "For the same $10,000 at 6%, extending the term to 5 years (60 months) lowers the monthly payment to $193.33, which is $304.22 − $193.33 = $110.89 less each month.",
+          "The 60-month loan costs $1,599.68 in total interest, and the total repaid is $10,000 + $1,599.68 = $11,599.68. Compared with 3 years, the longer term adds $1,599.68 − $951.88 = $647.80 of interest."
+        ]
+      },
+      {
+        "title": "A $250,000 mortgage at 6% over 30 years",
+        "body": [
+          "Over 360 monthly payments, the regular payment is $1,498.88. First-month interest is $250,000 × 0.06 ÷ 12 = $1,250.00, so only $1,498.88 − $1,250.00 = $248.88 goes to principal. About 83.4% of that first payment is interest.",
+          "If every payment follows the standard schedule, total interest is $289,593.37. Adding $200 a month pays off the mortgage in 267 months (22 years and 3 months), 93 months early. Interest then totals $203,361.39, a saving of $289,593.37 − $203,361.39 = $86,231.98.",
+          "Alternatively, choosing a 15-year term from the start gives a monthly payment of $2,109.64 and total interest of $129,735.85 at the same 6% rate."
+        ]
+      }
+    ],
+    "method": {
+      "heading": "Amortization formula and monthly calculation",
+      "paragraphs": [
+        "The calculator assumes a fixed interest rate, equal monthly intervals, and the first payment one month after the money is borrowed. It divides the annual rate by 12 to get the monthly rate. This is a nominal interest rate, not necessarily the loan's annual percentage rate (APR), which may include certain fees.",
+        "In the formula, M is the regular monthly payment, P is the amount borrowed, r is the monthly interest rate as a decimal, and n is the total number of months. If the interest rate is zero, the payment is simply P ÷ n.",
+        "For each month, interest equals the opening balance multiplied by r and rounded to the nearest cent. The regular payment minus that interest, plus any extra payment, is deducted from the balance. The new balance becomes the starting point for the next month.",
+        "The final payment is limited to the remaining balance plus that month's interest. On the last month of the original term, the calculator adjusts the payment to settle any balance left by rounding. Annual rows summarize groups of 12 payments starting with the first payment, rather than calendar years.",
+        "These results are estimates for planning. Lenders may calculate interest daily, collect payments on different dates or round differently, so use the lender's disclosure and statements for the amounts you actually owe."
+      ],
+      "formula": "r = annual interest rate ÷ 100 ÷ 12\nn = years × 12 + additional months\nM = P × r ÷ [1 − (1 + r)^−n]\nMonthly interest = opening balance × r\nPrincipal repaid = payment + extra payment − monthly interest\nClosing balance = opening balance − principal repaid"
+    },
+    "useCases": [
+      "Comparing mortgage offers by looking at both the monthly payment and the interest paid over the whole term.",
+      "Estimating the balance left on a car loan when deciding whether to sell, trade in or refinance the vehicle.",
+      "Budgeting repayments for a personal loan, equipment purchase or small-business loan.",
+      "Deciding how much extra to pay each month by weighing the interest saved against keeping cash available for other needs.",
+      "Recording loan repayments in a spreadsheet, separating interest expense from reductions in the principal."
+    ],
+    "tips": [
+      "Enter 6 for a 6% interest rate, not 0.06, and enter the annual rate rather than the monthly rate. The calculator performs the monthly conversion.",
+      "Do not judge two loans only by their monthly payments. A longer term usually lowers the payment while increasing total interest, as the 3-year and 5-year example shows.",
+      "Compare the interest rate with the APR and check upfront fees separately. A loan with a lower stated rate can still cost more if its fees are high.",
+      "Before making extra payments, check whether the lender charges a prepayment penalty. Ask the lender to apply additional money to principal; otherwise it may be treated as an advance payment under the terms of your loan.",
+      "Budget for property taxes, homeowners insurance, mortgage insurance and other recurring charges on top of the payment shown here.",
+      "If you enter an existing loan, use its current principal balance and remaining number of payments. Entering the original amount together with the remaining term will overstate the payment.",
+      "Keep an emergency reserve in mind before committing to large extra payments. Money used to repay a loan is generally harder to access again than money held in savings."
+    ]
+  },
 };

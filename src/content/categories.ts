@@ -15,8 +15,8 @@ export const categories: ToolCategory[] = [
   {
     id: "money",
     name: "Money & business",
-    description: "Interest, pricing, profit, time cards and everyday money calculations.",
-    slugs: ["fd-calculator", "margin-calculator", "markup-calculator", "tip-calculator", "time-card-calculator"],
+    description: "Interest, loan amortization, pricing, profit, time cards and everyday money calculations.",
+    slugs: ["fd-calculator", "margin-calculator", "markup-calculator", "tip-calculator", "time-card-calculator", "amortization-calculator"],
   },
   {
     id: "math",
