@@ -1343,7 +1343,7 @@ export const tools: ToolDefinition[] = [
       { question: "Can I enter measurements in meters?", answer: "Yes. Choose feet, inches or meters for the wall, gable and opening measurements; the calculator converts everything to square feet before finding squares." },
       { question: "Is my data sent to a server?", answer: "No. Every calculation runs in your browser, so your measurements never leave your device." },
     ],
-    relatedSlugs: ["square-footage-calculator", "roofing-calculator", "asphalt-calculator", "gravel-calculator", "cubic-feet-calculator"],
+    relatedSlugs: ["square-footage-calculator", "roofing-calculator", "asphalt-calculator", "gravel-calculator", "cubic-feet-calculator", "deck-calculator"],
   },
 
   {
@@ -1747,6 +1747,56 @@ export const tools: ToolDefinition[] = [
       "margin-calculator",
       "date-calculator",
       "ratio-calculator"
+    ]
+  },
+  {
+    "slug": "deck-calculator",
+    "keyword": "deck calculator",
+    "title": "Deck Calculator",
+    "description": "Estimate the deck boards, joists, screws and railing needed for a rectangular deck. Enter the deck dimensions, board size, gaps and framing spacing to compare layouts, include a waste allowance and work out the material cost with sales tax.",
+    "metaTitle": "Deck Calculator — Deck Boards, Joists, Screws & Cost",
+    "metaDescription": "Free deck calculator for wood and composite decks. Estimate decking boards, joists, screws, railing and material cost, including gaps and waste.",
+    "faq": [
+      {
+        "question": "How do I calculate how many deck boards I need?",
+        "answer": "Convert the width across the rows to inches, add one gap, and divide by the actual board width plus the gap. Round up to get the number of rows. Multiply by the number of boards needed for each row, then add waste. A 16 × 12 ft deck with 5.5-inch-wide, 16 ft boards and 0.25-inch gaps needs 26 rows, or 29 boards with 10% waste."
+      },
+      {
+        "question": "How many joists do I need for a deck?",
+        "answer": "For straight decking laid across the joists, divide the dimension along the deck boards by the maximum joist spacing, round up, and add one joist for the end. A 16 ft length with joists 16 inches on center needs 13 joists. Add extra framing for rim boards, beams, blocking or joints as required."
+      },
+      {
+        "question": "How many screws are needed per deck board?",
+        "answer": "Face-screwed deck boards commonly use two screws where each board crosses a joist. Board ends meeting at a joint need fasteners on both sides. Hidden fastener systems use different clips or screws, so check the product packaging and enter the appropriate quantity."
+      },
+      {
+        "question": "How much extra decking should I buy for waste?",
+        "answer": "About 10% is a common allowance for a simple rectangular deck with straight boards. Diagonal layouts, picture frames and decks with many cutouts usually need more, often around 15% or higher. Check your cutting plan before placing the order."
+      },
+      {
+        "question": "Does the calculator work for composite decking?",
+        "answer": "Yes. Enter the actual width of the composite board, the manufacturer's recommended gap and the allowed joist spacing. The same row and length calculations apply to wood and composite decking installed in a straight layout."
+      },
+      {
+        "question": "Can I use this deck calculator for an L-shaped deck?",
+        "answer": "Yes, with separate calculations. Divide the L shape into two non-overlapping rectangles and calculate each one. If they share a boundary, you may be able to combine some joists, fasteners and offcuts, and you should remove railing along the shared edge."
+      },
+      {
+        "question": "Does the estimated cost include labor and all framing?",
+        "answer": "No. The total covers deck boards, joists, deck screws and railing sections, plus any sales tax you enter. It excludes labor, footings, beams, rim joists, hardware, stairs and delivery."
+      },
+      {
+        "question": "Why does the calculator say the last row must be ripped?",
+        "answer": "The deck width rarely equals an exact number of full boards and gaps. The calculator assigns any remaining width to the final row. You can distribute that difference across the layout, for example by trimming the boards on both outer edges."
+      }
+    ],
+    "relatedSlugs": [
+      "square-footage-calculator",
+      "siding-calculator",
+      "roofing-calculator",
+      "gravel-calculator",
+      "cubic-yard-calculator",
+      "inches-to-feet"
     ]
   },
 ];

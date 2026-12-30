@@ -57,6 +57,7 @@ const toolPublished: Record<string, string> = {
   "inches-to-feet": "2026-12-25",
   "time-card-calculator": "2026-12-28",
   "amortization-calculator": "2026-12-29",
+  "deck-calculator": "2026-12-30",
 };
 
 export function getToolUpdatedDate(slug: string): string {

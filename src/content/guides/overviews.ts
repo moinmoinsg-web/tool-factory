@@ -197,4 +197,8 @@ export const overviews: Record<string, string[]> = {
     "Amortization is the process of paying off a debt through a series of regular payments. With most fixed-rate mortgages, auto loans and personal loans, the payment stays the same each month, but the split inside that payment changes. A declining amount goes to interest, and a growing amount reduces the balance you owe.",
     "This amortization calculator starts with the amount you borrow and builds that breakdown one month at a time. It is useful before signing a loan, when you want to compare offers, and after borrowing, when you want to estimate the effect of paying extra. You can switch between yearly and monthly views or download the full schedule to a spreadsheet."
   ],
+  "deck-calculator": [
+    "Buying deck materials by area alone can leave you short or with a pile of expensive offcuts. Deck boards come in fixed widths and lengths, the gaps between them change how many rows fit, and the framing and fasteners depend on the direction the boards run. This deck calculator turns the measurements of a rectangular deck into a shopping list for the decking, joists, screws and railing.",
+    "Use it to replace the surface of an existing deck or to price a new wood or composite deck before getting contractor quotes. The estimate assumes straight boards laid perpendicular to the joists. All calculations run in your browser."
+  ],
 };

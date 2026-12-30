@@ -40,6 +40,7 @@ import { SidingCalculatorWidget } from "@/components/SidingCalculatorWidget";
 import { GravelCalculatorWidget } from "@/components/GravelCalculatorWidget";
 import { LcmCalculatorWidget } from "@/components/LcmCalculatorWidget";
 import { RatioCalculatorWidget } from "@/components/RatioCalculatorWidget";
+import { DeckCalculatorWidget } from "@/components/DeckCalculatorWidget";
 import { AmortizationCalculatorWidget } from "@/components/AmortizationCalculatorWidget";
 import { TimeCardCalculatorWidget } from "@/components/TimeCardCalculatorWidget";
 import { TipCalculatorWidget } from "@/components/TipCalculatorWidget";
@@ -197,6 +198,10 @@ export function ToolShell({ tool }: ToolShellProps) {
 
   if (tool.slug === "morse-code-translator") {
     return <MorseCodeTranslatorWidget />;
+  }
+
+  if (tool.slug === "deck-calculator") {
+    return <DeckCalculatorWidget />;
   }
 
   if (tool.slug === "amortization-calculator") {

@@ -1254,4 +1254,63 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "Keep an emergency reserve in mind before committing to large extra payments. Money used to repay a loan is generally harder to access again than money held in savings."
     ]
   },
+  "deck-calculator": {
+    "howTo": [
+      "Enter the deck length measured in the direction the deck boards will run, then the deck width measured across the rows. For a deck attached to a house, length is the side parallel to the house if the boards run parallel to the house. Swap the two measurements to compare the other layout.",
+      "Enter the actual width of one deck board and the gap recommended by the manufacturer. Do not use the nominal lumber size: a nominal 5/4 × 6 or 2 × 6 board is typically 5.5 inches wide.",
+      "Choose the length of the boards you intend to buy. A board at least as long as the deck avoids end-to-end joints. Set a waste allowance; 10% is a common starting point for a simple straight layout.",
+      "Leave the offcut option unchecked to count separate boards for every row. Check it only if you plan to combine usable offcuts across rows, and verify that estimate with a cutting plan.",
+      "Enter the maximum joist spacing allowed for your decking, the number of screws at each crossing and the number of screws in a box. Select how many sides need railing and enter the longest railing section your supplier sells.",
+      "Replace the illustrative prices with your supplier's prices and enter your sales tax. If you are only replacing the deck boards, leave the unused prices blank so they do not add to the total."
+    ],
+    "examples": [
+      {
+        "title": "A 16 × 12 ft deck attached to a house",
+        "body": [
+          "The deck area is 16 × 12 = 192 sq ft. The width across the rows is 12 × 12 = 144 inches. With 5.5-inch boards and 0.25-inch gaps, each row plus one gap takes 5.75 inches. The row calculation is (144 + 0.25) ÷ 5.75 = 144.25 ÷ 5.75 ≈ 25.087, which rounds up to 26 rows.",
+          "The first 25 rows use 25 × 5.5 = 137.5 inches of board. Including the 25 gaps needed to reach a 26th row gives 137.5 + 25 × 0.25 = 137.5 + 6.25 = 143.75 inches. The last row therefore covers only 144 − 143.75 = 0.25 inches. This is a very narrow strip, so a practical builder would adjust the width or split the trimming across several boards rather than install that strip.",
+          "Each row is 16 ft long and each purchased board is 16 ft, so 26 boards are needed before waste. Adding 10% gives 26 × 1.10 = 28.6, rounded up to 29 deck boards.",
+          "The joists are spread along the 16 ft length, or 192 inches. At a maximum of 16 inches on center, there are 192 ÷ 16 = 12 intervals, plus one joist at the starting edge: 12 + 1 = 13 joists. Each joist is 12 ft long.",
+          "With two screws at every crossing, the basic count is 26 × 13 × 2 = 676 screws. Adding 10% gives 676 × 1.10 = 743.6, rounded up to 744 screws. Boxes of 350 give 744 ÷ 350 ≈ 2.126, so buy 3 boxes.",
+          "Railing the three open sides means covering 12 + 16 + 12 = 40 ft. With 8 ft sections, each 12 ft side needs 2 sections and the 16 ft side needs 2, for 2 + 2 + 2 = 6 sections. The continuous three-sided run needs 6 + 1 = 7 railing posts.",
+          "Using the illustrative prices, deck boards cost 29 × $40 = $1,160, joists cost 13 × $25 = $325, screws cost 3 × $35 = $105 and railing costs 6 × $150 = $900. The subtotal is $1,160 + $325 + $105 + $900 = $2,490. Sales tax at 5% is $2,490 × 0.05 = $124.50, making the total $2,614.50."
+        ]
+      },
+      {
+        "title": "Joining shorter boards on a 20 × 10 ft freestanding deck",
+        "body": [
+          "Now plan a 20 ft × 10 ft deck, which covers 20 × 10 = 200 sq ft. Keep the 5.5-inch boards and 0.25-inch gaps, but buy 12 ft boards. The width is 10 × 12 = 120 inches. Rows = (120 + 0.25) ÷ 5.75 ≈ 20.913, rounded up to 21 rows. The first 20 rows and the 20 gaps before the next row cover 20 × 5.75 = 115 inches, leaving 120 − 115 = 5 inches for the final row.",
+          "Each 20 ft row needs two pieces because 12 ft is shorter than 20 ft. Buying separate boards for every row gives 21 × 2 = 42 boards. With 10% waste, 42 × 1.10 = 46.2, rounded up to 47 boards.",
+          "If offcuts can be reused, the minimum linear requirement is 21 × 20 = 420 ft. Dividing by 12 ft gives 420 ÷ 12 = 35 boards. Adding waste gives 35 × 1.10 = 38.5, rounded up to 39 boards, a saving of 47 − 39 = 8 boards if the cutting plan works.",
+          "At 16-inch joist spacing, 20 × 12 = 240 inches, and 240 ÷ 16 = 15 intervals, so there are 15 + 1 = 16 joists, each 10 ft long. There are 21 butt joints, one in each row, when each row uses two pieces. Screws before waste are (21 × 16 + 21) × 2 = (336 + 21) × 2 = 714. With 10% waste this becomes 714 × 1.10 = 785.4, rounded up to 786 screws, or 3 boxes of 350.",
+          "A railing around all four sides covers 10 + 20 + 10 + 20 = 60 ft. The two 10 ft sides need 2 sections each and the two 20 ft sides need 3 each: 2 + 3 + 2 + 3 = 10 sections. In a closed loop, 10 sections meet at 10 shared posts."
+        ]
+      }
+    ],
+    "method": {
+      "heading": "Deck material formulas",
+      "formula": "Rows = round up ((deck width in inches + gap) ÷ (board width + gap))\nPieces per row = round up (deck length ÷ purchased board length)\nBoards = round up (base boards × (1 + waste % ÷ 100))\nJoists = round up (deck length in inches ÷ joist spacing) + 1\nScrews = (rows × joists + butt joints) × screws per crossing",
+      "paragraphs": [
+        "A row of boards has one fewer gap than the number of boards. Adding one gap to the deck width before dividing accounts for this: if N boards cover the width exactly, then width = N × board width + (N − 1) × gap. Every purchase quantity that must be a whole item is rounded upward.",
+        "By default, base boards equal rows multiplied by pieces per row. With the offcut option, base boards equal the rows multiplied by deck length, divided by purchased board length, rounded up. The screw count adds one extra set of fasteners for each butt joint, assuming both ends of the joint are fastened at a support. The waste allowance applies to screws as well.",
+        "Joists are placed at both edges of the deck and distributed evenly so that the spacing never exceeds the maximum entered. Railing sections are counted separately along each side. Three adjoining sides share their two inside corners, while four sides form a closed loop in which every section ends at a shared post.",
+        "The cost is the sum of purchased quantities multiplied by their unit prices, plus sales tax on that subtotal. The railing price is treated as the price of a complete section, including its share of posts."
+      ]
+    },
+    "useCases": [
+      "Replacing worn wood decking on an existing frame while keeping the joists, by entering only the deck board and fastener prices.",
+      "Comparing two board lengths before ordering, especially when one length spans the whole deck and another requires joints.",
+      "Estimating a new backyard deck for a patio, outdoor dining area or hot tub surroundings.",
+      "Preparing a material budget for a homeowner build and comparing it with the materials portion of a contractor's quote.",
+      "Estimating an L-shaped or multi-level deck by calculating each rectangular section separately and adding the results."
+    ],
+    "tips": [
+      "Measure the finished deck, including any planned overhang. Small differences in width can add an entire row when the layout is close to the edge of a board.",
+      "Diagonal decking, picture-frame borders and herringbone patterns are not modeled here. They create more cuts and often require closer joist spacing; increase the waste allowance and make a separate cutting plan.",
+      "Check the decking manufacturer's instructions for gaps. Composite boards expand and contract with temperature, and wet pressure-treated lumber can shrink as it dries.",
+      "Every deck board end needs proper support. Where two boards meet end to end, you may need doubled joists or blocking, which this calculator does not add.",
+      "Enter joist prices for boards long enough to span the full deck width. Railing systems also have specific post spacing: some advertised 8 ft kits require posts closer together, so use the manufacturer's installation spacing.",
+      "Add beams, footings, rim boards, hangers, stairs, fascia, delivery and labor separately. Confirm permits, structural spans and guardrail requirements with your local building authority before construction."
+    ]
+  },
 };
