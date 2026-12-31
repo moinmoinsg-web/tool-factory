@@ -1313,4 +1313,73 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "Add beams, footings, rim boards, hangers, stairs, fascia, delivery and labor separately. Confirm permits, structural spans and guardrail requirements with your local building authority before construction."
     ]
   },
+  "fence-calculator": {
+    "howTo": [
+      "Choose a three-sided backyard fence, a fully enclosed rectangle, or custom runs. For a custom fence, enter the lengths in feet and say whether the runs connect end to end, form a closed loop, or are separate. Measure along the intended fence line, using the centers of the corner positions.",
+      "Add each gate, select the run where it goes, and enter the center-to-center distance between the two gate posts. Remove all gates if the fence has none.",
+      "Set the maximum distance between posts to match your lumber or the fence manufacturer's installation instructions. For prefabricated panels, check whether the stated panel size refers to the width of the panel itself or the required distance between post centers.",
+      "Choose between building with pickets and rails or installing prefabricated panels. For pickets, enter the actual board width and the gap you want. Then set the post-hole dimensions and concrete bag yield, or turn off concrete if you will use surface-mounted posts or another fixing method.",
+      "Replace the illustrative prices with local quotes. The material list and cost breakdown update as you type."
+    ],
+    "examples": [
+      {
+        "title": "Three-sided wood picket fence with one gate",
+        "body": [
+          "A backyard fence starts at a house, runs 32 ft down the first side, 52 ft across the back, and 32 ft along the second side. A 4 ft gate is at one end of the back side. Posts may be at most 8 ft apart, center to center. These are the calculator's default measurements.",
+          "The total boundary is 32 + 52 + 32 = 116 ft. Deducting the gate leaves 116 − 4 = 112 ft of fencing. The back side has 52 − 4 = 48 ft of fencing:"
+        ],
+        "code": "First side:   32 ft / 8 ft = 4 sections\nBack side:    48 ft / 8 ft = 6 sections\nSecond side:  32 ft / 8 ft = 4 sections\nTotal sections = 4 + 6 + 4 = 14\nPosts = 14 fence sections + 1 gate + 1 = 16 posts"
+      },
+      {
+        "title": "Pickets, rails, concrete and cost for the same fence",
+        "body": [
+          "Each section is 8 × 12 = 96 inches long. With 5.5-inch pickets and 0.25-inch gaps, one section needs (96 + 0.25) / (5.5 + 0.25) = 96.25 / 5.75 ≈ 16.74, rounded up to 17 pickets. For comparison, 16 pickets and the 15 gaps between them cover only 16 × 5.5 + 15 × 0.25 = 91.75 inches.",
+          "The fence needs 14 × 17 = 238 pickets before waste. Adding 10% gives 238 × 1.10 = 261.8, so buy 262 pickets. With three rails per section, it needs 14 × 3 = 42 rails. Adding 10% gives 42 × 1.10 = 46.2, so buy 47 rails, each 8 ft long.",
+          "Each post hole is 10 inches in diameter and holds 30 inches of concrete. The posts are 3.5 inches square. The concrete area in one hole is π × (10 / 2)² − 3.5² ≈ 78.54 − 12.25 = 66.29 sq in. Multiplying by the depth and converting to cubic feet gives 66.29 × 30 / 1,728 ≈ 1.151 cu ft per post. Sixteen posts need about 18.41 cu ft. At 0.60 cu ft per bag, 18.41 / 0.60 ≈ 30.69, so buy 31 bags."
+        ]
+      },
+      {
+        "title": "Material cost of the picket fence",
+        "body": [
+          "Using the illustrative prices and 5% sales tax, the material cost is:"
+        ],
+        "code": "Posts:      16 × $18.00  =   $288.00\nPickets:   262 × $3.50   =   $917.00\nRails:      47 × $12.00  =   $564.00\nGate:        1 × $120.00 =   $120.00\nConcrete:   31 × $7.00   =   $217.00\nSubtotal                 = $2,106.00\nSales tax: 5% × $2,106   =   $105.30\nTotal                    = $2,211.30"
+      },
+      {
+        "title": "Closed rectangular fence with prefabricated panels",
+        "body": [
+          "A fully enclosed yard measures 40 ft by 32 ft, for a perimeter of 2 × (40 + 32) = 144 ft. Place a 4 ft gate at one corner along a 40 ft side, and use panels with a maximum post spacing of 8 ft.",
+          "The side with the gate has 36 ft of fencing, and 36 / 8 = 4.5, rounded up to 5 sections. Spacing those sections evenly makes each one 36 / 5 = 7.2 ft. The opposite 40 ft side needs 40 / 8 = 5 sections. Each 32 ft side needs 32 / 8 = 4 sections. Together that is 5 + 5 + 4 + 4 = 18 panels.",
+          "With no waste allowance, order 18 panels. Because the fence is a closed loop, the last section returns to the first post, so the post count is 18 sections + 1 gate = 19 posts. If you allow 5% waste, the panel order becomes 18 × 1.05 = 18.9, rounded up to 19 panels."
+        ]
+      }
+    ],
+    "method": {
+      "heading": "Formula and method",
+      "formula": "Fencing on a run = run length − gate widths on that run\nSections on a run = round up (fencing length / maximum post spacing)\nOpen connected fence posts = sections + gates + 1\nClosed fence posts = sections + gates\nSeparate fences posts = sections + gates + number of separate runs\nPickets per section = round up ((section length in inches + gap) / (picket width + gap))\nConcrete per post (cu ft) = [π × (hole diameter / 2)² − post width²] × depth / 1,728",
+      "paragraphs": [
+        "Each run is calculated and rounded separately because posts are needed at corners. Dividing the total boundary by the post spacing can underestimate the number of sections. Within each run, the remaining fencing is divided into equal sections so that no section exceeds your maximum spacing.",
+        "Every fence section and every gate runs between two posts. An open chain therefore has one more post than the number of sections and gates combined. A closed loop reuses its starting post. This method counts corner posts once on connected fences and includes the posts on both sides of each gate.",
+        "The calculator assumes that all gates on a run sit together at one end of that run, leaving the rest of the run as one continuous stretch. If a gate is in the middle of a straight run, the fencing on each side must be divided separately. In that case, enter the fencing lengths on either side and the gate as their own connected custom runs.",
+        "Pickets are estimated across the full center-to-center section length, which gives a slightly generous count because it does not deduct the width of the posts. Each prefabricated panel covers one section, including any shorter end section. The waste allowance applies to pickets, panels and rails before rounding up to whole items. One rail is purchased for every rail position in every section.",
+        "Concrete volume is the volume of a cylindrical hole minus the volume of the square post buried in it. The depth field uses inches, as do the hole diameter and post width. Total concrete is divided by the bag yield and rounded up. Finally, each quantity is multiplied by its price, and sales tax is applied to the subtotal."
+      ]
+    },
+    "useCases": [
+      "Planning a wood privacy fence around a backyard where the house closes one side.",
+      "Comparing the cost of building a fence from individual pickets and rails with buying ready-made panels.",
+      "Estimating a fully enclosed vinyl or metal panel fence for a garden, dog run or storage area.",
+      "Seeing how adding a walk gate or a wider driveway gate changes the number of posts and fence sections.",
+      "Checking a contractor's material quantities before ordering supplies or requesting quotes."
+    ],
+    "tips": [
+      "Confirm property boundaries with a survey or marked boundary pins, and contact your local utility-locating service before digging. In the United States, call 811 a few working days before excavation. Check local permits, height limits and homeowners association rules as well.",
+      "Do not confuse the clear opening of a gate with the center-to-center distance between its posts. Gate manufacturers specify the rough opening and post spacing required for their hinges and latches, so use those dimensions.",
+      "Prefabricated panels often require a specific post spacing. If you cannot trim a panel, adjust the layout or buy a narrower panel. Some vinyl and metal systems also use dedicated corner, end and gate posts; the calculator gives a total, so sort out those types before ordering.",
+      "Measure the length along the ground on sloping areas. A fence that follows a slope is longer than its horizontal map measurement, and stepped or racked panels may use different lengths. Check the manufacturer's guidance for sloped installations.",
+      "The default 10% waste allowance is a starting estimate. Increase it for sloping or irregular ground, or when inspecting lumber reveals many warped boards. Keep a few spare pickets or panels for later repairs.",
+      "Set hole depth according to fence height, soil and local frost depth. The calculator assumes every post, including gate posts, uses the same hole. If gate posts need larger holes, calculate the difference separately. Leave out any gravel drainage layer from the concrete depth.",
+      "Budget separately for screws, post caps, stain or paint, delivery and labor. If the calculator asks you to use longer rails, the rails you selected are shorter than at least one fence section; buy longer rails or reduce the post spacing rather than adding unsupported joints."
+    ]
+  },
 };

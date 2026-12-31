@@ -1796,7 +1796,57 @@ export const tools: ToolDefinition[] = [
       "roofing-calculator",
       "gravel-calculator",
       "cubic-yard-calculator",
-      "inches-to-feet"
+      "inches-to-feet",
+      "fence-calculator"
+    ]
+  },
+  {
+    "slug": "fence-calculator",
+    "keyword": "fence calculator",
+    "title": "Fence Calculator",
+    "description": "Calculate how many fence posts, pickets, rails, panels and bags of concrete you need for your yard. Include gates and waste, and estimate material costs for a picket fence or prefabricated panels.",
+    "metaTitle": "Fence Calculator — Posts, Panels, Pickets & Concrete",
+    "metaDescription": "Free fence calculator for posts, pickets, rails, panels and concrete. Add gates and waste to estimate fence materials and costs for rectangular or custom yards.",
+    "faq": [
+      {
+        "question": "How many fence posts do I need for 100 feet of fence?",
+        "answer": "With posts at most 8 ft apart, a straight 100 ft fence needs 100 / 8 = 12.5, rounded up to 13 sections. A fence with no gates and two free ends needs one more post than sections, so it needs 14 posts. Corners and gates can change this count."
+      },
+      {
+        "question": "How far apart should fence posts be?",
+        "answer": "Many residential wood and panel fences use posts about 6 to 8 ft apart, measured center to center. Follow the panel or rail manufacturer's instructions, and use closer spacing if wind, fence height or the material requires it."
+      },
+      {
+        "question": "Do I need fewer posts for a fence that goes all the way around my yard?",
+        "answer": "A closed fence has the same number of posts as it has sections and gates combined, because the final section connects back to the starting post. An open fence has one additional post. An attached fence still gets its own end post in this calculator."
+      },
+      {
+        "question": "How many pickets are in an 8 ft fence section?",
+        "answer": "An 8 ft section measured center to center needs about 17 pickets if the pickets are 5.5 inches wide with 0.25-inch gaps. The exact number of boards you install depends on the clear space between posts and whether you overlap pickets onto the posts."
+      },
+      {
+        "question": "How much concrete do I need per fence post?",
+        "answer": "A 10-inch-diameter hole filled to a depth of 30 inches around a 3.5-inch square post needs about 1.15 cu ft of concrete, or roughly two bags yielding 0.60 cu ft each. The calculator totals all holes before rounding up to whole bags, so use the group total when buying."
+      },
+      {
+        "question": "Does the fence calculator work with vinyl or metal panels?",
+        "answer": "Yes. Choose prefabricated panels and enter the maximum post spacing specified by the manufacturer. It subtracts gate widths and counts one panel for each section, plus your waste allowance."
+      },
+      {
+        "question": "What should I do if a gate is in the middle of a fence run?",
+        "answer": "Use custom runs and select the connected layout. Split that straight run into the fence before the gate, a separate run containing only the gate, and the fence after the gate. Add the gate to that middle run and set its width equal to the run. Connected runs share their posts, so the count remains consistent."
+      },
+      {
+        "question": "Is the fence calculator free?",
+        "answer": "Yes. It is free to use with no signup, and all calculations run in your browser."
+      }
+    ],
+    "relatedSlugs": [
+      "deck-calculator",
+      "gravel-calculator",
+      "cubic-feet-calculator",
+      "cubic-yard-calculator",
+      "square-footage-calculator"
     ]
   },
 ];

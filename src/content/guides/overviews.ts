@@ -201,4 +201,8 @@ export const overviews: Record<string, string[]> = {
     "Buying deck materials by area alone can leave you short or with a pile of expensive offcuts. Deck boards come in fixed widths and lengths, the gaps between them change how many rows fit, and the framing and fasteners depend on the direction the boards run. This deck calculator turns the measurements of a rectangular deck into a shopping list for the decking, joists, screws and railing.",
     "Use it to replace the surface of an existing deck or to price a new wood or composite deck before getting contractor quotes. The estimate assumes straight boards laid perpendicular to the joists. All calculations run in your browser."
   ],
+  "fence-calculator": [
+    "The fence calculator estimates how many posts, pickets, rails or prefabricated panels you need for a straight-run fence, along with the concrete for setting the posts. It works from the length of each fence line rather than the area of the yard, because fencing materials are installed along a boundary.",
+    "Use it to prepare a shopping list for a new backyard fence, enclose a garden, or compare the material cost of a wood picket fence with prefabricated panels. Gates are deducted from the fenced length, and neighboring runs can share their corner posts."
+  ],
 };
