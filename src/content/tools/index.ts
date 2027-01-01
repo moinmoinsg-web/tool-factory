@@ -1849,6 +1849,55 @@ export const tools: ToolDefinition[] = [
       "square-footage-calculator"
     ]
   },
+  {
+    "slug": "tile-calculator",
+    "keyword": "tile calculator",
+    "title": "Tile Calculator",
+    "description": "Calculate how many tiles and boxes you need for floors, walls and backsplashes. Combine multiple surfaces, subtract openings, allow for cutting waste, and estimate grout, mortar and material costs.",
+    "metaTitle": "Tile Calculator — Tiles, Boxes, Grout, Mortar & Cost",
+    "metaDescription": "Free tile calculator for floors and walls. Find how many tiles, boxes, grout and mortar you need, with waste allowances and estimated material costs.",
+    "faq": [
+      {
+        "question": "How many 12 × 12 inch tiles do I need for 100 square feet?",
+        "answer": "Each 12 × 12 in tile covers 1 sq ft, so 100 sq ft needs 100 tiles before waste. With a 10% waste allowance, the estimate is 110 tiles. Round up again to full boxes if that is how the tile is sold."
+      },
+      {
+        "question": "How much extra tile should I buy for waste?",
+        "answer": "About 10% is a common starting allowance for a simple straight layout. Diagonal and herringbone patterns create more cut pieces, so this calculator suggests 15% and 20% respectively. Rooms with many corners or fragile natural stone may need more."
+      },
+      {
+        "question": "Can I calculate tiles for an L-shaped room?",
+        "answer": "Yes. Divide the room into rectangles that do not overlap and add each rectangle as a separate surface. The calculator combines their areas and rounds up only after totaling the project."
+      },
+      {
+        "question": "Does the calculator subtract grout lines?",
+        "answer": "No. It divides the area to tile by the area of one tile and does not reduce that figure for grout joints. Ignoring the joints gives a slightly more conservative tile count, which helps cover cuts and breakage."
+      },
+      {
+        "question": "How do I use the tile calculator for mosaic sheets?",
+        "answer": "Enter the length and width of one complete mosaic sheet, and enter the number of sheets packed in each box. The results will then count sheets rather than the small individual pieces on each sheet."
+      },
+      {
+        "question": "What grout and mortar coverage should I enter?",
+        "answer": "Use the coverage information on the product packaging or the manufacturer's technical data sheet. Grout coverage depends on tile size, joint width and joint depth. Mortar coverage depends on the trowel size, the substrate and whether you back-butter the tiles."
+      },
+      {
+        "question": "Can I use this calculator for two different types of tile?",
+        "answer": "Run a separate calculation for each type, such as one for bathroom floor tile and another for shower wall tile. Each calculation assumes that all of its surfaces use the same tile and laying pattern."
+      },
+      {
+        "question": "Is the tile calculator free?",
+        "answer": "Yes. It is free to use with no signup, and all calculations run in your browser."
+      }
+    ],
+    "relatedSlugs": [
+      "square-footage-calculator",
+      "siding-calculator",
+      "deck-calculator",
+      "cubic-feet-calculator",
+      "roofing-calculator"
+    ]
+  },
 ];
 
 export function getAllTools(): ToolDefinition[] {

@@ -205,4 +205,8 @@ export const overviews: Record<string, string[]> = {
     "The fence calculator estimates how many posts, pickets, rails or prefabricated panels you need for a straight-run fence, along with the concrete for setting the posts. It works from the length of each fence line rather than the area of the yard, because fencing materials are installed along a boundary.",
     "Use it to prepare a shopping list for a new backyard fence, enclose a garden, or compare the material cost of a wood picket fence with prefabricated panels. Gates are deducted from the fenced length, and neighboring runs can share their corner posts."
   ],
+  "tile-calculator": [
+    "The tile calculator estimates how many tiles, boxes, bags of grout and bags of mortar to buy for a floor or wall. You can combine several rectangular surfaces in one estimate, subtract the parts that will remain untiled, and compare the cost of buying full boxes with buying individual tiles.",
+    "Use it before ordering ceramic, porcelain or stone tile, especially when you want every carton to come from the same shade and manufacturing lot. Enter the package details for the product you plan to buy; the starting values are an example."
+  ],
 };

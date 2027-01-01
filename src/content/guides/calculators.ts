@@ -1382,4 +1382,54 @@ export const calculatorGuides: Record<string, ToolGuide> = {
       "Budget separately for screws, post caps, stain or paint, delivery and labor. If the calculator asks you to use longer rails, the rails you selected are shorter than at least one fence section; buy longer rails or reduce the post spacing rather than adding unsupported joints."
     ]
   },
+  "tile-calculator": {
+    "howTo": [
+      "Measure each floor or wall that will receive the same tile. Enter the length and width of each surface in feet. Divide an L-shaped room into nonoverlapping rectangles, and for walls enter the width and the height to be tiled. You can add up to 20 surfaces.",
+      "Add up the areas you will not cover, such as a fixed kitchen island, a window or a doorway, and enter that total as the area not being tiled. Leave that field at zero if the entire measured surface will be tiled.",
+      "Enter the tile dimensions in inches and check the carton for the number of tiles or sheets it contains. Choose a laying pattern, then adjust the waste allowance if your room has many corners, niches or obstacles.",
+      "Enter the grout and mortar coverage from the manufacturers' charts. Uncheck either material if you already have it or your installation does not use it. Replace the sample prices with your own and review the quantities before placing an order."
+    ],
+    "examples": [
+      {
+        "title": "Tiling a kitchen floor and adjoining hallway",
+        "body": [
+          "A kitchen floor measures 12 × 10 ft, or 120 sq ft, and the adjoining hallway measures 8 × 5 ft, or 40 sq ft. The combined area is 160 sq ft. Subtracting a 10 sq ft island leaves 150 sq ft to tile.",
+          "With 12 × 24 in tiles, each tile covers 288 sq in, or 2 sq ft. The floor needs 150 / 2 = 75 tiles before waste. Adding 10% gives 82.5, which rounds up to 83 tiles. At 8 tiles per box, 83 / 8 = 10.375, so buy 11 boxes containing 88 tiles.",
+          "For grout and mortar, the estimated area including 10% is 150 × 1.1 = 165 sq ft. Mortar covering 50 sq ft per bag requires 165 / 50 = 3.3, rounded up to 4 bags. Grout covering 100 sq ft per bag requires 165 / 100 = 1.65, rounded up to 2 bags.",
+          "At the example prices, tile costs 11 × $48 = $528, mortar costs 4 × $22 = $88, and grout costs 2 × $18 = $36. The subtotal is $652. Adding 5% sales tax ($32.60) gives a total of $684.60."
+        ],
+        "code": "Area to tile:       120 + 40 - 10 = 150 sq ft\nTile:               11 boxes × 8 = 88 tiles\nMortar and grout:   4 mortar bags + 2 grout bags\nTotal with tax:     $684.60"
+      },
+      {
+        "title": "A herringbone kitchen backsplash",
+        "body": [
+          "A backsplash is 10 ft long and 1.5 ft high, giving 15 sq ft. Each 3 × 6 in subway tile covers 18 / 144 = 0.125 sq ft, so the base estimate is 120 tiles.",
+          "With the herringbone allowance of 20%, 120 × 1.2 = 144 tiles. If the tile comes in boxes of 44, you need 144 / 44 = 3.27, or 4 full boxes (176 tiles). If the store sells individual tiles, you can buy 144 instead. Box rounding is especially noticeable on small projects like this one."
+        ]
+      }
+    ],
+    "method": {
+      "heading": "Formula and method",
+      "paragraphs": [
+        "The calculator adds the areas of all surfaces and subtracts excluded areas once. Tile dimensions are converted from square inches to square feet by dividing by 144. The base tile count and the count with waste are each rounded up separately from the unrounded area calculation.",
+        "When tile is sold only in full boxes, the waste-inclusive tile count is divided by the number of tiles per box and rounded up again. If individual tiles are available, the purchase quantity is the waste-inclusive count, and each tile is assumed to cost the box price divided by the tiles per box.",
+        "Grout and mortar use the net area increased by the same waste percentage, divided by the coverage entered for each product. The tile estimate does not subtract the area occupied by grout joints, which leaves a small margin. All surfaces combined here are assumed to use the same tile, pattern and installation products."
+      ],
+      "formula": "Area to tile = sum of (surface length × surface width) − excluded area\nTile area (sq ft) = tile length (in) × tile width (in) / 144\nTiles needed = round up [area to tile / tile area × (1 + waste / 100)]\nBoxes = round up [tiles needed / tiles per box]\nGrout or mortar units = round up [area to tile × (1 + waste / 100) / coverage per unit]\nTotal cost = (tile + grout + mortar) × (1 + sales tax / 100)"
+    },
+    "useCases": [
+      "Ordering floor tile for bathrooms, kitchens, laundry rooms and connected living spaces.",
+      "Estimating subway tile or mosaic sheets for kitchen backsplashes and shower walls.",
+      "Comparing full-box purchases with individual tiles for a small repair or accent wall.",
+      "Preparing a material budget before comparing quotes from tile installers."
+    ],
+    "tips": [
+      "Keep measurements in the requested units. Convert inches to feet by dividing by 12: a wall that is 18 in high is 1.5 ft. Metric measurements in centimeters can be converted to inches by dividing by 2.54.",
+      "If a carton lists square feet instead of the number of tiles, divide the coverage by the area of one tile to find the piece count. Check the carton label as well, because the actual dimensions of a tile can differ slightly from its nominal size.",
+      "Choose grout coverage using the planned joint width and the depth of the joints. Smaller tiles, wider joints and deeper grout all increase grout use. Mortar coverage changes with the trowel notch, and back-buttering large tiles uses more mortar.",
+      "Do not subtract every small window or outlet automatically. Cutting around those openings can waste almost as much tile as covering them would have used. Subtracting only large, regular areas gives a safer estimate.",
+      "Buy the full order from the same dye lot when possible, and keep a few spare tiles for future repairs. Run separate calculations for tiles of different sizes, colors or prices.",
+      "Check the retailer's return policy before opening extra boxes. Add trim, waterproofing, spacers, subfloor preparation and installation labor to your budget separately."
+    ]
+  },
 };
